@@ -1,0 +1,57 @@
+# Python caches and local tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Local environments, credentials, and caches
+.venv/
+venv/
+env/
+.env
+.cache/
+**/.cache/
+**/.huggingface/
+**/huggingface/
+**/huggingface_cache/
+
+# Local models and model artifacts
+models/
+**/models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Generated experiment outputs and traces
+experiment1_micd/outputs/
+**/traces/
+*.npz
+*.npy
+*.log
+*.out
+
+# Local/raw datasets; keep preprocessing code and dataset documentation tracked
+experiment1_micd/dataset/*.tsv
+experiment1_micd/dataset/*.jsonl
+experiment1_micd/dataset/*.jsonl.gz
+experiment1_micd/dataset/*.parquet
+*.parquet
+*.jsonl.gz
+
+# Generated analysis tables and figures; analysis scripts and reports remain trackable
+experiment1_micd/analysis/**/*.csv
+experiment1_micd/analysis/**/figures/
+experiment1_micd/analysis/**/raw/
+!experiment1_micd/analysis/mechanism_v1/mechanism_summary.csv
+
+# Generic generated files
+checkpoints/
+wandb/
+tensorboard/
+dist/
+build/
+*.egg-info/
