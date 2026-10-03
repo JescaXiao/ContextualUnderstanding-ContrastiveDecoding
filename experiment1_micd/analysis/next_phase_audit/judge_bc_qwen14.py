@@ -84,6 +84,8 @@ def judge_one(model, tokenizer, question, gold_answers, candidate):
     )
     if isinstance(inputs, torch.Tensor):
         inputs = {"input_ids": inputs}
+    if "attention_mask" not in inputs:
+        inputs["attention_mask"] = torch.ones_like(inputs["input_ids"])
     device = model_device(model)
     inputs = {key: value.to(device) for key, value in inputs.items()}
     generated = model.generate(
