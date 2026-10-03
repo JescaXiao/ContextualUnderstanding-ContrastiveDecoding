@@ -14,6 +14,12 @@ unchanged and uses the current Transformers API for Qwen3.
 - Decoding: greedy, `max_new_tokens=15`, `bfloat16`
 - Qwen3 thinking mode: disabled
 
+The current clean-150 baseline uses a fixed `c-` for every question: the gold
+context of NQ example `-5501481664893105662` (question: `who proposed that
+electrons behave like waves and particles`). It is a fixed-negative-context
+condition, not a random-negative experiment. Stage 2 separately implements
+random, fixed, fixed-permutation, and most-distant negative-context modes.
+
 ## Main entry points
 
 - `prepare_nq.py`: convert original NQ JSONL or NQ Parquet into the TSV input.

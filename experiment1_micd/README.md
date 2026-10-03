@@ -27,6 +27,12 @@ The tokenizer uses Qwen3's chat template with `enable_thinking=False`, and
 decoder-only inputs use left truncation so the question remains at the end of
 long prompts.
 
+For the current clean-150 baseline, `c-` is a fixed negative condition: all
+150 questions use the same gold context from the NQ example
+`-5501481664893105662` (`who proposed that electrons behave like waves and
+particles`). This is not a random-negative-context experiment. The Stage 2
+scripts provide separate random, fixed, permutation, and most-distant modes.
+
 ## Preparing Official NQ
 
 The experiment must use the original Google NQ JSONL annotations, not
