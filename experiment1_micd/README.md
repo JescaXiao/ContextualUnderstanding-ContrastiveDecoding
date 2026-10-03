@@ -33,6 +33,9 @@ For the current clean-150 baseline, `c-` is a fixed negative condition: all
 particles`). This is not a random-negative-context experiment. The Stage 2
 scripts provide separate random, fixed, permutation, and most-distant modes.
 
+The independent Qwen3-14B-AWQ evaluation rejudges all 150 records before
+selecting B/C cases; it does not reuse the earlier same-Qwen B/C subset.
+
 ## Preparing Official NQ
 
 The experiment must use the original Google NQ JSONL annotations, not

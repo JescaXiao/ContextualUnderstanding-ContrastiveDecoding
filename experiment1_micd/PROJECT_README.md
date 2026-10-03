@@ -83,3 +83,8 @@ The read-only first-divergence analysis is in
 `analysis/clean_baseline_150_v2/`. The content analysis additionally records
 descriptive B/C categories and the cases where MICD continues beyond the
 Open-book answer; generated CSV tables and model traces remain local.
+
+The independent Qwen3-14B-AWQ audit rejudges all 150 records before selecting
+B/C cases. It does not reuse the earlier same-Qwen B/C subset; see
+`analysis/next_phase_audit/judge_all150_qwen14.py` and the generated local
+report when the judge model is available.

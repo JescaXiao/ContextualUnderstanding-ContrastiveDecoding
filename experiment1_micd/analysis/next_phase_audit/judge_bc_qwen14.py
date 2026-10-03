@@ -162,7 +162,15 @@ def md_cell(text):
     return str(text).replace("|", "\\|").replace("\n", " ")
 
 
-def write_readable_report(path, records, rows, judge_rows, generation_tokenizer, generation_tokenizer_path):
+def write_readable_report(
+    path,
+    records,
+    rows,
+    judge_rows,
+    generation_tokenizer,
+    generation_tokenizer_path,
+    selection_description="the frozen same-Qwen audit",
+):
     bc_rows = [row for row in rows if row["judge_group"] in {"B", "C"}]
     by_id = {row["example_id"]: row for row in bc_rows}
     judge_by_id = {row["example_id"]: row for row in judge_rows}
@@ -174,7 +182,7 @@ def write_readable_report(path, records, rows, judge_rows, generation_tokenizer,
         "## Scope and fixed condition",
         "",
         f"- Source run: `{RUN_DIR}`",
-        f"- Cases: `{len(records)}` B/C cases from the frozen same-Qwen audit",
+        f"- Cases: `{len(records)}` B/C cases selected by {selection_description}",
         f"- Independent judge: `{judge_rows[0]['judge_model'] if judge_rows else 'unavailable'}`",
         f"- Generation tokenizer used only to decode token IDs: `{generation_tokenizer_path}`",
         "- Current clean-150 `c-` condition: the same fixed gold context from another NQ question is used for every sample.",

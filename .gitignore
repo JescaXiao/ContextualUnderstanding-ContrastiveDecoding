@@ -48,6 +48,8 @@ experiment1_micd/analysis/**/figures/
 experiment1_micd/analysis/**/raw/
 experiment1_micd/analysis/**/qwen14_judge_bc.jsonl
 experiment1_micd/analysis/**/qwen14_judge_summary.json
+experiment1_micd/analysis/**/qwen14_judge_all150.jsonl
+experiment1_micd/analysis/**/qwen14_judge_all150_summary.json
 !experiment1_micd/analysis/mechanism_v1/mechanism_summary.csv
 
 # Generic generated files
