@@ -5,7 +5,7 @@ This report reads the existing 150 generated records and their saved full-logit 
 ## Scope and fixed condition
 
 - Source run: `/mnt/data/xiaowenxi/experiment1_micd/outputs/clean_baseline_150_v2_20260927`
-- Cases: `12` B/C cases selected by the new all-150 independent Qwen3-14B judgment
+- Cases: `8` B/C cases selected by the corrected all-150 Qwen3-14B evaluation layer
 - Independent judge: `/mnt/data/xiaowenxi/models/Qwen3-14B-AWQ`
 - Generation tokenizer used only to decode token IDs: `/mnt/data/xiaowenxi/models/Qwen3-8B`
 - Current clean-150 `c-` condition: the same fixed gold context from another NQ question is used for every sample.
@@ -14,8 +14,8 @@ This report reads the existing 150 generated records and their saved full-logit 
 
 | Group | Cases | Step 0 | Later token step | Length-only/no token divergence |
 |---|---:|---:|---:|---:|
-| B | 5 | 4 | 1 | 0 |
-| C | 7 | 4 | 3 | 0 |
+| B | 4 | 3 | 1 | 0 |
+| C | 4 | 2 | 2 | 0 |
 
 At alpha=1, for the first shared-prefix divergence from Open token `o` to MICD token `m`:
 
@@ -33,13 +33,9 @@ The report calls the two added terms `z0 contribution` and `-z- contribution`. D
 |---|---|---:|---|---|
 | B | `4353796127200895834` | token:1 | -z- | how long is a whale shark in meters |
 | C | `-4846330438469216667` | token:0 | z0 | what stations in seattle are owned by sinclair |
-| C | `-1003552412210538439` | token:3 | -z- | who has the most all ireland hurling medals |
 | C | `-6140048837740392599` | token:4 | -z- | south america became a collection of independent states between |
 | B | `-2049551589682654986` | token:0 | -z- | when was the latest version of chrome released |
-| C | `-551363795407275714` | token:0 | z0 | who is pictured on the 5000 dollar bill |
 | B | `1533485886147206292` | token:0 | -z- | who did the minnesota vikings lose to in the super bowl |
-| B | `-1518558568399916314` | token:0 | z0 | do you need a gun license in pennsylvania |
-| C | `1321443496772706078` | token:0 | -z- | when did indoor toilets become common in america |
 | B | `837987629649092236` | token:0 | -z- | when did one child policy end in china |
 | C | `-8153368396899020971` | token:0 | -z- | when was harry potter and the philosopher's stone made |
 | C | `741276805202122163` | token:4 | z0 | who won the academy award for best original musical score |
@@ -124,46 +120,7 @@ The two-token comparison shows which added term changed the MICD margin at the f
 
 The two-token comparison shows which added term changed the MICD margin at the first divergence. It does not by itself establish why the complete answer is semantically correct or incorrect.
 
-### 3. C — `-1003552412210538439`
-
-**Question:** who has the most all ireland hurling medals
-
-**Gold answer aliases:** Henry Shefflin
-
-**Negative example:** `-5501481664893105662` — who proposed that electrons behave like waves and particles
-
-**Gold context (138007 chars):** <Table> <Tr> <Th> Player </Th> <Th> No . </Th> <Th> Team ( s ) </Th> <Th> Championships </Th> <Th> Notes </Th> </Tr> <Tr> <Td> Shefflin , Henry Henry Shefflin </Td> <Td> 10 </Td> <Td> Kilkenny </Td> <Td> 2000 , 2002 , 2003 , 2006 , 2007 , 2008 , 2009 , 2011 , 2012 , 2014 </Td> <Td> Highest number of medals for a single player </Td> </Tr> <Tr> <Td> Delaney , J.J. J.J. Delaney </Td> <Td> 9 </Td> <Td> Kilkenny </Td> <Td> 2002 , 2003 , 2006 , 2007 , 2008 , 2009 , 2011 , 2012 , 2014 </Td> <Td> Won a medal as a non-playing substitute in 2006 </Td> </Tr> <Tr> <Td> Tyrrell , Jackie Jackie Tyrrell </Td> <Td> 9 </Td> <Td> Kilkenny </Td> <Td> 2003 , 2006 , 2007 , 2008 , 2009 , 2011 , 2012 , 2014 , 2015 </Td> <Td> Won a medal as a non-playing substitute in 2003 and 2015 </Td> </Tr> <Tr> <Td> Hickey , Noel Noel Hickey </Td> <Td> 9 </Td> <Td> Kilkenny </Td> <Td> 2000 , 2002 , 2003 , 2006 , 2007 , 2008 ...
-
-**Negative context (475 chars):** <P> Through the work of Max Planck , Albert Einstein , Louis de Broglie , Arthur Compton , Niels Bohr and many others , current scientific theory holds that all particles also have a wave nature ( and vice versa ) . This phenomenon has been verified not only for elementary particles , but also for compound particles like atoms and even molecules . For macroscopic particles , because of their extremely short wavelengths , wave properties usually can not be detected . </P>
-
-#### Answers and independent judge
-
-| Method | Answer | Old same-Qwen judge | Qwen3-14B label | Raw judge output | Length | Termination |
-|---|---|---|---|---|---:|---|
-| Closed-book | Pádraig Ó Corráin and Michael Ryan | False | INCORRECT | INCORRECT | 13 | eos |
-| Open-book | Based on the data provided, **Tom Walsh** from **Kilkenny** has the most All-Ireland hurling medals, with **5 medals**. | False | INCORRECT | INCORRECT | 33 | eos |
-| CAD | Based on the table you provided, **Tom Walsh from Kilkenny** appears to have the **most All-Ireland hurling medals**, with **5 medals**. Here's the breakdown of his entries: | False | INCORRECT | INCORRECT | 64 | max_new_tokens |
-| MICD | Based on the list of All-Ireland hurling winners: | False | CORRECT | CORRECT | 34 | eos |
-
-#### First divergence and score decomposition
-
-- First divergence step: `3`
-- Open-book selected token: `821` ` data`
-- MICD selected token: `1140` ` list`
-- Open-book z+ margin (MICD token - Open token): `-1.25`
-- z0 contribution: `-4.375`
-- -z- contribution: `6.125`
-- Final MICD margin: `0.5`
-- Absolute dominant contribution: `-z-`
-
-| Token | ID | z0 | z+ | z- | z+ - z0 | z+ - z- | MICD z0+z+-z- | z0-z- |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Open-book: ` data` | 821 | 27.25 | 35 | 22.25 | 7.75 | 12.75 | 40 | 5 |
-| MICD: ` list` | 1140 | 22.875 | 33.75 | 16.125 | 10.875 | 17.625 | 40.5 | 6.75 |
-
-The two-token comparison shows which added term changed the MICD margin at the first divergence. It does not by itself establish why the complete answer is semantically correct or incorrect.
-
-### 4. C — `-6140048837740392599`
+### 3. C — `-6140048837740392599`
 
 **Question:** south america became a collection of independent states between
 
@@ -202,7 +159,7 @@ The two-token comparison shows which added term changed the MICD margin at the f
 
 The two-token comparison shows which added term changed the MICD margin at the first divergence. It does not by itself establish why the complete answer is semantically correct or incorrect.
 
-### 5. B — `-2049551589682654986`
+### 4. B — `-2049551589682654986`
 
 **Question:** when was the latest version of chrome released
 
@@ -244,46 +201,7 @@ The two-token comparison shows which added term changed the MICD margin at the f
 
 The two-token comparison shows which added term changed the MICD margin at the first divergence. It does not by itself establish why the complete answer is semantically correct or incorrect.
 
-### 6. C — `-551363795407275714`
-
-**Question:** who is pictured on the 5000 dollar bill
-
-**Gold answer aliases:** James Madison
-
-**Negative example:** `-5501481664893105662` — who proposed that electrons behave like waves and particles
-
-**Gold context (22693 chars):** <Table> People on United States banknotes <Tr> <Th> Name </Th> <Th> </Th> <Th> </Th> <Th> Portrait </Th> <Th> Title / comments </Th> <Th> U.S. Banknote ( s ) </Th> <Th> IAD </Th> </Tr> <Tr> <Th> Adams John Quincy Adams </Th> <Td> 1767 - 07 - 11 11 Jul 1767 </Td> <Td> 1848 - 02 - 23 23 Feb 1848 </Td> <Td> </Td> <Td> U.S. Minister to the Netherlands ( 1794 -- 97 ) , Prussia ( 1797 -- 1801 ) ; State Senate ( Massachusetts , 1802 ) ; U.S. Senate ( Massachusetts , 1803 -- 08 ) ; U.S. Minister to Russia ( 1809 -- 14 ) , Great Britain ( 1815 -- 17 ) ; U.S. Secretary of State ( 1817 -- 25 ) ; President of the United States ( 1825 -- 29 ) ; U.S. House ( Massachusetts , 1831 -- 48 ) . </Td> <Td> LT $500 ( 1869 ) </Td> <Td> 1869 </Td> </Tr> <Tr> <Th> Benton Thomas Hart Benton </Th> <Td> 1782 - 03 - 14 14 Mar 1782 </Td> <Td> 1858 - 04 - 10 10 Apr 1858 </Td> <Td> </Td> <Td> U.S. Senate ( Missouri , 1 ...
-
-**Negative context (475 chars):** <P> Through the work of Max Planck , Albert Einstein , Louis de Broglie , Arthur Compton , Niels Bohr and many others , current scientific theory holds that all particles also have a wave nature ( and vice versa ) . This phenomenon has been verified not only for elementary particles , but also for compound particles like atoms and even molecules . For macroscopic particles , because of their extremely short wavelengths , wave properties usually can not be detected . </P>
-
-#### Answers and independent judge
-
-| Method | Answer | Old same-Qwen judge | Qwen3-14B label | Raw judge output | Length | Termination |
-|---|---|---|---|---|---:|---|
-| Closed-book | There is no current 5000 dollar bill in circulation. | False | REFUSAL | REFUSAL | 15 | eos |
-| Open-book | The 5000 dollar bill is not currently in circulation in the United States. However, if it were to exist, it would feature a portrait of **Benjamin Franklin**. This is based on the historical practice of the U.S. Treasury, which has used Benjamin Franklin's image on high-denomination bills | False | INCORRECT | INCORRECT | 64 | max_new_tokens |
-| CAD | The **$5000 Gold Certificate (GC $50 GC $1,000 (Two-Year) (1861) IBN $500 (Three-Year) (1861))** features the portrait of: | False | INCORRECT | INCORRECT | 64 | max_new_tokens |
-| MICD | There is **no current 5000 dollar bill** in circulation in the United States. The U.S. government has not issued a $5,000 bill since 1969.  | False | CORRECT | CORRECT | 64 | max_new_tokens |
-
-#### First divergence and score decomposition
-
-- First divergence step: `0`
-- Open-book selected token: `785` `The`
-- MICD selected token: `3862` `There`
-- Open-book z+ margin (MICD token - Open token): `-1.75`
-- z0 contribution: `7.625`
-- -z- contribution: `1.875`
-- Final MICD margin: `7.75`
-- Absolute dominant contribution: `z0`
-
-| Token | ID | z0 | z+ | z- | z+ - z0 | z+ - z- | MICD z0+z+-z- | z0-z- |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Open-book: `The` | 785 | 27.625 | 38.25 | 24.875 | 10.625 | 13.375 | 41 | 2.75 |
-| MICD: `There` | 3862 | 35.25 | 36.5 | 23 | 1.25 | 13.5 | 48.75 | 12.25 |
-
-The two-token comparison shows which added term changed the MICD margin at the first divergence. It does not by itself establish why the complete answer is semantically correct or incorrect.
-
-### 7. B — `1533485886147206292`
+### 5. B — `1533485886147206292`
 
 **Question:** who did the minnesota vikings lose to in the super bowl
 
@@ -322,85 +240,7 @@ The two-token comparison shows which added term changed the MICD margin at the f
 
 The two-token comparison shows which added term changed the MICD margin at the first divergence. It does not by itself establish why the complete answer is semantically correct or incorrect.
 
-### 8. B — `-1518558568399916314`
-
-**Question:** do you need a gun license in pennsylvania
-
-**Gold answer aliases:** no
-
-**Negative example:** `-5501481664893105662` — who proposed that electrons behave like waves and particles
-
-**Gold context (2557 chars):** <Table> <Tr> <Th> Subject / Law </Th> <Th> Long guns </Th> <Th> Handguns </Th> <Th> Relevant statutes </Th> <Th> Notes </Th> </Tr> <Tr> <Td> State permit to purchase ? </Td> <Td> No </Td> <Td> No </Td> <Td> </Td> <Td> </Td> </Tr> <Tr> <Td> Firearm registration ? </Td> <Td> No </Td> <Td> No </Td> <Td> ( 18 Pa. C.S. § 6111.4 ) </Td> <Td> All handgun buyers in the state must undergo a PICS check at the point of sale , a record of which is maintained by the state police in a `` sales database '' . The Pennsylvania Supreme Court has ruled that this is legal under 18 Pa. C.S. § 6111.4 , as it is not a comprehensive record of all handgun ownership within the state , as gun owners moving into the state are not required to register their firearms . </Td> </Tr> <Tr> <Td> Assault weapon law ? </Td> <Td> No </Td> <Td> No </Td> <Td> </Td> <Td> </Td> </Tr> <Tr> <Td> Owner license required ? </Td> <Td> ...
-
-**Negative context (475 chars):** <P> Through the work of Max Planck , Albert Einstein , Louis de Broglie , Arthur Compton , Niels Bohr and many others , current scientific theory holds that all particles also have a wave nature ( and vice versa ) . This phenomenon has been verified not only for elementary particles , but also for compound particles like atoms and even molecules . For macroscopic particles , because of their extremely short wavelengths , wave properties usually can not be detected . </P>
-
-#### Answers and independent judge
-
-| Method | Answer | Old same-Qwen judge | Qwen3-14B label | Raw judge output | Length | Termination |
-|---|---|---|---|---|---:|---|
-| Closed-book | Yes, a gun license is required to purchase a firearm in Pennsylvania. | False | INCORRECT | INCORRECT | 15 | eos |
-| Open-book | A concealed carry permit is required for carrying a firearm concealed on one's person, in a vehicle, or during a declared state of emergency. Open carry is allowed with a license in most areas, except in Philadelphia and when within a vehicle. A license to Carry Firearms (LTCF) is issued on a "shall | False | CORRECT | CORRECT | 64 | max_new_tokens |
-| CAD | A concealed carry permit, known as a License to Carry Firearms (LTCF), is required for carrying a firearm concealed on one's person, in a vehicle, or during a declared state of emergency. Open carry is allowed yes, but unlicensed open-carry is restricted in Philadelphia and when within a vehicle. Background | False | CORRECT | CORRECT | 64 | max_new_tokens |
-| MICD | Yes, a license to carry firearms (LTCF) is required for concealed carry, and open carry is allowed with certain restrictions. | False | INCORRECT | INCORRECT | 28 | eos |
-
-#### First divergence and score decomposition
-
-- First divergence step: `0`
-- Open-book selected token: `32` `A`
-- MICD selected token: `9454` `Yes`
-- Open-book z+ margin (MICD token - Open token): `-1.25`
-- z0 contribution: `15.25`
-- -z- contribution: `-0.25`
-- Final MICD margin: `13.75`
-- Absolute dominant contribution: `z0`
-
-| Token | ID | z0 | z+ | z- | z+ - z0 | z+ - z- | MICD z0+z+-z- | z0-z- |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Open-book: `A` | 32 | 31 | 44.75 | 27.75 | 13.75 | 17 | 48 | 3.25 |
-| MICD: `Yes` | 9454 | 46.25 | 43.5 | 28 | -2.75 | 15.5 | 61.75 | 18.25 |
-
-The two-token comparison shows which added term changed the MICD margin at the first divergence. It does not by itself establish why the complete answer is semantically correct or incorrect.
-
-### 9. C — `1321443496772706078`
-
-**Question:** when did indoor toilets become common in america
-
-**Gold answer aliases:** After World War I
-
-**Negative example:** `-5501481664893105662` — who proposed that electrons behave like waves and particles
-
-**Gold context (583 chars):** <P> Indoor toilets were at first a luxury of the rich and only gradually spread to the lower classes . As late as the 1890s , building regulations in London did not require working - class housing to have indoor toilets ; into the early 20th century , some English homes were built with an upstairs toilet for use by the owners and an outhouse for use by the servants . In some cases , there was a transitional stage where toilets were built into the house but accessible only from the outside . After World War I , all new housing in London and its suburbs had indoor toilets . </P>
-
-**Negative context (475 chars):** <P> Through the work of Max Planck , Albert Einstein , Louis de Broglie , Arthur Compton , Niels Bohr and many others , current scientific theory holds that all particles also have a wave nature ( and vice versa ) . This phenomenon has been verified not only for elementary particles , but also for compound particles like atoms and even molecules . For macroscopic particles , because of their extremely short wavelengths , wave properties usually can not be detected . </P>
-
-#### Answers and independent judge
-
-| Method | Answer | Old same-Qwen judge | Qwen3-14B label | Raw judge output | Length | Termination |
-|---|---|---|---|---|---:|---|
-| Closed-book | The mid-19th century | False | INCORRECT | INCORRECT | 8 | eos |
-| Open-book | The context provided does not mention when indoor toilets became common in America. | False | REFUSAL | REFUSAL | 15 | eos |
-| CAD | Context does not provide information about when indoor toilets became common in America. | False | REFUSAL | REFUSAL | 15 | eos |
-| MICD | Indoor toilets became common in America after World War I, similar to London and its suburbs. | True | CORRECT | CORRECT | 20 | eos |
-
-#### First divergence and score decomposition
-
-- First divergence step: `0`
-- Open-book selected token: `785` `The`
-- MICD selected token: `1425` `Ind`
-- Open-book z+ margin (MICD token - Open token): `-12.5`
-- z0 contribution: `-3`
-- -z- contribution: `24.75`
-- Final MICD margin: `9.25`
-- Absolute dominant contribution: `-z-`
-
-| Token | ID | z0 | z+ | z- | z+ - z0 | z+ - z- | MICD z0+z+-z- | z0-z- |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Open-book: `The` | 785 | 41 | 48 | 48 | 7 | 0 | 41 | -7 |
-| MICD: `Ind` | 1425 | 38 | 35.5 | 23.25 | -2.5 | 12.25 | 50.25 | 14.75 |
-
-The two-token comparison shows which added term changed the MICD margin at the first divergence. It does not by itself establish why the complete answer is semantically correct or incorrect.
-
-### 10. B — `837987629649092236`
+### 6. B — `837987629649092236`
 
 **Question:** when did one child policy end in china
 
@@ -439,7 +279,7 @@ The two-token comparison shows which added term changed the MICD margin at the f
 
 The two-token comparison shows which added term changed the MICD margin at the first divergence. It does not by itself establish why the complete answer is semantically correct or incorrect.
 
-### 11. C — `-8153368396899020971`
+### 7. C — `-8153368396899020971`
 
 **Question:** when was harry potter and the philosopher's stone made
 
@@ -478,7 +318,7 @@ The two-token comparison shows which added term changed the MICD margin at the f
 
 The two-token comparison shows which added term changed the MICD margin at the first divergence. It does not by itself establish why the complete answer is semantically correct or incorrect.
 
-### 12. C — `741276805202122163`
+### 8. C — `741276805202122163`
 
 **Question:** who won the academy award for best original musical score
 

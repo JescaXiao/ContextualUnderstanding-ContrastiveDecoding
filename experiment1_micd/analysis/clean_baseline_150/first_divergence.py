@@ -14,9 +14,9 @@ from pathlib import Path
 import numpy as np
 
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 RUN_DIR = PROJECT_ROOT / "outputs/clean_baseline_150_v2_20260927"
-OUT_DIR = PROJECT_ROOT / "analysis/next_phase_audit"
+OUT_DIR = Path(__file__).resolve().parent
 MANUAL_REVIEW_SIZE = 50
 MANUAL_REVIEW_SEED = 20261001
 

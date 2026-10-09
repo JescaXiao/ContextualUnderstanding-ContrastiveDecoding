@@ -21,12 +21,12 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = SCRIPT_DIR.parents[1]
-ANALYSIS_DIR = PROJECT_ROOT / "analysis" / "next_phase_audit"
+ANALYSIS_DIR = SCRIPT_DIR
 RUN_DIR = PROJECT_ROOT / "outputs" / "clean_baseline_150_v2_20260927"
 RESULTS_PATH = RUN_DIR / "results.jsonl"
 
-sys.path.insert(0, str(PROJECT_ROOT / "analysis"))
-from next_phase_audit import contribution_row, group  # noqa: E402
+sys.path.insert(0, str(SCRIPT_DIR))
+from first_divergence import contribution_row, group  # noqa: E402
 
 
 METHODS = ("closed_book", "open_book", "cad", "micd")
@@ -249,9 +249,12 @@ def write_readable_report(
         for method in METHODS:
             result = record["methods"][method]
             new_judge = judged["methods"][method]
+            final_label = new_judge.get("final_label", new_judge["label"])
+            raw_label = new_judge.get("label")
+            label_text = final_label if raw_label == final_label else f"{final_label} (raw: {raw_label})"
             lines.append(
                 f"| {METHOD_LABELS[method]} | {md_cell(short(result['answer'], 400))} | "
-                f"{result.get('judge', {}).get('correct')} | {new_judge['label'] or 'UNPARSED'} | "
+                f"{result.get('judge', {}).get('correct')} | {label_text or 'UNPARSED'} | "
                 f"{md_cell(new_judge['raw'])} | {result['generation_length']} | {result['termination_reason']} |"
             )
         lines += ["", "#### First divergence and score decomposition", ""]

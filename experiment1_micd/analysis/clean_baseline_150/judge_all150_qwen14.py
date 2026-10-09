@@ -15,11 +15,10 @@ from transformers import AutoTokenizer
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = SCRIPT_DIR.parents[1]
-ANALYSIS_DIR = PROJECT_ROOT / "analysis" / "next_phase_audit"
+ANALYSIS_DIR = SCRIPT_DIR
 
 sys.path.insert(0, str(SCRIPT_DIR))
-sys.path.insert(0, str(PROJECT_ROOT / "analysis"))
-import judge_bc_qwen14 as judge  # noqa: E402
+import judge_helpers as judge  # noqa: E402
 
 
 def independent_group(judge_row):

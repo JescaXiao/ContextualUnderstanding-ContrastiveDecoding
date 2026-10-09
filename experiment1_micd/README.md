@@ -1,4 +1,4 @@
-# Experiment 1: MICD on NQ
+# MICD Reproduction on Natural Questions
 
 This is an independent, lightweight runner for the fixed experiment design:
 
@@ -33,8 +33,69 @@ For the current clean-150 baseline, `c-` is a fixed negative condition: all
 particles`). This is not a random-negative-context experiment. The Stage 2
 scripts provide separate random, fixed, permutation, and most-distant modes.
 
-The independent Qwen3-14B-AWQ evaluation rejudges all 150 records before
-selecting B/C cases; it does not reuse the earlier same-Qwen B/C subset.
+The canonical clean-150 analysis is now contained entirely in
+`analysis/clean_baseline_150/`. It uses saved Qwen3-14B-AWQ labels, explicitly
+separates whether the model answered, whether the answer is correct, and
+whether it refused, and keeps refusal pairs outside the primary A/B/C/D groups.
+
+## Project Structure
+
+```text
+experiment1_micd/
+├── README.md
+├── config.py                         # shared fixed defaults
+├── prepare_nq.py                     # original NQ -> experiment TSV
+├── run.py                            # Stage 1 four-method runner
+├── clean_baseline_150.py             # clean 150-example comparison
+├── stage2_cminus.py                  # Stage 2 c- variants
+├── experiment2_random_cminus.py      # earlier random-c- experiment
+├── postprocess_experiment2.py        # postprocess saved Experiment 2 results
+├── single_example.py                 # readable one-example analysis
+├── test_model.py                     # local model/GPU smoke check
+├── dataset/                          # local prepared NQ data (not committed)
+├── outputs/                          # generated results and traces (not committed)
+└── analysis/
+    ├── clean_baseline_150/            # canonical corrected 150-example analysis
+    ├── distance_delta_z_2000/         # final 2,000-record distance analysis
+    ├── distance_delta_z_full/         # earlier 400-record distance analysis
+    ├── stage2_distance/               # Stage 2 exploratory distance analysis
+    ├── experiment_comparison/         # Stage 1/2 descriptive comparison
+    ├── mechanism_v1/                  # earlier mechanism analysis
+    └── evaluation_v2/                 # earlier Stage 1/2 evaluator comparison
+```
+
+Generated model weights, original NQ data, outputs, NPZ traces, large analysis
+tables, and figures are excluded from Git by the repository `.gitignore`.
+
+## Experiment Entry Points
+
+- `run.py`: Closed-book, Open-book, CAD, and MICD with full token traces.
+- `clean_baseline_150.py`: the shared-prompt 150-example comparison.
+- `stage2_cminus.py`: Random, Fixed, Fixed + Permutation, and Most Distant
+  negative-context conditions.
+- `single_example.py`: readable token-level report for one example.
+- `analysis/clean_baseline_150/evaluate_existing.py`: corrected offline
+  evaluation of the existing 150 answers; it does not run a model.
+- `analysis/distance_delta_z_2000/analyze_2000.py`: offline 2,000-record
+  distance-to-logit-difference analysis.
+
+## Canonical Clean-150 Result
+
+The primary corrected Open-book-to-MICD classification is:
+
+| Outcome | Count |
+|---|---:|
+| A: Open correct, MICD correct | 126 |
+| B: Open correct, MICD incorrect | 4 |
+| C: Open incorrect, MICD correct | 4 |
+| D: Open incorrect, MICD incorrect | 12 |
+| Refusal in either answer | 4 |
+
+The corresponding method totals are Open-book `130/150`, CAD `126/150`, and
+MICD `131/150` under the corrected saved-judge evaluation. These totals are
+descriptive for this fixed-c- run. See
+`analysis/clean_baseline_150/evaluation_report.md` for definitions and known
+limitations.
 
 ## Preparing Official NQ
 

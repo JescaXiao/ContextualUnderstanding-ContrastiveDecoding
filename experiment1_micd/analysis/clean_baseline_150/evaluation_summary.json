@@ -1,0 +1,62 @@
+{
+  "source_results": "outputs/clean_baseline_150_v2_20260927/results.jsonl",
+  "judge_source": "analysis/clean_baseline_150/qwen14_judge_all150.jsonl",
+  "records": 150,
+  "rows": 600,
+  "no_model_run": true,
+  "paired_micd": {
+    "B": 4,
+    "D": 12,
+    "A": 126,
+    "C": 4,
+    "REFUSAL_IN_PAIR": 4
+  },
+  "paired_cad": {
+    "A": 123,
+    "D": 14,
+    "REFUSAL_IN_PAIR": 6,
+    "C": 2,
+    "B": 5
+  },
+  "paired_micd_correctness_only": {
+    "B": 4,
+    "D": 15,
+    "A": 126,
+    "C": 5
+  },
+  "paired_cad_correctness_only": {
+    "A": 123,
+    "D": 17,
+    "C": 3,
+    "B": 7
+  },
+  "final_correct": {
+    "closed_book": 71,
+    "open_book": 130,
+    "cad": 126,
+    "micd": 131
+  },
+  "final_class_counts": {
+    "closed_book": {
+      "CORRECT": 71,
+      "INCORRECT": 78,
+      "REFUSAL": 1
+    },
+    "open_book": {
+      "CORRECT": 130,
+      "INCORRECT": 17,
+      "REFUSAL": 3
+    },
+    "cad": {
+      "CORRECT": 126,
+      "INCORRECT": 20,
+      "REFUSAL": 4
+    },
+    "micd": {
+      "INCORRECT": 17,
+      "CORRECT": 131,
+      "REFUSAL": 2
+    }
+  },
+  "corrections": 4
+}

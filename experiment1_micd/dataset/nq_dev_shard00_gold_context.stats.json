@@ -1,0 +1,8 @@
+{
+  "input_files": 1,
+  "raw_examples": 1119,
+  "valid_examples": 597,
+  "no_valid_answer": 176,
+  "no_valid_gold_context": 522,
+  "rejected_examples": 522
+}
