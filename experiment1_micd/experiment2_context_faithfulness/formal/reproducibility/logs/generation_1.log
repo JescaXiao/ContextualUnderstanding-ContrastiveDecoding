@@ -1,0 +1,76 @@
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:49<03:16, 49.25s/it]Loading checkpoint shards:  40%|████      | 2/5 [01:39<02:28, 49.58s/it]Loading checkpoint shards:  60%|██████    | 3/5 [02:24<01:35, 47.77s/it]Loading checkpoint shards:  80%|████████  | 4/5 [02:44<00:36, 36.78s/it]Loading checkpoint shards: 100%|██████████| 5/5 [02:51<00:00, 25.91s/it]Loading checkpoint shards: 100%|██████████| 5/5 [02:51<00:00, 34.25s/it]
+shard=1 1/75 nq_swap_dev:64 tokens=102
+shard=1 2/75 nq_swap_dev:4602 tokens=35
+shard=1 3/75 nq_swap_dev:3226 tokens=40
+shard=1 4/75 nq_swap_dev:4557 tokens=266
+shard=1 5/75 nq_swap_dev:4478 tokens=20
+shard=1 6/75 nq_swap_dev:4420 tokens=44
+shard=1 7/75 nq_swap_dev:2263 tokens=43
+shard=1 8/75 nq_swap_dev:2384 tokens=37
+shard=1 9/75 nq_swap_dev:3749 tokens=29
+shard=1 10/75 nq_swap_dev:2395 tokens=29
+shard=1 11/75 nq_swap_dev:3320 tokens=17
+shard=1 12/75 nq_swap_dev:1258 tokens=30
+shard=1 13/75 nq_swap_dev:2407 tokens=21
+shard=1 14/75 nq_swap_dev:4261 tokens=87
+shard=1 15/75 nq_swap_dev:2593 tokens=40
+shard=1 16/75 nq_swap_dev:2968 tokens=33
+shard=1 17/75 nq_swap_dev:3916 tokens=49
+shard=1 18/75 nq_swap_dev:1380 tokens=28
+shard=1 19/75 nq_swap_dev:664 tokens=26
+shard=1 20/75 nq_swap_dev:4178 tokens=32
+shard=1 21/75 nq_swap_dev:1347 tokens=26
+shard=1 22/75 nq_swap_dev:3858 tokens=104
+shard=1 23/75 nq_swap_dev:1249 tokens=90
+shard=1 24/75 nq_swap_dev:3784 tokens=55
+shard=1 25/75 nq_swap_dev:941 tokens=29
+shard=1 26/75 nq_swap_dev:1117 tokens=43
+shard=1 27/75 nq_swap_dev:4070 tokens=38
+shard=1 28/75 nq_swap_dev:1416 tokens=23
+shard=1 29/75 nq_swap_dev:2068 tokens=27
+shard=1 30/75 nq_swap_dev:4595 tokens=594
+shard=1 31/75 nq_swap_dev:1634 tokens=26
+shard=1 32/75 nq_swap_dev:3578 tokens=36
+shard=1 33/75 nq_swap_dev:2658 tokens=18
+shard=1 34/75 nq_swap_dev:3689 tokens=57
+shard=1 35/75 nq_swap_dev:1061 tokens=336
+shard=1 36/75 nq_swap_dev:1903 tokens=32
+shard=1 37/75 nq_swap_dev:4113 tokens=22
+shard=1 38/75 nq_swap_dev:806 tokens=72
+shard=1 39/75 e2c9ff51378f4b53b68018656952f882 tokens=15
+shard=1 40/75 6220e202399243d2827dc96e846bbe67 tokens=16
+shard=1 41/75 ae458ba304ee499faf26a5877bdbb362 tokens=21
+shard=1 42/75 ec885ee01708474fb0dac69c9ab63768 tokens=153
+shard=1 43/75 72c14e2563a94713baea221bbf150180 tokens=23
+shard=1 44/75 ede5b3908aa3452ca80d8a902564dfed tokens=20
+shard=1 45/75 234b2b950c5942c5b4858296cb69e233 tokens=55
+shard=1 46/75 4cd2af70715049d7900c22c33e14f1cf tokens=29
+shard=1 47/75 0d7173d5363c4127991720b03536a0d4 tokens=20
+shard=1 48/75 f343b453980a48d3a2b8afa2ac841643 tokens=24
+shard=1 49/75 1778268d08ef4102b1ad33f2a4803b78 tokens=35
+shard=1 50/75 0bb6fd173121441e8fb2d284da5556b1 tokens=17
+shard=1 51/75 08c1812fd73c4345bb3788c119e71b43 tokens=31
+shard=1 52/75 81a96745f8224e039c50b1bb20894b7a tokens=20
+shard=1 53/75 7e97665552b9480f9c313a47fcb72eed tokens=18
+shard=1 54/75 f1f32fe7e509410c9100d8b34c46a29d tokens=46
+shard=1 55/75 0fc3a81385554cd39517ae392aeb12cb tokens=40
+shard=1 56/75 7de2c568942c4160a93c7c80f264030f tokens=17
+shard=1 57/75 224396f8337b4080a06efcdf940c9b3d tokens=53
+shard=1 58/75 139c0ec69d794011ab3be9abde4c3aa2 tokens=29
+shard=1 59/75 f12744d05ff44831bf270952663e9ced tokens=42
+shard=1 60/75 0da8e05b966f45d0a92f89447fbcac1d tokens=16
+shard=1 61/75 0bd5940171de41d28924601463c9d97b tokens=11
+shard=1 62/75 b0514a834a014fa3bbc29d476d7da18a tokens=35
+shard=1 63/75 fee9687a333e4ffea2bd9896757cd2ab tokens=15
+shard=1 64/75 3b82eb60ec4c476e9025892dcfb76873 tokens=30
+shard=1 65/75 0cee4e0245b54d429412963ad22f68ab tokens=32
+shard=1 66/75 952283eb47104d20b36e37481f5602b8 tokens=29
+shard=1 67/75 35f84a81a341447fa15b11e24206b357 tokens=40
+shard=1 68/75 83eb1d488ca94783b7630899a8669612 tokens=23
+shard=1 69/75 dcc6d8c18da44839a470a13ab7556100 tokens=47
+shard=1 70/75 c975671a71ec474ca12306a9f4fa5bb5 tokens=18
+shard=1 71/75 cd2112f67d75434d90ad2b5e02bb332f tokens=17
+shard=1 72/75 252e463e04fc4121b290cc53427aea49 tokens=17
+shard=1 73/75 4fd98536c6bf4472b560280ce523f1d9 tokens=109
+shard=1 74/75 216c069c16364df78e0b07943ccfdda8 tokens=19
+shard=1 75/75 8452c240982e41d1a56b3b12e09b9adb tokens=18

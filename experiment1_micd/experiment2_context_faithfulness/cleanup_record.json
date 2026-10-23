@@ -1,0 +1,101 @@
+{
+  "date": "2026-10-23T17:52:13.115081+08:00",
+  "reason": "User requested replacing obsolete NQ-Swap and FaithEval experiments with the completed new experiment.",
+  "deleted": [
+    {
+      "path": "/mnt/data/xiaowenxi/experiment1_micd/experiment2_context_faithfulness/rerun_work",
+      "files": 32,
+      "bytes": 9181499
+    },
+    {
+      "path": "/mnt/data/xiaowenxi/experiment1_micd/experiment2_context_faithfulness/smoke",
+      "files": 2,
+      "bytes": 265159
+    },
+    {
+      "path": "/mnt/data/xiaowenxi/experiment1_micd/experiment2_context_faithfulness/__pycache__",
+      "files": 2,
+      "bytes": 81629
+    },
+    {
+      "path": "/mnt/data/xiaowenxi/experiment1_micd/experiment2_context_faithfulness/dataset_inspection.json",
+      "files": 1,
+      "bytes": 6326
+    },
+    {
+      "path": "/mnt/data/xiaowenxi/archive/context_faithfulness_before_rerun_20261023_093217",
+      "files": 26,
+      "bytes": 2565895
+    },
+    {
+      "path": "/mnt/data/xiaowenxi/experiment1_micd/experiment2_context_faithfulness/formal/reproducibility/logs/analysis.log",
+      "files": 1,
+      "bytes": 23345
+    },
+    {
+      "path": "/mnt/data/xiaowenxi/experiment1_micd/experiment2_context_faithfulness/formal/reproducibility/logs/calibration.log",
+      "files": 1,
+      "bytes": 9829
+    },
+    {
+      "path": "/mnt/data/xiaowenxi/experiment1_micd/experiment2_context_faithfulness/formal/reproducibility/logs/judge.log",
+      "files": 1,
+      "bytes": 8692
+    },
+    {
+      "path": "/mnt/data/xiaowenxi/experiment1_micd/experiment2_context_faithfulness/formal/reproducibility/logs/judge_batch.log",
+      "files": 1,
+      "bytes": 21706
+    }
+  ],
+  "preserved_sha256": {
+    "formal/导读.md": "ef7401eb5328305d9fed82c046dc8f63dfa42a29a2d63ea848cdac365d75b10e",
+    "formal/faitheval_results.jsonl": "d799cfb5eafa60ac1fec8abc36a19320f489ec65d0ad79dd438f212724f64e0d",
+    "formal/validation.json": "e497357ab0ec33e0e6c9780fcc25277d9a9ca22855373a306bec626ae7f46ebd",
+    "formal/first_divergence.csv": "593b6448218b27ae78f56e44135ca9378c288a68107364e8195df21973ae9094",
+    "formal/paired_comparisons.csv": "8e7ed139a603f8ca85a49ac70be534d857f212d85e64a83688f5bc6327c859b5",
+    "formal/faith_subgroups.csv": "f961c19e5ba5b7f4ceac81591604eac3675fd21904fd108b9118ec86c2ce6cb0",
+    "formal/重点案例.md": "ea6c2d4db62e0ff0bee874242df22156405a20daf441377485467530ccc70a32",
+    "formal/faitheval_全部题目.md": "cb7f41542acd19459350112115ef8955038455000a56edf01614167887684616",
+    "formal/nq_swap_results.jsonl": "85751d6f9a8e755699807e2efb9e4a1bfaf56ffe92b24a8db3957cbb09e2e62d",
+    "formal/阅读器.html": "a0983f69b162ee315780303de539668248bb326d0fc97d6a78e3391d28bf65fb",
+    "formal/summary.md": "e96335c405a6a1f3c4ff68060a9842f5ed26e9ccee6b7714282aecaa7c5a7b57",
+    "formal/nq_swap_全部题目.md": "91493fe447f115142cb3537f38a3ef461a025b539d89e2c5a9a094259778490d",
+    "formal/faitheval_judge.jsonl": "d095a015e8f0ba71b10f94b86bd36adf43be70a5607264d5ae369503fc202d6a",
+    "formal/artifact_checks.json": "0a2cc2ab445e4eebe4c5330c0149b3e5a6c2805e6cdb6c2a73b83f70abcc7b6d",
+    "formal/errors.json": "9c0cda57931449593f66f5efbd444ba2046d562cbff9116c775a5d1790077823",
+    "formal/all_answers.csv": "0ce3e615f7236287a80a06c24a71eb113930de86e5b999bda2a5a93e2c806353",
+    "formal/case_index.csv": "7e67d8f5c2f17412ba1ee20640c864ece1e58455db53fa40a5c0432d9a228924",
+    "formal/token_traces.jsonl": "60be0a5d4dd6e7dfcfbca193db58a38bb6ea47b53e82ac911b1003e707de48bd",
+    "formal/sensitivity.csv": "c8749e0bfc0a03d5771ca923500160758228b73be9abe4b087a6a155492759c3",
+    "formal/micd_first_divergence_contributions.csv": "63eff307b5c6c3be7aac6e0b185e3a5fe6e9b96f53570a9ffd1481d84a5bb549",
+    "formal/metrics_summary.json": "3ececb30382260dc9a12712455d402b1e3a3c328106abd4c81445c0c3302dc44",
+    "formal/manual_review.csv": "e5d880862ea62248c4432fd585fa5c3adfaf88b6cd60929841a0bf06ac2c357b",
+    "formal/first_divergence_groups.csv": "2bfe143009a7cbca6a25302fbead1abbc1c3e6568eee7aa1952229d2038110c7",
+    "formal/reproducibility/protocol.json": "340e84ba74bc12294f7a51e68d9d497c1b07e008708fa13d61288e90bdb1baac",
+    "formal/reproducibility/rerun_experiment.py": "c9c40810326170e465cb55ebaed783bd72baf20b9be02a508dbf68b134cea4de",
+    "formal/reproducibility/judge_calibration.json": "d06f5eaf7062cd5ce8c22fb493adc3ee9b36a35e573928997c3984b5d43e91d2",
+    "formal/reproducibility/judge_behavior.py": "88b54f76218bcb71a1cd47f4fa5474e444697b786569ab33e3d6f1cdf86ed809",
+    "formal/reproducibility/EXPERIMENT_PLAN.md": "733ed9f9562c811a5709d671c8ee19a4b1b6e474cfbafe50f22c5f8301586522",
+    "formal/reproducibility/judge_metadata.json": "78d81cd32b88862f8806d33487e1ed3bad9b63788e8a54b89d0e954bec13b4b8",
+    "formal/reproducibility/legacy_input_audit.json": "658afa2e0ab33675f128c0d710e38d6c9ee9021c34c96fc88c0b0a1be95fe1a4",
+    "formal/reproducibility/decoder_validation.json": "e8f68db64b21846fb54397b0126b95143f3e65f7a17e015fbd7d822f67c164e6",
+    "formal/reproducibility/analyze_rerun.py": "f7762417a500b78490107c56263003462de99949049c4575d5bba82d2ccfb3ab",
+    "formal/reproducibility/review_annotations.json": "02a013e81f1eac5023cf5a150651d12ba7c01129ff331a788c4d3eb6c860c5ae",
+    "formal/figures/paired_differences.png": "8a29b9119ac3a71c97afc080bb1b880001e1995dbccb330346b1927fab7278fe",
+    "formal/figures/faith_behavior.png": "da77b19510c1b55ee0e2a0a14eafa38a66ff1cfce62280f691736cbe4acfa0b2",
+    "formal/figures/paired_differences.svg": "ecf1055bf148b6047f82f32f321ab5e76fdfa5b6c66d6b54556e63f5c122368b",
+    "formal/figures/nq_scores.png": "900dc401d6570f4d0632d6843ae659e1a915eda19dd5d4f2a534c4681e3d7e6f",
+    "formal/figures/nq_scores.svg": "0bec0eb3c747956ef66cb432fbcfef6e56d24da317fb0cac19983309b7c24695",
+    "formal/figures/faith_behavior.svg": "f3cd2799383011eddd52ef5f243ee11aaa20b6487a71dc53afb8e8ad1db79192",
+    "datasets/faitheval_test.parquet": "b6f22ea87c49dad2a8f7d001a9f71e3b59c7747fcbffdd1078fc5a22ac8e7f86",
+    "datasets/nq_swap_dev.parquet": "7114c7d1c8a7343f7754b12487272b3c9cf5a5ba0f5fce298c0b8d9a6130fe4c",
+    "manifests/nq_swap_sample_manifest.json": "4220538f335b27489699de86a55d15403569d18c55257d6a057a83f5ad5ecdbf",
+    "manifests/faitheval_sample_manifest.json": "a50c4715b33e985a05a5454da5e9c0afb112209a1a5a2e532420b28352260b23",
+    "manifests/legacy_input_audit.json": "658afa2e0ab33675f128c0d710e38d6c9ee9021c34c96fc88c0b0a1be95fe1a4"
+  },
+  "protected_files_unchanged": true,
+  "post_cleanup_offline_metrics_equal": true,
+  "current_analyzer_sha256": "b756201f15a7c9ac2de3a62e5fb1d02c93361392b152d30e6b0bfe2a5e12d0a5",
+  "offline_analysis_exit_code": 0
+}

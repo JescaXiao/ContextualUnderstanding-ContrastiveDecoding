@@ -269,7 +269,8 @@ def generate_trace(
 
 
 def answer_from_ids(tokenizer, ids: Iterable[int]) -> str:
-    return tokenizer.decode(list(ids), skip_special_tokens=True).strip().split("\n", 1)[0]
+    """Decode the complete generated continuation, preserving newlines."""
+    return tokenizer.decode(list(ids), skip_special_tokens=True).strip()
 
 
 def run(args: argparse.Namespace) -> None:

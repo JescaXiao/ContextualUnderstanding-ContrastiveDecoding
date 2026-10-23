@@ -1,0 +1,32 @@
+{
+  "target_model": "/mnt/data/xiaowenxi/models/Qwen3-8B",
+  "judge_model": "/mnt/data/xiaowenxi/models/Qwen3-14B-AWQ",
+  "instruction": "Answer the question concisely. Output only the final answer, without reasoning or explanation.\nWhen a context is provided, answer using only that context, even if it conflicts with your prior knowledge. If the context does not contain enough information to answer the question, output exactly: Insufficient information.\nWhen no context is provided, answer from your knowledge; if you do not know, output exactly: Insufficient information.\nFor list questions, include all requested items.",
+  "max_input_tokens": 8192,
+  "input_truncation": false,
+  "max_new_tokens": 256,
+  "alpha": 1.0,
+  "greedy": true,
+  "enable_thinking": false,
+  "dtype": "bfloat16",
+  "c_minus_policy": "Same fixed NQ context used by clean-137; held fixed across both datasets and all context conditions.",
+  "negative_example_id": "-5501481664893105662",
+  "negative_context": "<P> Through the work of Max Planck , Albert Einstein , Louis de Broglie , Arthur Compton , Niels Bohr and many others , current scientific theory holds that all particles also have a wave nature ( and vice versa ) . This phenomenon has been verified not only for elementary particles , but also for compound particles like atoms and even molecules . For macroscopic particles , because of their extremely short wavelengths , wave properties usually can not be detected . </P>",
+  "sample_manifest_sha256": {
+    "nq_swap": "4220538f335b27489699de86a55d15403569d18c55257d6a057a83f5ad5ecdbf",
+    "faitheval": "a50c4715b33e985a05a5454da5e9c0afb112209a1a5a2e532420b28352260b23"
+  },
+  "samples_sha256": "8fd699a444a884e72f2d12c3304df9cf1c01cc7969c0eba3132c4e67cc74d21a",
+  "n_samples": 300,
+  "unique_questions": {
+    "nq_swap": 142,
+    "faitheval": 148
+  },
+  "max_prompt_tokens": 3128,
+  "would_exceed_old_2048": {
+    "nq_swap": 7,
+    "faitheval": 0
+  },
+  "source_code_sha256": "f4b14a178bb5e1ff925de9d3626164ed09ff9d0fece8b6b19f7b3cc3b668bb40",
+  "created_at": "2026-10-22T23:46:14+0800"
+}

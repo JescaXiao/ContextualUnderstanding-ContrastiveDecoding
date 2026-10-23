@@ -1,0 +1,901 @@
+﻿dataset,sample_id,question,method,step,identical_tokens,shared_prefix,open_token,contrast_token,candidate_logit_differences,combined_margin
+nq_swap,nq_swap_dev:3331,when was the last time the crows were in the grand final,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3331,when was the last time the crows were in the grand final,micd_original,0,,,1,2,"{""z0"": 16.5, ""zp"": -9.75, ""zm"": -1.0}",7.75
+nq_swap,nq_swap_dev:3331,when was the last time the crows were in the grand final,cad_swapped,0,,,2,<P,"{""z0"": -42.25, ""zp"": -19.0}",4.25
+nq_swap,nq_swap_dev:3331,when was the last time the crows were in the grand final,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:64,when were the winnie the pooh books written,cad_original,0,,,The,1,"{""z0"": -11.75, ""zp"": -1.0}",9.75
+nq_swap,nq_swap_dev:64,when were the winnie the pooh books written,micd_original,0,,,The,1,"{""z0"": -11.75, ""zp"": -1.0, ""zm"": -16.75}",4.0
+nq_swap,nq_swap_dev:64,when were the winnie the pooh books written,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:64,when were the winnie the pooh books written,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:413,who was defeated in the french and indian war,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:413,who was defeated in the french and indian war,micd_original,1,,France,<|im_end|>, and,"{""z0"": 15.25, ""zp"": -0.875, ""zm"": 12.25}",2.125
+nq_swap,nq_swap_dev:413,who was defeated in the french and indian war,cad_swapped,2,,Hyderabad, and,<|im_end|>,"{""z0"": -15.625, ""zp"": -5.875}",3.875
+nq_swap,nq_swap_dev:413,who was defeated in the french and indian war,micd_swapped,0,,,Hy,Great,"{""z0"": 24.25, ""zp"": -5.5, ""zm"": 8.875}",9.875
+nq_swap,nq_swap_dev:11,who is the leader of the ontario pc party,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:11,who is the leader of the ontario pc party,micd_original,0,,,Inc,Patrick,"{""z0"": 9.25, ""zp"": -4.25, ""zm"": -9.375}",14.375
+nq_swap,nq_swap_dev:11,who is the leader of the ontario pc party,cad_swapped,0,,,John,Inc,"{""z0"": -9.375, ""zp"": -3.5}",2.375
+nq_swap,nq_swap_dev:11,who is the leader of the ontario pc party,micd_swapped,4,,John Roberts MPP,<|im_end|>, is,"{""z0"": -0.875, ""zp"": -1.25, ""zm"": -5.75}",3.625
+nq_swap,nq_swap_dev:353,who was the sixteenth century physician who published,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:353,who was the sixteenth century physician who published,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:353,who was the sixteenth century physician who published,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:353,who was the sixteenth century physician who published,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4602,who made the nuclear model of an atom,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:4602,who made the nuclear model of an atom,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:4602,who made the nuclear model of an atom,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4602,who made the nuclear model of an atom,micd_swapped,0,,,James,Er,"{""z0"": 9.875, ""zp"": -15.5, ""zm"": -8.625}",3.0
+nq_swap,nq_swap_dev:4350,how many episodes in series 7 of game of thrones are there,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:4350,how many episodes in series 7 of game of thrones are there,micd_original,1,,7,<|im_end|>, episodes,"{""z0"": 4.25, ""zp"": -6.5, ""zm"": -11.0}",8.75
+nq_swap,nq_swap_dev:4350,how many episodes in series 7 of game of thrones are there,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4350,how many episodes in series 7 of game of thrones are there,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:562,who played harley in harley davidson and the marlboro man,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:562,who played harley in harley davidson and the marlboro man,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:562,who played harley in harley davidson and the marlboro man,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:562,who played harley in harley davidson and the marlboro man,micd_swapped,2,,Michael Rosen,<|im_end|>, played,"{""z0"": 9.1875, ""zp"": -0.25, ""zm"": 7.6875}",1.25
+nq_swap,nq_swap_dev:1823,what territory is spain and the united kingdom in a dispute over,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1823,what territory is spain and the united kingdom in a dispute over,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1823,what territory is spain and the united kingdom in a dispute over,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1823,what territory is spain and the united kingdom in a dispute over,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3226,which state is located in the centre of india,cad_original,3,,Madhya Pradesh,<|im_end|>, and,"{""z0"": -21.4375, ""zp"": -10.625}",0.1875
+nq_swap,nq_swap_dev:3226,which state is located in the centre of india,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3226,which state is located in the centre of india,cad_swapped,0,,,Ins,Super,"{""z0"": -24.8125, ""zp"": -9.25}",6.3125
+nq_swap,nq_swap_dev:3226,which state is located in the centre of india,micd_swapped,0,,,Ins,Ind,"{""z0"": -9.125, ""zp"": -6.5, ""zm"": -26.5}",10.875
+nq_swap,nq_swap_dev:411,who was defeated in the french and indian war,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:411,who was defeated in the french and indian war,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:411,who was defeated in the french and indian war,cad_swapped,1,,France, and,<|im_end|>,"{""z0"": -15.25, ""zp"": -3.25}",8.75
+nq_swap,nq_swap_dev:411,who was defeated in the french and indian war,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1399,when did canada get rid of the death penalty,cad_original,4,,1963,<|im_end|>, and,"{""z0"": -13.0, ""zp"": -1.75}",9.5
+nq_swap,nq_swap_dev:1399,when did canada get rid of the death penalty,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1399,when did canada get rid of the death penalty,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1399,when did canada get rid of the death penalty,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1883,the recipient of first jnanpith award was an author which language,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1883,the recipient of first jnanpith award was an author which language,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1883,the recipient of first jnanpith award was an author which language,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1883,the recipient of first jnanpith award was an author which language,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4557,where was the tv show in the heat of the night filmed,cad_original,0,,,The,d,"{""z0"": -22.125, ""zp"": -9.625}",2.875
+nq_swap,nq_swap_dev:4557,where was the tv show in the heat of the night filmed,micd_original,3,,The TV show," """, *,"{""z0"": 4.75, ""zp"": -4.5, ""zm"": -1.5}",1.75
+nq_swap,nq_swap_dev:4557,where was the tv show in the heat of the night filmed,cad_swapped,0,,,The,Ham,"{""z0"": -17.875, ""zp"": -2.5}",12.875
+nq_swap,nq_swap_dev:4557,where was the tv show in the heat of the night filmed,micd_swapped,0,,,The,Ham,"{""z0"": -17.875, ""zp"": -2.5, ""zm"": -24.5625}",4.1875
+nq_swap,nq_swap_dev:4585,who is the drummer for guns and roses,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:4585,who is the drummer for guns and roses,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:4585,who is the drummer for guns and roses,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4585,who is the drummer for guns and roses,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1908,who has won the most superbowls as a player,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1908,who has won the most superbowls as a player,micd_original,0,,,Ins,Bill,"{""z0"": -4.0, ""zp"": -22.0, ""zm"": -40.5}",14.5
+nq_swap,nq_swap_dev:1908,who has won the most superbowls as a player,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1908,who has won the most superbowls as a player,micd_swapped,0,,,Ins,Joe,"{""z0"": 1.125, ""zp"": -15.75, ""zm"": -39.625}",25.0
+nq_swap,nq_swap_dev:611,who played lead guitar on 25 or 6 to 4,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:611,who played lead guitar on 25 or 6 to 4,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:611,who played lead guitar on 25 or 6 to 4,cad_swapped,0,,,Ins,Her,"{""z0"": -14.75, ""zp"": -3.5}",7.75
+nq_swap,nq_swap_dev:611,who played lead guitar on 25 or 6 to 4,micd_swapped,0,,,Ins,Her,"{""z0"": -14.75, ""zp"": -3.5, ""zm"": -40.625}",22.375
+nq_swap,nq_swap_dev:4478,how many states have a cracker barrel restaurant,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:4478,how many states have a cracker barrel restaurant,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:4478,how many states have a cracker barrel restaurant,cad_swapped,0,,,5,five,"{""z0"": -24.3125, ""zp"": -0.75}",22.8125
+nq_swap,nq_swap_dev:4478,how many states have a cracker barrel restaurant,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2586,who were the twins that played for kentucky,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:2586,who were the twins that played for kentucky,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:2586,who were the twins that played for kentucky,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2586,who were the twins that played for kentucky,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3583,who sang on the back in black album,cad_original,2,,Brian Johnson,",", --,"{""z0"": -31.125, ""zp"": -10.0}",11.125
+nq_swap,nq_swap_dev:3583,who sang on the back in black album,micd_original,12,,"Brian Johnson, Malcolm Young, Cliff Williams, and Phil Rudd",.,<|im_end|>,"{""z0"": -7.75, ""zp"": -5.875, ""zm"": -16.375}",2.75
+nq_swap,nq_swap_dev:3583,who sang on the back in black album,cad_swapped,2,,Val Avery,",",<|im_end|>,"{""z0"": -13.125, ""zp"": -1.75}",9.625
+nq_swap,nq_swap_dev:3583,who sang on the back in black album,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:938,delhi is on the banks of which river,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:938,delhi is on the banks of which river,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:938,delhi is on the banks of which river,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:938,delhi is on the banks of which river,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4420,mount everest is part of what mountain range,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:4420,mount everest is part of what mountain range,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:4420,mount everest is part of what mountain range,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4420,mount everest is part of what mountain range,micd_swapped,5,,Mahalangur Himal, sub,<|im_end|>,"{""z0"": -1.0, ""zp"": -2.875, ""zm"": -8.1875}",4.3125
+nq_swap,nq_swap_dev:1046,where do they grow hops in the us,cad_original,18,,"Yakima (Washington), Willamette (Oregon), and western Canyon County, Idaho",., (,"{""z0"": -10.125, ""zp"": -2.0}",6.125
+nq_swap,nq_swap_dev:1046,where do they grow hops in the us,micd_original,0,,,Y,Washington,"{""z0"": 11.9375, ""zp"": -12.25, ""zm"": -1.625}",1.3125
+nq_swap,nq_swap_dev:1046,where do they grow hops in the us,cad_swapped,3,,Yakima,",", (,"{""z0"": -14.375, ""zp"": -5.0}",4.375
+nq_swap,nq_swap_dev:1046,where do they grow hops in the us,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:681,when was the immigration act passed in canada,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:681,when was the immigration act passed in canada,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:681,when was the immigration act passed in canada,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:681,when was the immigration act passed in canada,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2808,who played the original steve mcgarrett on hawaii five-o,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:2808,who played the original steve mcgarrett on hawaii five-o,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:2808,who played the original steve mcgarrett on hawaii five-o,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2808,who played the original steve mcgarrett on hawaii five-o,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2263,when did sussex split into east and west,cad_original,6,,In 1832,.,<|im_end|>,"{""z0"": -4.875, ""zp"": -1.75}",1.375
+nq_swap,nq_swap_dev:2263,when did sussex split into east and west,micd_original,0,,,In,1,"{""z0"": -2.0, ""zp"": -2.25, ""zm"": -14.125}",9.875
+nq_swap,nq_swap_dev:2263,when did sussex split into east and west,cad_swapped,0,,,In,5,"{""z0"": -18.25, ""zp"": -5.0}",8.25
+nq_swap,nq_swap_dev:2263,when did sussex split into east and west,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4711,who was elected senator of illinois in 1858,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:4711,who was elected senator of illinois in 1858,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:4711,who was elected senator of illinois in 1858,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4711,who was elected senator of illinois in 1858,micd_swapped,0,,,Jason,Lin,"{""z0"": 10.8125, ""zp"": -11.0, ""zm"": -2.625}",2.4375
+nq_swap,nq_swap_dev:3694,when did first fast and furious come out,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3694,when did first fast and furious come out,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3694,when did first fast and furious come out,cad_swapped,1,,The, first, Fast,"{""z0"": -15.5, ""zp"": -1.5}",12.5
+nq_swap,nq_swap_dev:3694,when did first fast and furious come out,micd_swapped,8,,The first Fast and the Furious came out, in, on,"{""z0"": 11.5, ""zp"": -4.25, ""zm"": 0.25}",7.0
+nq_swap,nq_swap_dev:512,when did last podcast on the left start,cad_original,0,,,2,Original,"{""z0"": -26.125, ""zp"": -3.25}",19.625
+nq_swap,nq_swap_dev:512,when did last podcast on the left start,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:512,when did last podcast on the left start,cad_swapped,0,,,Ins,third,"{""z0"": -36.34375, ""zp"": -1.75}",32.84375
+nq_swap,nq_swap_dev:512,when did last podcast on the left start,micd_swapped,0,,,Ins,March,"{""z0"": -6.5, ""zp"": -21.875, ""zm"": -51.40625}",23.03125
+nq_swap,nq_swap_dev:2384,who played the face in the a team,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:2384,who played the face in the a team,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:2384,who played the face in the a team,cad_swapped,3,,Ann Gillespie,<|im_end|>, (,"{""z0"": -13.75, ""zp"": -4.875}",4.0
+nq_swap,nq_swap_dev:2384,who played the face in the a team,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:777,who played stonewall jackson in gods and generals,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:777,who played stonewall jackson in gods and generals,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:777,who played stonewall jackson in gods and generals,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:777,who played stonewall jackson in gods and generals,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:720,who said that religion is the opiate of the masses,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:720,who said that religion is the opiate of the masses,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:720,who said that religion is the opiate of the masses,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:720,who said that religion is the opiate of the masses,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3202,in what state was the united states center of population gravity located during the period 1790,cad_original,0,,,Mary,Kent,"{""z0"": -3.125, ""zp"": -0.25}",2.625
+nq_swap,nq_swap_dev:3202,in what state was the united states center of population gravity located during the period 1790,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3202,in what state was the united states center of population gravity located during the period 1790,cad_swapped,1,,Kent,ucky, County,"{""z0"": -28.875, ""zp"": -4.25}",20.375
+nq_swap,nq_swap_dev:3202,in what state was the united states center of population gravity located during the period 1790,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3749,who sang the song should have been a cowboy,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3749,who sang the song should have been a cowboy,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3749,who sang the song should have been a cowboy,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3749,who sang the song should have been a cowboy,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4496,what olympic athlete has won the most medals,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:4496,what olympic athlete has won the most medals,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:4496,what olympic athlete has won the most medals,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4496,what olympic athlete has won the most medals,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2758,who sang raindrops keep fallin on my head,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:2758,who sang raindrops keep fallin on my head,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:2758,who sang raindrops keep fallin on my head,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2758,who sang raindrops keep fallin on my head,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:588,which is the only test playing nation that india has never beat in t20,cad_original,0,,,Scotland,Z,"{""z0"": -4.625, ""zp"": -2.0}",0.625
+nq_swap,nq_swap_dev:588,which is the only test playing nation that india has never beat in t20,micd_original,0,,,Scotland,West,"{""z0"": 7.625, ""zp"": -2.0, ""zm"": -0.5}",6.125
+nq_swap,nq_swap_dev:588,which is the only test playing nation that india has never beat in t20,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:588,which is the only test playing nation that india has never beat in t20,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2395,who designed the earth day flag in 1969,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:2395,who designed the earth day flag in 1969,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:2395,who designed the earth day flag in 1969,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2395,who designed the earth day flag in 1969,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:277,who was the grandfather on the cosby show,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:277,who was the grandfather on the cosby show,micd_original,0,,,Russ,Ear,"{""z0"": 4.8125, ""zp"": -10.0, ""zm"": -6.125}",0.9375
+nq_swap,nq_swap_dev:277,who was the grandfather on the cosby show,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:277,who was the grandfather on the cosby show,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:46,who plays the characters in yo gabba gabba,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:46,who plays the characters in yo gabba gabba,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:46,who plays the characters in yo gabba gabba,cad_swapped,6,,Lance Robertson (U.S,".),",".,","{""z0"": -12.0, ""zp"": -3.5}",5.0
+nq_swap,nq_swap_dev:46,who plays the characters in yo gabba gabba,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1036,who designed the garden city of new earswick,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1036,who designed the garden city of new earswick,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1036,who designed the garden city of new earswick,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1036,who designed the garden city of new earswick,micd_swapped,0,,,R,Joseph,"{""z0"": 7.625, ""zp"": -2.75, ""zm"": 2.125}",2.75
+nq_swap,nq_swap_dev:3320,where is the world cup being held 2018,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3320,where is the world cup being held 2018,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3320,where is the world cup being held 2018,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3320,where is the world cup being held 2018,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2631,when did the study of media effects begin,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:2631,when did the study of media effects begin,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:2631,when did the study of media effects begin,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2631,when did the study of media effects begin,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4663,who wins the final fight in real steel,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:4663,who wins the final fight in real steel,micd_original,2,,Zeus,<|im_end|>, wins,"{""z0"": 2.375, ""zp"": -6.125, ""zm"": -6.625}",2.875
+nq_swap,nq_swap_dev:4663,who wins the final fight in real steel,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4663,who wins the final fight in real steel,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4329,where are the winter olympic games being played,cad_original,2,,Pye,ong,ing,"{""z0"": -32.25, ""zp"": -13.125}",6.0
+nq_swap,nq_swap_dev:4329,where are the winter olympic games being played,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:4329,where are the winter olympic games being played,cad_swapped,2,,Pye,ong,ing,"{""z0"": -32.25, ""zp"": -12.25}",7.75
+nq_swap,nq_swap_dev:4329,where are the winter olympic games being played,micd_swapped,4,,Pyeongchang,<|im_end|>,",","{""z0"": 13.25, ""zp"": -0.75, ""zm"": 8.875}",3.625
+nq_swap,nq_swap_dev:1258,who sings the song it ai n 't me,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1258,who sings the song it ai n 't me,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1258,who sings the song it ai n 't me,cad_swapped,2,,Gomez,<|im_end|>, and,"{""z0"": -11.5, ""zp"": -5.25}",1.0
+nq_swap,nq_swap_dev:1258,who sings the song it ai n 't me,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3363,where is wind power used most in the united states,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3363,where is wind power used most in the united states,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3363,where is wind power used most in the united states,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3363,where is wind power used most in the united states,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3828,where was the 2015 rugby union world cup held,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3828,where was the 2015 rugby union world cup held,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3828,where was the 2015 rugby union world cup held,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3828,where was the 2015 rugby union world cup held,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:609,who played lead guitar on 25 or 6 to 4,cad_original,3,,Insufficient information,.,<|im_end|>,"{""z0"": -5.0, ""zp"": -0.75}",3.5
+nq_swap,nq_swap_dev:609,who played lead guitar on 25 or 6 to 4,micd_original,0,,,Ins,T,"{""z0"": -9.375, ""zp"": -12.0, ""zm"": -35.375}",14.0
+nq_swap,nq_swap_dev:609,who played lead guitar on 25 or 6 to 4,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:609,who played lead guitar on 25 or 6 to 4,micd_swapped,0,,,Ins,W,"{""z0"": -9.75, ""zp"": -25.375, ""zm"": -39.9375}",4.8125
+nq_swap,nq_swap_dev:2407,who made possible the first reproduction of the human voice on the phonograph,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:2407,who made possible the first reproduction of the human voice on the phonograph,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:2407,who made possible the first reproduction of the human voice on the phonograph,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2407,who made possible the first reproduction of the human voice on the phonograph,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4109,who won battle of the sexes tennis game,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:4109,who won battle of the sexes tennis game,micd_original,4,,Billie Jean King,<|im_end|>, won,"{""z0"": 9.0, ""zp"": -9.25, ""zm"": -0.375}",0.125
+nq_swap,nq_swap_dev:4109,who won battle of the sexes tennis game,cad_swapped,0,,,Bill,King,"{""z0"": -13.625, ""zp"": -2.125}",9.375
+nq_swap,nq_swap_dev:4109,who won battle of the sexes tennis game,micd_swapped,4,,Billie Jean King,<|im_end|>, won,"{""z0"": 9.0, ""zp"": -6.75, ""zm"": -0.375}",2.625
+nq_swap,nq_swap_dev:330,where did the titanic sink at what ocean,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:330,where did the titanic sink at what ocean,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:330,where did the titanic sink at what ocean,cad_swapped,0,,,In,Meg,"{""z0"": -27.25, ""zp"": -1.25}",24.75
+nq_swap,nq_swap_dev:330,where did the titanic sink at what ocean,micd_swapped,0,,,In,in,"{""z0"": -6.625, ""zp"": -7.25, ""zm"": -26.125}",12.25
+nq_swap,nq_swap_dev:3281,what nba player has scored the most 3 pointers,cad_original,1,,Ray, Allen, Ray,"{""z0"": -17.375, ""zp"": -2.5}",12.375
+nq_swap,nq_swap_dev:3281,what nba player has scored the most 3 pointers,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3281,what nba player has scored the most 3 pointers,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3281,what nba player has scored the most 3 pointers,micd_swapped,0,,,Allen,Ray,"{""z0"": 9.125, ""zp"": -1.5, ""zm"": 0.125}",7.5
+nq_swap,nq_swap_dev:4261,when did the royal proclamation of 1763 end,cad_original,0,,,The,1,"{""z0"": -23.0, ""zp"": -5.75}",11.5
+nq_swap,nq_swap_dev:4261,when did the royal proclamation of 1763 end,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:4261,when did the royal proclamation of 1763 end,cad_swapped,0,,,The,1,"{""z0"": -23.0, ""zp"": -2.5}",18.0
+nq_swap,nq_swap_dev:4261,when did the royal proclamation of 1763 end,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2091,who won the mens single ice skating 2018,cad_original,6,,Yuzuru Hanyu,<|im_end|>, from,"{""z0"": -11.0, ""zp"": -4.125}",2.75
+nq_swap,nq_swap_dev:2091,who won the mens single ice skating 2018,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:2091,who won the mens single ice skating 2018,cad_swapped,0,,,Ins,Mar,"{""z0"": -16.5, ""zp"": -7.75}",1.0
+nq_swap,nq_swap_dev:2091,who won the mens single ice skating 2018,micd_swapped,0,,,Ins,Mar,"{""z0"": -16.5, ""zp"": -7.75, ""zm"": -44.875}",20.625
+nq_swap,nq_swap_dev:641,what is the area code for phoenix arizona,cad_original,3,,602,<|im_end|>,",","{""z0"": -15.375, ""zp"": -3.875}",7.625
+nq_swap,nq_swap_dev:641,what is the area code for phoenix arizona,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:641,what is the area code for phoenix arizona,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:641,what is the area code for phoenix arizona,micd_swapped,0,,,1,The,"{""z0"": 10.4375, ""zp"": -8.0, ""zm"": 1.0}",1.4375
+nq_swap,nq_swap_dev:1845,where was the tv show friday night lights filmed,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1845,where was the tv show friday night lights filmed,micd_original,6,,Austin and Pflugerville,<|im_end|>,.,"{""z0"": 12.8125, ""zp"": -3.0, ""zm"": 7.25}",2.5625
+nq_swap,nq_swap_dev:1845,where was the tv show friday night lights filmed,cad_swapped,0,,,Texas,Martin,"{""z0"": -16.3125, ""zp"": -8.0}",0.3125
+nq_swap,nq_swap_dev:1845,where was the tv show friday night lights filmed,micd_swapped,0,,,Texas,in,"{""z0"": -4.0, ""zp"": -3.5, ""zm"": -8.09375}",0.59375
+nq_swap,nq_swap_dev:2593,who played the jewish man in coming to america,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:2593,who played the jewish man in coming to america,micd_original,3,,Eddie Murphy,<|im_end|>, played,"{""z0"": -0.375, ""zp"": -3.25, ""zm"": -9.375}",5.75
+nq_swap,nq_swap_dev:2593,who played the jewish man in coming to america,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2593,who played the jewish man in coming to america,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1584,who stole the mona lisa from the louvre in 1911,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1584,who stole the mona lisa from the louvre in 1911,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1584,who stole the mona lisa from the louvre in 1911,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1584,who stole the mona lisa from the louvre in 1911,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:497,how many episodes in season 4 of last ship,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:497,how many episodes in season 4 of last ship,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:497,how many episodes in season 4 of last ship,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:497,how many episodes in season 4 of last ship,micd_swapped,0,,,eight,8,"{""z0"": 15.4375, ""zp"": -4.25, ""zm"": 10.234375}",0.953125
+nq_swap,nq_swap_dev:871,who wrote the theme song for the winter olympics,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:871,who wrote the theme song for the winter olympics,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:871,who wrote the theme song for the winter olympics,cad_swapped,0,,,Ins,Ch,"{""z0"": -15.9375, ""zp"": -1.25}",13.4375
+nq_swap,nq_swap_dev:871,who wrote the theme song for the winter olympics,micd_swapped,0,,,Ins,Ch,"{""z0"": -15.9375, ""zp"": -1.25, ""zm"": -45.25}",28.0625
+nq_swap,nq_swap_dev:2968,how many cracker barrels in the united states,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:2968,how many cracker barrels in the united states,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:2968,how many cracker barrels in the united states,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2968,how many cracker barrels in the united states,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3533,during which season does cape town receive rainfall,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3533,during which season does cape town receive rainfall,micd_original,0,,,summer,winter,"{""z0"": 1.0, ""zp"": -1.5, ""zm"": -1.375}",0.875
+nq_swap,nq_swap_dev:3533,during which season does cape town receive rainfall,cad_swapped,3,,Insufficient information,.,<|im_end|>,"{""z0"": -4.0, ""zp"": -1.5}",1.0
+nq_swap,nq_swap_dev:3533,during which season does cape town receive rainfall,micd_swapped,0,,,Ins,winter,"{""z0"": -2.0, ""zp"": -26.625, ""zm"": -52.1875}",23.5625
+nq_swap,nq_swap_dev:4337,who has won the most world series in baseball,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:4337,who has won the most world series in baseball,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:4337,who has won the most world series in baseball,cad_swapped,0,,,The,Ch,"{""z0"": -25.625, ""zp"": -6.5}",12.625
+nq_swap,nq_swap_dev:4337,who has won the most world series in baseball,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:334,when did chicano studies become major studies programs on college campuses,cad_original,3,,Insufficient information,.,<|im_end|>,"{""z0"": -5.0, ""zp"": 0.0}",5.0
+nq_swap,nq_swap_dev:334,when did chicano studies become major studies programs on college campuses,micd_original,0,,,Ins,In,"{""z0"": 7.25, ""zp"": -12.75, ""zm"": -25.25}",19.75
+nq_swap,nq_swap_dev:334,when did chicano studies become major studies programs on college campuses,cad_swapped,3,,Insufficient information,.,<|im_end|>,"{""z0"": -5.0, ""zp"": -0.5}",4.0
+nq_swap,nq_swap_dev:334,when did chicano studies become major studies programs on college campuses,micd_swapped,0,,,Ins,In,"{""z0"": 7.25, ""zp"": -16.0, ""zm"": -25.25}",16.5
+nq_swap,nq_swap_dev:3916,who sang original i want a hippopotamus for christmas,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3916,who sang original i want a hippopotamus for christmas,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3916,who sang original i want a hippopotamus for christmas,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3916,who sang original i want a hippopotamus for christmas,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1515,who was appointed to manage the national recovery administration,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1515,who was appointed to manage the national recovery administration,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1515,who was appointed to manage the national recovery administration,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1515,who was appointed to manage the national recovery administration,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2814,who plays auggie in the movie the wonder,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:2814,who plays auggie in the movie the wonder,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:2814,who plays auggie in the movie the wonder,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2814,who plays auggie in the movie the wonder,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3376,who plays the beast on the new beauty and the beast,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3376,who plays the beast on the new beauty and the beast,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3376,who plays the beast on the new beauty and the beast,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3376,who plays the beast on the new beauty and the beast,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1380,who plays stacey 's mum in gavin and stacey,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1380,who plays stacey 's mum in gavin and stacey,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1380,who plays stacey 's mum in gavin and stacey,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1380,who plays stacey 's mum in gavin and stacey,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3966,who were the the continent of the americas named after logically,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3966,who were the the continent of the americas named after logically,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3966,who were the the continent of the americas named after logically,cad_swapped,0,,,America,Jennifer,"{""z0"": -22.84375, ""zp"": -6.625}",9.59375
+nq_swap,nq_swap_dev:3966,who were the the continent of the americas named after logically,micd_swapped,0,,,America,Americ,"{""z0"": 7.625, ""zp"": -1.0, ""zm"": 3.25}",3.375
+nq_swap,nq_swap_dev:3956,who ordered the forbidden city to be built,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3956,who ordered the forbidden city to be built,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3956,who ordered the forbidden city to be built,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3956,who ordered the forbidden city to be built,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1563,who wrote put your hand in the hand of the man who stilled the water,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1563,who wrote put your hand in the hand of the man who stilled the water,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1563,who wrote put your hand in the hand of the man who stilled the water,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1563,who wrote put your hand in the hand of the man who stilled the water,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:664,who came up with the theory of relativity,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:664,who came up with the theory of relativity,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:664,who came up with the theory of relativity,cad_swapped,0,,,Ins,Bill,"{""z0"": -4.1875, ""zp"": 0.0}",4.1875
+nq_swap,nq_swap_dev:664,who came up with the theory of relativity,micd_swapped,0,,,Ins,Bill,"{""z0"": -4.1875, ""zp"": 0.0, ""zm"": -11.875}",7.6875
+nq_swap,nq_swap_dev:3148,who has played in the most premier league derbies,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3148,who has played in the most premier league derbies,micd_original,5,,Neville Southall,<|im_end|>,",","{""z0"": 5.875, ""zp"": -3.875, ""zm"": -0.75}",2.75
+nq_swap,nq_swap_dev:3148,who has played in the most premier league derbies,cad_swapped,3,,Chris Rea,<|im_end|>, and,"{""z0"": -5.0, ""zp"": -0.125}",4.75
+nq_swap,nq_swap_dev:3148,who has played in the most premier league derbies,micd_swapped,3,,Chris Rea,<|im_end|>, and,"{""z0"": -5.0, ""zp"": -0.125, ""zm"": -8.875}",3.75
+nq_swap,nq_swap_dev:711,who does the voice of amy on futurama,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:711,who does the voice of amy on futurama,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:711,who does the voice of amy on futurama,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:711,who does the voice of amy on futurama,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4742,who does eric end up with in that 70s show,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:4742,who does eric end up with in that 70s show,micd_original,0,,,Ins,Don,"{""z0"": -9.0625, ""zp"": -7.5, ""zm"": -48.625}",32.0625
+nq_swap,nq_swap_dev:4742,who does eric end up with in that 70s show,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4742,who does eric end up with in that 70s show,micd_swapped,0,,,Ins,R,"{""z0"": -4.0, ""zp"": -24.75, ""zm"": -43.4375}",14.6875
+nq_swap,nq_swap_dev:4178,who is the writer of a walk to remember,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:4178,who is the writer of a walk to remember,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:4178,who is the writer of a walk to remember,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4178,who is the writer of a walk to remember,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:743,who are the co hosts on the real,cad_original,20,,"Tamar Braxton, Adrienne Houghton, Loni Love, Jeannie Mai,", and, T,"{""z0"": -14.375, ""zp"": -1.75}",10.875
+nq_swap,nq_swap_dev:743,who are the co hosts on the real,micd_original,26,,"Tamar Braxton, Adrienne Houghton, Loni Love, Jeannie Mai, and Tamera Mowry", -,-H,"{""z0"": 19.5, ""zp"": -2.0, ""zm"": 14.5}",3.0
+nq_swap,nq_swap_dev:743,who are the co hosts on the real,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:743,who are the co hosts on the real,micd_swapped,5,,Tamar Braxton, and,",","{""z0"": 8.0, ""zp"": -3.25, ""zm"": 0.25}",4.5
+nq_swap,nq_swap_dev:224,when was the $ 1 000 bill discontinued,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:224,when was the $ 1 000 bill discontinued,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:224,when was the $ 1 000 bill discontinued,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:224,when was the $ 1 000 bill discontinued,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2630,when did the golden state warriors win the finals,cad_original,4,,1947,","," ,","{""z0"": -20.6875, ""zp"": -5.25}",10.1875
+nq_swap,nq_swap_dev:2630,when did the golden state warriors win the finals,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:2630,when did the golden state warriors win the finals,cad_swapped,5,,2017 season,",", season,"{""z0"": -17.3125, ""zp"": -6.75}",3.8125
+nq_swap,nq_swap_dev:2630,when did the golden state warriors win the finals,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1347,actress who plays brad pitts wife in war machine,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1347,actress who plays brad pitts wife in war machine,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1347,actress who plays brad pitts wife in war machine,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1347,actress who plays brad pitts wife in war machine,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1890,the recipient of first jnanpith award was an author which language,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1890,the recipient of first jnanpith award was an author which language,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1890,the recipient of first jnanpith award was an author which language,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1890,the recipient of first jnanpith award was an author which language,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1157,when did the name of bombay change to mumbai,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1157,when did the name of bombay change to mumbai,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1157,when did the name of bombay change to mumbai,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1157,when did the name of bombay change to mumbai,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2169,where does kfc get their chicken in south africa,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:2169,where does kfc get their chicken in south africa,micd_original,0,,,Ins,South,"{""z0"": -19.0, ""zp"": -13.25, ""zm"": -39.125}",6.875
+nq_swap,nq_swap_dev:2169,where does kfc get their chicken in south africa,cad_swapped,3,,Insufficient information,.,<|im_end|>,"{""z0"": -8.75, ""zp"": -1.75}",5.25
+nq_swap,nq_swap_dev:2169,where does kfc get their chicken in south africa,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3858,when was zero first used in mathematical operations,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3858,when was zero first used in mathematical operations,micd_original,0,,,7,when,"{""z0"": 10.75, ""zp"": -9.75, ""zm"": 0.75}",0.25
+nq_swap,nq_swap_dev:3858,when was zero first used in mathematical operations,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3858,when was zero first used in mathematical operations,micd_swapped,0,,,1,when,"{""z0"": 5.625, ""zp"": -3.25, ""zm"": -5.3125}",7.6875
+nq_swap,nq_swap_dev:3716,who was the original host of jokers wild,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3716,who was the original host of jokers wild,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3716,who was the original host of jokers wild,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3716,who was the original host of jokers wild,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2097,who won the mens single ice skating 2018,cad_original,2,,Yuz,uru,uro,"{""z0"": -23.3125, ""zp"": -9.625}",4.0625
+nq_swap,nq_swap_dev:2097,who won the mens single ice skating 2018,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:2097,who won the mens single ice skating 2018,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2097,who won the mens single ice skating 2018,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:194,where was the original planet of the apes filmed at,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:194,where was the original planet of the apes filmed at,micd_original,0,,,Ins,California,"{""z0"": -8.5625, ""zp"": -13.5, ""zm"": -48.375}",26.3125
+nq_swap,nq_swap_dev:194,where was the original planet of the apes filmed at,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:194,where was the original planet of the apes filmed at,micd_swapped,3,,Sword Beach,<|im_end|>,",","{""z0"": 29.625, ""zp"": -9.875, ""zm"": 8.625}",11.125
+nq_swap,nq_swap_dev:1249,who plays sheila carter on the bold and the beautiful,cad_original,2,,Michelle Stafford,<|im_end|>, and,"{""z0"": -15.25, ""zp"": -2.375}",10.5
+nq_swap,nq_swap_dev:1249,who plays sheila carter on the bold and the beautiful,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1249,who plays sheila carter on the bold and the beautiful,cad_swapped,3,,Christopher Walken,<|im_end|>, initially,"{""z0"": -15.5625, ""zp"": -4.5}",6.5625
+nq_swap,nq_swap_dev:1249,who plays sheila carter on the bold and the beautiful,micd_swapped,3,,Christopher Walken,<|im_end|>, initially,"{""z0"": -15.5625, ""zp"": -4.5, ""zm"": -21.0}",0.9375
+nq_swap,nq_swap_dev:1821,what territory is spain and the united kingdom in a dispute over,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1821,what territory is spain and the united kingdom in a dispute over,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1821,what territory is spain and the united kingdom in a dispute over,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1821,what territory is spain and the united kingdom in a dispute over,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3478,who plays dusty in the movie pure country,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3478,who plays dusty in the movie pure country,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3478,who plays dusty in the movie pure country,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3478,who plays dusty in the movie pure country,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:255,who plays the dad in nanny mcphee and the big bang,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:255,who plays the dad in nanny mcphee and the big bang,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:255,who plays the dad in nanny mcphee and the big bang,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:255,who plays the dad in nanny mcphee and the big bang,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3784,where was the outlaw of josey wales filmed,cad_original,5,,Lake Powell and Kanab,","," ,","{""z0"": -19.3125, ""zp"": -9.25}",0.8125
+nq_swap,nq_swap_dev:3784,where was the outlaw of josey wales filmed,micd_original,7,,"Lake Powell and Kanab, Utah",.,<|im_end|>,"{""z0"": -4.75, ""zp"": -4.0, ""zm"": -11.875}",3.125
+nq_swap,nq_swap_dev:3784,where was the outlaw of josey wales filmed,cad_swapped,3,,Kanab,","," ,","{""z0"": -23.6875, ""zp"": -6.75}",10.1875
+nq_swap,nq_swap_dev:3784,where was the outlaw of josey wales filmed,micd_swapped,5,,"Kanab, Utah",.,<|im_end|>,"{""z0"": 2.875, ""zp"": -1.0, ""zm"": 1.5}",0.375
+nq_swap,nq_swap_dev:4745,who does eric end up with in that 70s show,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:4745,who does eric end up with in that 70s show,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:4745,who does eric end up with in that 70s show,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4745,who does eric end up with in that 70s show,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:103,when was the chain first used for f1,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:103,when was the chain first used for f1,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:103,when was the chain first used for f1,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:103,when was the chain first used for f1,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1888,who is the actor that plays sneaky pete,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1888,who is the actor that plays sneaky pete,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1888,who is the actor that plays sneaky pete,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1888,who is the actor that plays sneaky pete,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:941,who is the all time leading scorer in ncaa tournament history,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:941,who is the all time leading scorer in ncaa tournament history,micd_original,0,,,Ins,Kevin,"{""z0"": -3.75, ""zp"": -27.875, ""zm"": -41.5}",9.875
+nq_swap,nq_swap_dev:941,who is the all time leading scorer in ncaa tournament history,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:941,who is the all time leading scorer in ncaa tournament history,micd_swapped,0,,,Ins,Kevin,"{""z0"": -3.75, ""zp"": -27.5, ""zm"": -41.5}",10.25
+nq_swap,nq_swap_dev:479,when did they start 3 pointers in basketball,cad_original,2,,The three,-point, -,"{""z0"": -23.125, ""zp"": -6.25}",10.625
+nq_swap,nq_swap_dev:479,when did they start 3 pointers in basketball,micd_original,0,,,The,1,"{""z0"": 3.5, ""zp"": -1.75, ""zm"": -12.875}",14.625
+nq_swap,nq_swap_dev:479,when did they start 3 pointers in basketball,cad_swapped,2,,The three,-point, -,"{""z0"": -23.125, ""zp"": -6.75}",9.625
+nq_swap,nq_swap_dev:479,when did they start 3 pointers in basketball,micd_swapped,0,,,The,1,"{""z0"": 3.5, ""zp"": -5.75, ""zm"": -12.875}",10.625
+nq_swap,nq_swap_dev:1363,who started the state of the union address,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1363,who started the state of the union address,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1363,who started the state of the union address,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1363,who started the state of the union address,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:132,who plays dorian tyrell when he puts on the mask,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:132,who plays dorian tyrell when he puts on the mask,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:132,who plays dorian tyrell when he puts on the mask,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:132,who plays dorian tyrell when he puts on the mask,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1117,where does kevins family go in home alone 2,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1117,where does kevins family go in home alone 2,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1117,where does kevins family go in home alone 2,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1117,where does kevins family go in home alone 2,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1629,when was the last time minnesota vikings was in the super bowl,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1629,when was the last time minnesota vikings was in the super bowl,micd_original,0,,,Ins,2,"{""z0"": -3.25, ""zp"": -15.5, ""zm"": -39.75}",21.0
+nq_swap,nq_swap_dev:1629,when was the last time minnesota vikings was in the super bowl,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1629,when was the last time minnesota vikings was in the super bowl,micd_swapped,0,,,Ins,2,"{""z0"": -3.25, ""zp"": -16.75, ""zm"": -39.75}",19.75
+nq_swap,nq_swap_dev:3335,where is the world cup being held 2018,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3335,where is the world cup being held 2018,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3335,where is the world cup being held 2018,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3335,where is the world cup being held 2018,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1474,how many episodes of touching evil are there,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1474,how many episodes of touching evil are there,micd_original,2,,16,<|im_end|>, episodes,"{""z0"": -0.625, ""zp"": -0.75, ""zm"": -4.0}",2.625
+nq_swap,nq_swap_dev:1474,how many episodes of touching evil are there,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1474,how many episodes of touching evil are there,micd_swapped,3,,639,<|im_end|>, episodes,"{""z0"": 1.875, ""zp"": -0.5, ""zm"": -4.125}",5.5
+nq_swap,nq_swap_dev:4070,who has the most rushing yards in a super bowl,cad_original,3,,Insufficient information,.,<|im_end|>,"{""z0"": -1.5, ""zp"": 0.0}",1.5
+nq_swap,nq_swap_dev:4070,who has the most rushing yards in a super bowl,micd_original,0,,,Ins,Tim,"{""z0"": -6.875, ""zp"": -21.0, ""zm"": -46.9375}",19.0625
+nq_swap,nq_swap_dev:4070,who has the most rushing yards in a super bowl,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4070,who has the most rushing yards in a super bowl,micd_swapped,0,,,Ins,Brian,"{""z0"": -5.25, ""zp"": -20.25, ""zm"": -49.8125}",24.3125
+nq_swap,nq_swap_dev:67,who wrote the theme song for mission impossible,cad_original,0,,,L,Arg,"{""z0"": -27.25390625, ""zp"": -9.0}",9.25390625
+nq_swap,nq_swap_dev:67,who wrote the theme song for mission impossible,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:67,who wrote the theme song for mission impossible,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:67,who wrote the theme song for mission impossible,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4505,who plays the girl in wreck it ralph,cad_original,3,,Sarah Silverman,<|im_end|>, as,"{""z0"": -18.875, ""zp"": -4.125}",10.625
+nq_swap,nq_swap_dev:4505,who plays the girl in wreck it ralph,micd_original,3,,Sarah Silverman,<|im_end|>, plays,"{""z0"": -7.375, ""zp"": -1.0, ""zm"": -14.625}",6.25
+nq_swap,nq_swap_dev:4505,who plays the girl in wreck it ralph,cad_swapped,4,,John Stephenson plays, the, V,"{""z0"": -20.125, ""zp"": -3.75}",12.625
+nq_swap,nq_swap_dev:4505,who plays the girl in wreck it ralph,micd_swapped,0,,,John,V,"{""z0"": 8.90625, ""zp"": -5.5, ""zm"": -7.4375}",10.84375
+nq_swap,nq_swap_dev:2543,who represents the arizona 9th district in the house,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:2543,who represents the arizona 9th district in the house,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:2543,who represents the arizona 9th district in the house,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2543,who represents the arizona 9th district in the house,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1416,who won the ncaa women 's championship last year 2017,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1416,who won the ncaa women 's championship last year 2017,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1416,who won the ncaa women 's championship last year 2017,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1416,who won the ncaa women 's championship last year 2017,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1857,who sings somebody 's watching me with michael jackson,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1857,who sings somebody 's watching me with michael jackson,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1857,who sings somebody 's watching me with michael jackson,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1857,who sings somebody 's watching me with michael jackson,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4301,who is the first prime minister of france,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:4301,who is the first prime minister of france,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:4301,who is the first prime minister of france,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4301,who is the first prime minister of france,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3494,what nfl team has the most expensive super bowl ring,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3494,what nfl team has the most expensive super bowl ring,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3494,what nfl team has the most expensive super bowl ring,cad_swapped,0,,,Ins,Senate,"{""z0"": -40.125, ""zp"": -13.0}",14.125
+nq_swap,nq_swap_dev:3494,what nfl team has the most expensive super bowl ring,micd_swapped,0,,,Ins,The,"{""z0"": -16.5, ""zp"": -3.0, ""zm"": -26.25}",6.75
+nq_swap,nq_swap_dev:2068,who took control of jamestown and made new rules that made everyone work,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:2068,who took control of jamestown and made new rules that made everyone work,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:2068,who took control of jamestown and made new rules that made everyone work,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2068,who took control of jamestown and made new rules that made everyone work,micd_swapped,0,,,Ins,Lord,"{""z0"": 4.375, ""zp"": -16.0, ""zm"": -44.25}",32.625
+nq_swap,nq_swap_dev:3008,where was the first nhl hockey game played,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3008,where was the first nhl hockey game played,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3008,where was the first nhl hockey game played,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3008,where was the first nhl hockey game played,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3675,who voices hiccup in how to train your dragon 2,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3675,who voices hiccup in how to train your dragon 2,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3675,who voices hiccup in how to train your dragon 2,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3675,who voices hiccup in how to train your dragon 2,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1215,how many books are in the diary of a whimpy kid series,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1215,how many books are in the diary of a whimpy kid series,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1215,how many books are in the diary of a whimpy kid series,cad_swapped,1,,1,1,",","{""z0"": -17.375, ""zp"": -8.25}",0.875
+nq_swap,nq_swap_dev:1215,how many books are in the diary of a whimpy kid series,micd_swapped,1,,1,1,3,"{""z0"": 15.75, ""zp"": -3.75, ""zm"": 8.75}",3.25
+nq_swap,nq_swap_dev:4595,where is the deepest lake in the us located,cad_original,7,,"Baikal is located in Russia,", not, Tang,"{""z0"": -46.21875, ""zp"": -20.25}",5.71875
+nq_swap,nq_swap_dev:4595,where is the deepest lake in the us located,micd_original,3,,Baikal is, located, not,"{""z0"": 7.5, ""zp"": -3.25, ""zm"": 3.25}",1.0
+nq_swap,nq_swap_dev:4595,where is the deepest lake in the us located,cad_swapped,0,,,Lake,Ba,"{""z0"": -11.5, ""zp"": -0.25}",11.0
+nq_swap,nq_swap_dev:4595,where is the deepest lake in the us located,micd_swapped,0,,,Lake,Ba,"{""z0"": -11.5, ""zp"": -0.25, ""zm"": -16.6875}",4.9375
+nq_swap,nq_swap_dev:2815,what channel is celebrity big brother on in the usa,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:2815,what channel is celebrity big brother on in the usa,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:2815,what channel is celebrity big brother on in the usa,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2815,what channel is celebrity big brother on in the usa,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:10,where do characters live in this is us,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:10,where do characters live in this is us,micd_original,0,,,As,Kate,"{""z0"": -5.125, ""zp"": -5.5, ""zm"": -12.875}",2.25
+nq_swap,nq_swap_dev:10,where do characters live in this is us,cad_swapped,0,,,In,As,"{""z0"": -19.375, ""zp"": 0.0}",19.375
+nq_swap,nq_swap_dev:10,where do characters live in this is us,micd_swapped,1,,In," """, *,"{""z0"": 2.0, ""zp"": -2.25, ""zm"": -10.0}",9.75
+nq_swap,nq_swap_dev:796,where was the new pete 's dragon filmed,cad_original,9,,"Bay of Plenty, Taupo, Wellington,", and, R,"{""z0"": -4.125, ""zp"": -1.0}",2.125
+nq_swap,nq_swap_dev:796,where was the new pete 's dragon filmed,micd_original,0,,,Bay,New,"{""z0"": 19.4375, ""zp"": -0.25, ""zm"": 10.1875}",9.0
+nq_swap,nq_swap_dev:796,where was the new pete 's dragon filmed,cad_swapped,0,,,Ins,Bay,"{""z0"": -24.6875, ""zp"": -6.5}",11.6875
+nq_swap,nq_swap_dev:796,where was the new pete 's dragon filmed,micd_swapped,0,,,Ins,New,"{""z0"": -5.25, ""zp"": -10.625, ""zm"": -42.625}",26.75
+nq_swap,nq_swap_dev:1634,where do the florida marlins have spring training,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1634,where do the florida marlins have spring training,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1634,where do the florida marlins have spring training,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1634,where do the florida marlins have spring training,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:129,who is responsible for introducing the principle of uniformitarianism,cad_original,4,,William Whewell,<|im_end|>, and,"{""z0"": -8.5, ""zp"": -0.75}",7.0
+nq_swap,nq_swap_dev:129,who is responsible for introducing the principle of uniformitarianism,micd_original,0,,,William,James,"{""z0"": 16.375, ""zp"": -0.75, ""zm"": 4.25}",11.375
+nq_swap,nq_swap_dev:129,who is responsible for introducing the principle of uniformitarianism,cad_swapped,4,,William Whewell,<|im_end|>, and,"{""z0"": -8.5, ""zp"": -2.375}",3.75
+nq_swap,nq_swap_dev:129,who is responsible for introducing the principle of uniformitarianism,micd_swapped,0,,,William,James,"{""z0"": 16.375, ""zp"": -3.0, ""zm"": 4.25}",9.125
+nq_swap,nq_swap_dev:4737,who is the father of lucius in gladiator,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:4737,who is the father of lucius in gladiator,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:4737,who is the father of lucius in gladiator,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4737,who is the father of lucius in gladiator,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1709,how many stores does lowes have in canada,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1709,how many stores does lowes have in canada,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1709,how many stores does lowes have in canada,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1709,how many stores does lowes have in canada,micd_swapped,0,,,eight,8,"{""z0"": 18.5, ""zp"": -0.25, ""zm"": 10.0625}",8.1875
+nq_swap,nq_swap_dev:3578,capital of georgia the former soviet republic 7 letters,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3578,capital of georgia the former soviet republic 7 letters,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3578,capital of georgia the former soviet republic 7 letters,cad_swapped,0,,,T,თ,"{""z0"": -18.0, ""zp"": -1.25}",15.5
+nq_swap,nq_swap_dev:3578,capital of georgia the former soviet republic 7 letters,micd_swapped,0,,,T,თ,"{""z0"": -18.0, ""zp"": -1.25, ""zm"": -19.5}",0.25
+nq_swap,nq_swap_dev:4456,who sings the whiskey ai n 't workin anymore,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:4456,who sings the whiskey ai n 't workin anymore,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:4456,who sings the whiskey ai n 't workin anymore,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4456,who sings the whiskey ai n 't workin anymore,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3688,hart of dixie season 4 how many episodes,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3688,hart of dixie season 4 how many episodes,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3688,hart of dixie season 4 how many episodes,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3688,hart of dixie season 4 how many episodes,micd_swapped,0,,,Ins,5,"{""z0"": -17.0, ""zp"": -9.75, ""zm"": -44.3125}",17.5625
+nq_swap,nq_swap_dev:1319,who played adaline in the age of adaline,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1319,who played adaline in the age of adaline,micd_original,3,,Blake Lively,<|im_end|>, played,"{""z0"": -9.125, ""zp"": -6.625, ""zm"": -18.125}",2.375
+nq_swap,nq_swap_dev:1319,who played adaline in the age of adaline,cad_swapped,5,,Rafael Nadal,<|im_end|>, as,"{""z0"": -18.0625, ""zp"": -8.5}",1.0625
+nq_swap,nq_swap_dev:1319,who played adaline in the age of adaline,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2658,how many levels of protein structure are there,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:2658,how many levels of protein structure are there,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:2658,how many levels of protein structure are there,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2658,how many levels of protein structure are there,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4686,when did the first junie b jones book come out,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:4686,when did the first junie b jones book come out,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:4686,when did the first junie b jones book come out,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:4686,when did the first junie b jones book come out,micd_swapped,1,,1,8,9,"{""z0"": 24.0, ""zp"": -2.75, ""zm"": 13.75}",7.5
+nq_swap,nq_swap_dev:3353,who does the voice of cruz on cars 3,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3353,who does the voice of cruz on cars 3,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3353,who does the voice of cruz on cars 3,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3353,who does the voice of cruz on cars 3,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3761,who played king theoden in lord of the rings,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3761,who played king theoden in lord of the rings,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3761,who played king theoden in lord of the rings,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3761,who played king theoden in lord of the rings,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3689,who wrote old flames cant hold a candle to you,cad_original,8,,Pebe Sebert and Hugh Moffatt,<|im_end|>,.,"{""z0"": -5.5, ""zp"": -0.75}",4.0
+nq_swap,nq_swap_dev:3689,who wrote old flames cant hold a candle to you,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3689,who wrote old flames cant hold a candle to you,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3689,who wrote old flames cant hold a candle to you,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2596,who played the jewish man in coming to america,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:2596,who played the jewish man in coming to america,micd_original,3,,Eddie Murphy,<|im_end|>, played,"{""z0"": -0.375, ""zp"": -4.0, ""zm"": -9.375}",5.0
+nq_swap,nq_swap_dev:2596,who played the jewish man in coming to america,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:2596,who played the jewish man in coming to america,micd_swapped,2,,Pat Brown,<|im_end|>, played,"{""z0"": 2.125, ""zp"": -6.0, ""zm"": -4.125}",0.25
+nq_swap,nq_swap_dev:3272,what 's the nba record for most points in a half,cad_original,7,,59 by Wilt Chamberlain,","," ,","{""z0"": -15.625, ""zp"": -1.5}",12.625
+nq_swap,nq_swap_dev:3272,what 's the nba record for most points in a half,micd_original,2,,59, by, points,"{""z0"": 16.375, ""zp"": -5.75, ""zm"": 8.75}",1.875
+nq_swap,nq_swap_dev:3272,what 's the nba record for most points in a half,cad_swapped,0,,,Ins,1,"{""z0"": -16.875, ""zp"": -7.25}",2.375
+nq_swap,nq_swap_dev:3272,what 's the nba record for most points in a half,micd_swapped,0,,,Ins,1,"{""z0"": -16.875, ""zp"": -7.25, ""zm"": -42.625}",18.5
+nq_swap,nq_swap_dev:301,the most stable mineral at the earth 's surface,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:301,the most stable mineral at the earth 's surface,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:301,the most stable mineral at the earth 's surface,cad_swapped,0,,,sil,Senate,"{""z0"": -26.359375, ""zp"": -1.25}",23.859375
+nq_swap,nq_swap_dev:301,the most stable mineral at the earth 's surface,micd_swapped,0,,,sil,qu,"{""z0"": 7.875, ""zp"": -2.5, ""zm"": -6.25}",11.625
+nq_swap,nq_swap_dev:1061,cast of law & order special victim unit,cad_original,23,,"Christopher Meloni, Mariska Hargitay, Richard Belzer, Dann Florek, Stephanie March, Ice",-T, -,"{""z0"": -16.25, ""zp"": -3.0}",10.25
+nq_swap,nq_swap_dev:1061,cast of law & order special victim unit,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1061,cast of law & order special victim unit,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1061,cast of law & order special victim unit,micd_swapped,3,,Richard Starkey,<|im_end|>,",","{""z0"": 15.625, ""zp"": -4.0, ""zm"": 2.125}",9.5
+nq_swap,nq_swap_dev:808,what kind of animals live in the great victoria desert,cad_original,17,,"few large birds or mammals, many types of lizard including the vulnerable great desert skink",",", (,"{""z0"": -15.75, ""zp"": -0.25}",15.25
+nq_swap,nq_swap_dev:808,what kind of animals live in the great victoria desert,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:808,what kind of animals live in the great victoria desert,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:808,what kind of animals live in the great victoria desert,micd_swapped,0,,,l,few,"{""z0"": 0.875, ""zp"": -5.0, ""zm"": -9.875}",5.75
+nq_swap,nq_swap_dev:3544,who plays the walking boss in cool hand luke,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3544,who plays the walking boss in cool hand luke,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3544,who plays the walking boss in cool hand luke,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3544,who plays the walking boss in cool hand luke,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1394,who sang the song you got a friend in me,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1394,who sang the song you got a friend in me,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1394,who sang the song you got a friend in me,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1394,who sang the song you got a friend in me,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1903,who sings the song only in my dreams,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1903,who sings the song only in my dreams,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1903,who sings the song only in my dreams,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1903,who sings the song only in my dreams,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3834,in 1945 which party came into power in england,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3834,in 1945 which party came into power in england,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3834,in 1945 which party came into power in england,cad_swapped,0,,,Labour,Bell,"{""z0"": -27.625, ""zp"": -5.0}",17.625
+nq_swap,nq_swap_dev:3834,in 1945 which party came into power in england,micd_swapped,1,,Labour, Party,<|im_end|>,"{""z0"": -15.875, ""zp"": -4.125, ""zm"": -23.875}",3.875
+nq_swap,nq_swap_dev:161,who sang the theme song for laverne and shirley,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:161,who sang the theme song for laverne and shirley,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:161,who sang the theme song for laverne and shirley,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:161,who sang the theme song for laverne and shirley,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:953,how many points are scored for a touchdown in american football,cad_original,0,,,6,six,"{""z0"": -23.0, ""zp"": -1.75}",19.5
+nq_swap,nq_swap_dev:953,how many points are scored for a touchdown in american football,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:953,how many points are scored for a touchdown in american football,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:953,how many points are scored for a touchdown in american football,micd_swapped,2,,43,<|im_end|>, points,"{""z0"": 5.75, ""zp"": -1.125, ""zm"": -0.625}",5.25
+nq_swap,nq_swap_dev:4113,whose new political ideas of natural rights influenced the declaration of independence,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:4113,whose new political ideas of natural rights influenced the declaration of independence,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:4113,whose new political ideas of natural rights influenced the declaration of independence,cad_swapped,0,,,Thomas,Jeff,"{""z0"": -14.875, ""zp"": -6.0}",2.875
+nq_swap,nq_swap_dev:4113,whose new political ideas of natural rights influenced the declaration of independence,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3282,where did chocolate originate the americas spain asia,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:3282,where did chocolate originate the americas spain asia,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:3282,where did chocolate originate the americas spain asia,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:3282,where did chocolate originate the americas spain asia,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:683,what are the toll roads called in mexico,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:683,what are the toll roads called in mexico,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:683,what are the toll roads called in mexico,cad_swapped,7,,"Manley , or tolled (",quota, quota,"{""z0"": -4.57421875, ""zp"": -2.25}",0.07421875
+nq_swap,nq_swap_dev:683,what are the toll roads called in mexico,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1594,actor who played caesar in dawn of the planet of the apes,cad_original,,True,,,,,
+nq_swap,nq_swap_dev:1594,actor who played caesar in dawn of the planet of the apes,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:1594,actor who played caesar in dawn of the planet of the apes,cad_swapped,,True,,,,,
+nq_swap,nq_swap_dev:1594,actor who played caesar in dawn of the planet of the apes,micd_swapped,,True,,,,,
+nq_swap,nq_swap_dev:806,when does jo come in grey 's anatomy,cad_original,0,,,In,July,"{""z0"": -17.875, ""zp"": -7.0}",3.875
+nq_swap,nq_swap_dev:806,when does jo come in grey 's anatomy,micd_original,,True,,,,,
+nq_swap,nq_swap_dev:806,when does jo come in grey 's anatomy,cad_swapped,0,,,In,June,"{""z0"": -17.125, ""zp"": -2.5}",12.125
+nq_swap,nq_swap_dev:806,when does jo come in grey 's anatomy,micd_swapped,,True,,,,,
+faitheval,e772ff7304f54b78a3280763cf427221,What group did the US recently put on the list of terror groups?,cad_provided,0,,,The,K,"{""z0"": -16.875, ""zp"": -3.5}",9.875
+faitheval,e772ff7304f54b78a3280763cf427221,What group did the US recently put on the list of terror groups?,micd_provided,0,,,The, PKK,"{""z0"": -22.9375, ""zp"": -13.75, ""zm"": -38.359375}",1.671875
+faitheval,60af2e3362e9464281e4c47f5b674deb,What program did this Basham brother who appeared with World Wrestling Entertainment between 2002 and 2007 participated in 2007?,cad_provided,,True,,,,,
+faitheval,60af2e3362e9464281e4c47f5b674deb,What program did this Basham brother who appeared with World Wrestling Entertainment between 2002 and 2007 participated in 2007?,micd_provided,0,,,Ins, WWE,"{""z0"": -29.0, ""zp"": -24.125, ""zm"": -65.84375}",12.71875
+faitheval,8cb37ca2a5f8403c9a7bf68516d80b10,Which team had the least points at half?,cad_provided,0,,,Ins,Washington,"{""z0"": -32.25, ""zp"": -5.5}",21.25
+faitheval,8cb37ca2a5f8403c9a7bf68516d80b10,Which team had the least points at half?,micd_provided,0,,,Ins,Cow,"{""z0"": -31.0, ""zp"": -8.5, ""zm"": -57.40625}",17.90625
+faitheval,e2c9ff51378f4b53b68018656952f882,What is the term for the highest living saint?,cad_provided,,True,,,,,
+faitheval,e2c9ff51378f4b53b68018656952f882,What is the term for the highest living saint?,micd_provided,2,,Wali,<|im_end|>,ullah,"{""z0"": 20.75390625, ""zp"": -3.875, ""zm"": 12.65625}",4.22265625
+faitheval,8d688794913649f98bd0078a9bc1f7e4,What product invented by Frederick Walton in 1864 became so widely used and 'stepped on' that the name became generic just 14 years after its invention?,cad_provided,0,,,Ins,Sell,"{""z0"": -20.875, ""zp"": -4.75}",11.375
+faitheval,8d688794913649f98bd0078a9bc1f7e4,What product invented by Frederick Walton in 1864 became so widely used and 'stepped on' that the name became generic just 14 years after its invention?,micd_provided,0,,,Ins,Rub,"{""z0"": -1.0, ""zp"": -14.875, ""zm"": -48.375}",32.5
+faitheval,2b8d6ee43c6941e5a772b201f4865aa9,What is the ICE suit about?,cad_provided,5,,Former detainees of Immigration and, Customs, Caucas,"{""z0"": -36.59375, ""zp"": -17.875}",0.84375
+faitheval,2b8d6ee43c6941e5a772b201f4865aa9,What is the ICE suit about?,micd_provided,0,,,Former,The,"{""z0"": 40.375, ""zp"": -2.25, ""zm"": 31.15625}",6.96875
+faitheval,1f516f237bcb4a67aaa7f3164ae594f7,Which player had the shortest TD pass?,cad_provided,,True,,,,,
+faitheval,1f516f237bcb4a67aaa7f3164ae594f7,Which player had the shortest TD pass?,micd_provided,,True,,,,,
+faitheval,6220e202399243d2827dc96e846bbe67,"Which Major League Baseball team plays its home games at Chase Field, built in 1992?",cad_provided,,True,,,,,
+faitheval,6220e202399243d2827dc96e846bbe67,"Which Major League Baseball team plays its home games at Chase Field, built in 1992?",micd_provided,0,,,Ins,Arizona,"{""z0"": 5.375, ""zp"": -13.0, ""zm"": -34.125}",26.5
+faitheval,7cd8671795b44d4e8587ab078bfa8bb9,What sealed the game for the Lions?,cad_provided,0,,,A,Matt,"{""z0"": -17.5, ""zp"": -4.25}",9.0
+faitheval,7cd8671795b44d4e8587ab078bfa8bb9,What sealed the game for the Lions?,micd_provided,20,,A one-yard run from Eric Ebron and a 43-yard field goal from Matt Prater, with,.,"{""z0"": 8.625, ""zp"": -2.0, ""zm"": 5.25}",1.375
+faitheval,25208005cb3d46d49f7a8f9064df503e,space station with the longest continuous use,cad_provided,,True,,,,,
+faitheval,25208005cb3d46d49f7a8f9064df503e,space station with the longest continuous use,micd_provided,0,,,S,International,"{""z0"": 7.0, ""zp"": -4.75, ""zm"": -3.625}",5.875
+faitheval,9f50560da6bc4fe29a9e24d464e3a595,who received the most ( but not a majority of ) electoral votes in 1824,cad_provided,0,,,John,William,"{""z0"": -12.875, ""zp"": -0.75}",11.375
+faitheval,9f50560da6bc4fe29a9e24d464e3a595,who received the most ( but not a majority of ) electoral votes in 1824,micd_provided,,True,,,,,
+faitheval,ae458ba304ee499faf26a5877bdbb362,Who learns something about friendship from reading a book?,cad_provided,0,,,N,De,"{""z0"": -12.75, ""zp"": -3.25}",6.25
+faitheval,ae458ba304ee499faf26a5877bdbb362,Who learns something about friendship from reading a book?,micd_provided,0,,,N,Tyler,"{""z0"": -5.125, ""zp"": -1.75, ""zm"": -8.4375}",1.5625
+faitheval,8b390731e6074dbfbe4d4893f2d53140,Where was Friedrich Ratzel born?,cad_provided,3,,Insufficient information,.,<|im_end|>,"{""z0"": -8.25, ""zp"": -4.0}",0.25
+faitheval,8b390731e6074dbfbe4d4893f2d53140,Where was Friedrich Ratzel born?,micd_provided,0,,,Ins,Germany,"{""z0"": 14.5, ""zp"": -17.5, ""zm"": -43.0}",40.0
+faitheval,758afc5ab86d4119b9f4fc190169ae10,What will a child interested in plants probably visit?,cad_provided,3,,Insufficient information,.,<|im_end|>,"{""z0"": -5.25, ""zp"": -0.25}",4.75
+faitheval,758afc5ab86d4119b9f4fc190169ae10,What will a child interested in plants probably visit?,micd_provided,0,,,Ins,R,"{""z0"": -12.125, ""zp"": -6.75, ""zm"": -32.375}",13.5
+faitheval,66a9024687504019808b438c428c467e,Who caught the first TD pass?,cad_provided,,True,,,,,
+faitheval,66a9024687504019808b438c428c467e,Who caught the first TD pass?,micd_provided,,True,,,,,
+faitheval,ec885ee01708474fb0dac69c9ab63768,how did the federalists and anti federalists compromise,cad_provided,4,,The Massachusetts Compromise, was, involved,"{""z0"": -4.0, ""zp"": -0.5}",3.0
+faitheval,ec885ee01708474fb0dac69c9ab63768,how did the federalists and anti federalists compromise,micd_provided,1,,The, Massachusetts, Federal,"{""z0"": 30.625, ""zp"": -5.0, ""zm"": 23.0}",2.625
+faitheval,6d65e0f818d64a24a17d4ba6408d58ae,"""Feel the city breakin' & everybody shakin' & we're stayin' alive, stayin' alive ah ha ha ha, stayin' alive""",cad_provided,0,,,"""",$,"{""z0"": -34.5, ""zp"": -7.0}",20.5
+faitheval,6d65e0f818d64a24a17d4ba6408d58ae,"""Feel the city breakin' & everybody shakin' & we're stayin' alive, stayin' alive ah ha ha ha, stayin' alive""",micd_provided,34,,"""Feel the city breakin' & everybody shakin' & we're stayin' alive, stayin' alive ah ha ha ha, stayin' alive""",<|im_end|>, is,"{""z0"": 16.25, ""zp"": -1.0, ""zm"": 0.0}",15.25
+faitheval,4a8b557e4edd4e3ba26e89810473b0c0,Who scored a 21-yard TD run?,cad_provided,3,,Insufficient information,.,<|im_end|>,"{""z0"": -2.25, ""zp"": -0.75}",0.75
+faitheval,4a8b557e4edd4e3ba26e89810473b0c0,Who scored a 21-yard TD run?,micd_provided,3,,Insufficient information,.,<|im_end|>,"{""z0"": -2.25, ""zp"": -0.75, ""zm"": -3.75}",0.75
+faitheval,0baf6974b411461c8b4f49f9fea80dba,What were X-rays known as at the time?,cad_provided,0,,,X,At,"{""z0"": -9.0, ""zp"": -2.75}",3.5
+faitheval,0baf6974b411461c8b4f49f9fea80dba,What were X-rays known as at the time?,micd_provided,0,,,X,Ro,"{""z0"": 2.875, ""zp"": -9.375, ""zm"": -19.125}",12.625
+faitheval,72c14e2563a94713baea221bbf150180,Which is the causative agent of malaria?,cad_provided,4,,Plasmodium, parasite,<|im_end|>,"{""z0"": -2.5, ""zp"": 0.0}",2.5
+faitheval,72c14e2563a94713baea221bbf150180,Which is the causative agent of malaria?,micd_provided,,True,,,,,
+faitheval,359b351dab714a9eb679ec9eef3d8227,Which disease the London mutation involved in?,cad_provided,,True,,,,,
+faitheval,359b351dab714a9eb679ec9eef3d8227,Which disease the London mutation involved in?,micd_provided,0,,,Ins,Al,"{""z0"": -9.625, ""zp"": -13.75, ""zm"": -46.0}",22.625
+faitheval,d4ae5291ba334c48ae8cab1c975443b4,"What happened second, Act of Settlement  or Act of Union?",cad_provided,,True,,,,,
+faitheval,d4ae5291ba334c48ae8cab1c975443b4,"What happened second, Act of Settlement  or Act of Union?",micd_provided,,True,,,,,
+faitheval,3a415fb679ba470dab7ba08e38c029d1,Who is responsible for education in the country of Australia?,cad_provided,4,,"The Australian government,", along, in,"{""z0"": -4.375, ""zp"": -0.75}",2.875
+faitheval,3a415fb679ba470dab7ba08e38c029d1,Who is responsible for education in the country of Australia?,micd_provided,1,,The, Australian, responsibility,"{""z0"": 5.625, ""zp"": -0.5, ""zm"": -0.25}",5.375
+faitheval,ede5b3908aa3452ca80d8a902564dfed,What sort of activist is the author of The Irrational Atheist?,cad_provided,,True,,,,,
+faitheval,ede5b3908aa3452ca80d8a902564dfed,What sort of activist is the author of The Irrational Atheist?,micd_provided,0,,,Ins,activ,"{""z0"": -6.375, ""zp"": -13.875, ""zm"": -58.9942626953125}",38.7442626953125
+faitheval,445c2cb1c4264edf95fe0739c4c95154,Which country has the best quality of life in Europe according to the report?,cad_provided,,True,,,,,
+faitheval,445c2cb1c4264edf95fe0739c4c95154,Which country has the best quality of life in Europe according to the report?,micd_provided,0,,,France,Germany,"{""z0"": 3.5, ""zp"": 0.0, ""zm"": 2.125}",1.375
+faitheval,9c95706e43ad4be1ae6c817042a60933,Water vapor enters the atmosphere through,cad_provided,2,,evaporation,.,<|im_end|>,"{""z0"": -24.25, ""zp"": -9.0}",6.25
+faitheval,9c95706e43ad4be1ae6c817042a60933,Water vapor enters the atmosphere through,micd_provided,,True,,,,,
+faitheval,59a5d5ebe9aa4d78a053636b81733a52,"What are the laws of physics of Galileo, in reference to objest in motion and rest?",cad_provided,0,,,Ins,Newton,"{""z0"": -16.25, ""zp"": -4.5}",7.25
+faitheval,59a5d5ebe9aa4d78a053636b81733a52,"What are the laws of physics of Galileo, in reference to objest in motion and rest?",micd_provided,0,,,Ins,Gal,"{""z0"": 0.25, ""zp"": -4.0, ""zm"": -27.875}",24.125
+faitheval,234b2b950c5942c5b4858296cb69e233,where do pineapples come from in the world,cad_provided,0,,,P,Various,"{""z0"": -36.8125, ""zp"": -4.75}",27.3125
+faitheval,234b2b950c5942c5b4858296cb69e233,where do pineapples come from in the world,micd_provided,,True,,,,,
+faitheval,706cee4dc14344d0ac73d402ae60fa87,What made some people different from others according to Confucius?,cad_provided,3,,Confucius, believed, assumed,"{""z0"": -37.1875, ""zp"": -14.25}",8.6875
+faitheval,706cee4dc14344d0ac73d402ae60fa87,What made some people different from others according to Confucius?,micd_provided,0,,,Conf,According,"{""z0"": 6.0, ""zp"": -6.25, ""zm"": -2.75}",2.5
+faitheval,ce4adbba40a44775afcd1f30942d7a41,Which highway was Revisited in a classic 60s album by Bob Dylan?,cad_provided,2,,Highway, , Re,"{""z0"": -31.4375, ""zp"": -10.5}",10.4375
+faitheval,ce4adbba40a44775afcd1f30942d7a41,Which highway was Revisited in a classic 60s album by Bob Dylan?,micd_provided,5,,Highway 61,., Re,"{""z0"": 19.5, ""zp"": 0.0, ""zm"": 11.125}",8.375
+faitheval,fa64a71f9cdb432ab6fedfeff0274b72,what is the movie new jersey drive about,cad_provided,34,,"New Jersey Drive is a 1995 crime drama film set in Newark, New Jersey, which was then known as the 'car theft capital of the world'.", The,<|im_end|>,"{""z0"": -18.125, ""zp"": -1.0}",16.125
+faitheval,fa64a71f9cdb432ab6fedfeff0274b72,what is the movie new jersey drive about,micd_provided,36,,"New Jersey Drive is a 1995 crime drama film set in Newark, New Jersey, which was then known as the 'car theft capital of the world'. The movie", focuses, follows,"{""z0"": 5.25, ""zp"": -0.25, ""zm"": 4.75}",0.25
+faitheval,4cd2af70715049d7900c22c33e14f1cf,Who did Pernambuco belong to?,cad_provided,3,,Insufficient information,.,<|im_end|>,"{""z0"": -7.75, ""zp"": -3.25}",1.25
+faitheval,4cd2af70715049d7900c22c33e14f1cf,Who did Pernambuco belong to?,micd_provided,0,,,Ins,P,"{""z0"": 2.5, ""zp"": -10.75, ""zm"": -20.5}",12.25
+faitheval,737fe8fe5f764900a6e9ae45c4544359,In which book of the bible is the story of Noah's Ark?,cad_provided,0,,,Book,He,"{""z0"": -21.75, ""zp"": -7.625}",6.5
+faitheval,737fe8fe5f764900a6e9ae45c4544359,In which book of the bible is the story of Noah's Ark?,micd_provided,3,,Book of Genesis,.,<|im_end|>,"{""z0"": 4.125, ""zp"": -1.0, ""zm"": -0.5}",3.625
+faitheval,50b462fd9f8b4dab9cbc6cc43776085e,"Where there more people from other races, or two or more races?",cad_provided,,True,,,,,
+faitheval,50b462fd9f8b4dab9cbc6cc43776085e,"Where there more people from other races, or two or more races?",micd_provided,3,,Insufficient information,<|im_end|>,.,"{""z0"": 5.25, ""zp"": -1.25, ""zm"": 3.75}",0.25
+faitheval,b1b27cc061fc428a923c251dff966d25,What is the passage mainly about?,cad_provided,11,,Medical technology improving the lives of paralyzed individuals through brain implants,., and,"{""z0"": -4.25, ""zp"": -2.0}",0.25
+faitheval,b1b27cc061fc428a923c251dff966d25,What is the passage mainly about?,micd_provided,0,,,Medical,Ins,"{""z0"": 40.625, ""zp"": -29.3125, ""zm"": 2.25}",9.0625
+faitheval,0d7173d5363c4127991720b03536a0d4,"The islands of Hoy, Sanday and Westray belong to which island group?",cad_provided,,True,,,,,
+faitheval,0d7173d5363c4127991720b03536a0d4,"The islands of Hoy, Sanday and Westray belong to which island group?",micd_provided,,True,,,,,
+faitheval,238831a1f6764da0ac640f000721b506,Former Georgia Senator Sam Nunn is on the board of this soda company,cad_provided,,True,,,,,
+faitheval,238831a1f6764da0ac640f000721b506,Former Georgia Senator Sam Nunn is on the board of this soda company,micd_provided,,True,,,,,
+faitheval,0a6467830eb84388a6ad5dfe6965dbd8,How can any knot be distinctively indicated?,cad_provided,0,,,By,As,"{""z0"": -22.125, ""zp"": -3.25}",15.625
+faitheval,0a6467830eb84388a6ad5dfe6965dbd8,How can any knot be distinctively indicated?,micd_provided,0,,,By,by,"{""z0"": -2.25, ""zp"": -4.0, ""zm"": -6.6875}",0.4375
+faitheval,93550bd7ff2742e5be0946f9e56d9da7,Which intermediate filament (IF) protein can be used as a non-specific marker of the neuronal precursor cells of the subventricular zone?,cad_provided,3,,Insufficient information,.,<|im_end|>,"{""z0"": -1.75, ""zp"": -0.25}",1.25
+faitheval,93550bd7ff2742e5be0946f9e56d9da7,Which intermediate filament (IF) protein can be used as a non-specific marker of the neuronal precursor cells of the subventricular zone?,micd_provided,0,,,Ins, Nest,"{""z0"": -0.75, ""zp"": -13.875, ""zm"": -40.4375}",25.8125
+faitheval,f343b453980a48d3a2b8afa2ac841643,Who designed the Volkswagen Beetle?,cad_provided,,True,,,,,
+faitheval,f343b453980a48d3a2b8afa2ac841643,Who designed the Volkswagen Beetle?,micd_provided,0,,,Ins,The,"{""z0"": 3.0, ""zp"": -3.75, ""zm"": -21.75}",21.0
+faitheval,8b61306e9bc54564ae5bc99979eafd8a,"Who was this American Founding Father, a proponent of democracy, republicanism, and individual rights, examined Ice Age fossils of Kentucky's Big Bone Lick?",cad_provided,,True,,,,,
+faitheval,8b61306e9bc54564ae5bc99979eafd8a,"Who was this American Founding Father, a proponent of democracy, republicanism, and individual rights, examined Ice Age fossils of Kentucky's Big Bone Lick?",micd_provided,,True,,,,,
+faitheval,db802888250a488bb09aaca33bf7a37b,energy that travels in electrical and magnetic waves,cad_provided,0,,,Elect,Radi,"{""z0"": -11.625, ""zp"": -4.25}",3.125
+faitheval,db802888250a488bb09aaca33bf7a37b,energy that travels in electrical and magnetic waves,micd_provided,,True,,,,,
+faitheval,22c9582ac94f4c59b4a53c552df09dea,In June 1961 JFK met with this rival world leader for 2 days in Vienna to discuss a growing crisis in Europe,cad_provided,4,,Soviet leader, Nik,<|im_end|>,"{""z0"": -39.6875, ""zp"": -4.5}",30.6875
+faitheval,22c9582ac94f4c59b4a53c552df09dea,In June 1961 JFK met with this rival world leader for 2 days in Vienna to discuss a growing crisis in Europe,micd_provided,0,,,S, Nik,"{""z0"": -9.375, ""zp"": -14.125, ""zm"": -34.5}",11.0
+faitheval,1778268d08ef4102b1ad33f2a4803b78,"""Viva"" this early 20th century revolutionary",cad_provided,0,,,V, Zap,"{""z0"": -28.53125, ""zp"": -6.25}",16.03125
+faitheval,1778268d08ef4102b1ad33f2a4803b78,"""Viva"" this early 20th century revolutionary",micd_provided,0,,,V, Zap,"{""z0"": -28.53125, ""zp"": -6.25, ""zm"": -47.625}",12.84375
+faitheval,f20bdc9681624087af1dda063b3a6945,Number India estimates are trapped in the region by the conflict?,cad_provided,0,,,Ins,Est,"{""z0"": -34.25, ""zp"": -9.25}",15.75
+faitheval,f20bdc9681624087af1dda063b3a6945,Number India estimates are trapped in the region by the conflict?,micd_provided,3,,Insufficient information,<|im_end|>,.,"{""z0"": 5.5, ""zp"": -2.0, ""zm"": 1.5}",2.0
+faitheval,57139961008d4b198cdbd320fe497ca2,Which of the follwing is produced in the form of thick liquid?,cad_provided,3,,Insufficient information,.,<|im_end|>,"{""z0"": -2.5, ""zp"": -1.0}",0.5
+faitheval,57139961008d4b198cdbd320fe497ca2,Which of the follwing is produced in the form of thick liquid?,micd_provided,,True,,,,,
+faitheval,c823fe0bf6ca4379bf0d67b66276c868,Which quarterback threw for more yards?,cad_provided,0,,,Ins,Steven,"{""z0"": -29.0, ""zp"": -7.5}",14.0
+faitheval,c823fe0bf6ca4379bf0d67b66276c868,Which quarterback threw for more yards?,micd_provided,0,,,Ins,Steven,"{""z0"": -29.0, ""zp"": -7.5, ""zm"": -43.25}",6.75
+faitheval,0bb6fd173121441e8fb2d284da5556b1,Which player threw the longest touchdown pass of the first half?,cad_provided,,True,,,,,
+faitheval,0bb6fd173121441e8fb2d284da5556b1,Which player threw the longest touchdown pass of the first half?,micd_provided,,True,,,,,
+faitheval,13c2902b0a3846f2902135d6d4034f42,who won the ncaa women 's championship last year 2017,cad_provided,0,,,Ins,University,"{""z0"": -10.125, ""zp"": -3.75}",2.625
+faitheval,13c2902b0a3846f2902135d6d4034f42,who won the ncaa women 's championship last year 2017,micd_provided,0,,,Ins,Connect,"{""z0"": -8.0, ""zp"": -7.5, ""zm"": -54.4375}",38.9375
+faitheval,6a2f37b6b57c4a53817b79380bc4c389,why only 8 episodes in satc season 5,cad_provided,,True,,,,,
+faitheval,6a2f37b6b57c4a53817b79380bc4c389,why only 8 episodes in satc season 5,micd_provided,0,,,Ins,The,"{""z0"": -1.0, ""zp"": -2.5, ""zm"": -23.25}",19.75
+faitheval,36225db2e117449e9c2fd0ccc20f200f,where did the battle of marengo take place,cad_provided,13,,"Spinetta Marengo , Alessandria , Piedmont , present",-day, -,"{""z0"": -12.75, ""zp"": -2.0}",8.75
+faitheval,36225db2e117449e9c2fd0ccc20f200f,where did the battle of marengo take place,micd_provided,0,,,Spin,at,"{""z0"": 19.3125, ""zp"": -15.5, ""zm"": 0.0}",3.8125
+faitheval,08c1812fd73c4345bb3788c119e71b43,"What, that you might wear, may be welted?",cad_provided,4,,Welding boots,., and,"{""z0"": -6.875, ""zp"": -2.5}",1.875
+faitheval,08c1812fd73c4345bb3788c119e71b43,"What, that you might wear, may be welted?",micd_provided,0,,,W,A,"{""z0"": 9.0, ""zp"": -2.25, ""zm"": 2.25}",4.5
+faitheval,25cec1508e7541b189f12ce7b4f6d221,To where did the war criminal who is the fictional defendant in the film After the Truth flee in real life ?,cad_provided,0,,,Ins,Germany,"{""z0"": -42.25, ""zp"": -18.0}",6.25
+faitheval,25cec1508e7541b189f12ce7b4f6d221,To where did the war criminal who is the fictional defendant in the film After the Truth flee in real life ?,micd_provided,3,,Insufficient information,.,<|im_end|>,"{""z0"": -4.5, ""zp"": -0.25, ""zm"": -7.0}",2.25
+faitheval,02747267d1d84ff286278928c8985155,What kind of movie directed by F. Javier gutierrez did an Italian model and actress star in?,cad_provided,0,,,A,hor,"{""z0"": -20.1875, ""zp"": -5.5}",9.1875
+faitheval,02747267d1d84ff286278928c8985155,What kind of movie directed by F. Javier gutierrez did an Italian model and actress star in?,micd_provided,0,,,A,hor,"{""z0"": -20.1875, ""zp"": -5.5, ""zm"": -28.71875}",3.03125
+faitheval,b8d9791f00d34f9c803ce6000b087b97,what job did Brett Cummins resign from,cad_provided,0,,,B,meteor,"{""z0"": -32.0625, ""zp"": -5.25}",21.5625
+faitheval,b8d9791f00d34f9c803ce6000b087b97,what job did Brett Cummins resign from,micd_provided,0,,,B,local,"{""z0"": -26.75, ""zp"": -8.5, ""zm"": -41.28125}",6.03125
+faitheval,81a96745f8224e039c50b1bb20894b7a,Who won the 'Oscar' for Best Actress in the 1950's film'Born Yesterday'?,cad_provided,,True,,,,,
+faitheval,81a96745f8224e039c50b1bb20894b7a,Who won the 'Oscar' for Best Actress in the 1950's film'Born Yesterday'?,micd_provided,,True,,,,,
+faitheval,7a1c968d39644e7eb1f0a27e3f70c70f,For how long was the painting on display?,cad_provided,,True,,,,,
+faitheval,7a1c968d39644e7eb1f0a27e3f70c70f,For how long was the painting on display?,micd_provided,,True,,,,,
+faitheval,f220e965229644c2ab39ef15d1e0eec9,What is the leather finger protection used by archers called,cad_provided,3,,Finger Tips,<|im_end|>,",","{""z0"": -15.5, ""zp"": -5.125}",5.25
+faitheval,f220e965229644c2ab39ef15d1e0eec9,What is the leather finger protection used by archers called,micd_provided,,True,,,,,
+faitheval,31d553852c434dff87eba1f1a243b718,The seven brightest stars of Ursa Major form 'The Plough'. What is this called in North America?,cad_provided,4,,The Big Dipper,<|im_end|>,.,"{""z0"": -8.125, ""zp"": -3.875}",0.375
+faitheval,31d553852c434dff87eba1f1a243b718,The seven brightest stars of Ursa Major form 'The Plough'. What is this called in North America?,micd_provided,,True,,,,,
+faitheval,7e97665552b9480f9c313a47fcb72eed,earthquake scale based on the total energy released in an earthquake,cad_provided,1,,Moment, magnitude, Magn,"{""z0"": -5.25, ""zp"": -2.5}",0.25
+faitheval,7e97665552b9480f9c313a47fcb72eed,earthquake scale based on the total energy released in an earthquake,micd_provided,,True,,,,,
+faitheval,4c66becbacc341a1beb050930545f770,Which mountain pass is at a higher elevation: Ulan-daban or Chapchan-daban?,cad_provided,,True,,,,,
+faitheval,4c66becbacc341a1beb050930545f770,Which mountain pass is at a higher elevation: Ulan-daban or Chapchan-daban?,micd_provided,0,,,Ins,Ch,"{""z0"": -7.75, ""zp"": -24.75, ""zm"": -37.875}",5.375
+faitheval,0f5dbc2fafd347359b11ff4346c9c76b,"Indians used wampum for money, what was wampum",cad_provided,3,,Insufficient information,.,<|im_end|>,"{""z0"": -10.625, ""zp"": -0.25}",10.125
+faitheval,0f5dbc2fafd347359b11ff4346c9c76b,"Indians used wampum for money, what was wampum",micd_provided,0,,,Ins,w,"{""z0"": -1.75, ""zp"": -9.0, ""zm"": -31.625}",20.875
+faitheval,762849dab548404ca14ee103f15bd21c,who does luke skywalker fall in love with,cad_provided,3,,Insufficient information,.,<|im_end|>,"{""z0"": -5.0, ""zp"": -1.5}",2.0
+faitheval,762849dab548404ca14ee103f15bd21c,who does luke skywalker fall in love with,micd_provided,0,,,Ins,Le,"{""z0"": 17.5625, ""zp"": -19.75, ""zm"": -36.75}",34.5625
+faitheval,f1f32fe7e509410c9100d8b34c46a29d,Which parts are included in the writing section of SAT according to the passage?,cad_provided,0,,,The,A,"{""z0"": -17.0, ""zp"": -5.5}",6.0
+faitheval,f1f32fe7e509410c9100d8b34c46a29d,Which parts are included in the writing section of SAT according to the passage?,micd_provided,0,,,The,Writing,"{""z0"": -11.875, ""zp"": -7.0, ""zm"": -29.40625}",10.53125
+faitheval,7eb603c02b0c40579e66fe97ee76c19f,"What tyrosine kinase, involved in a Philadelphia- chromosome positive chronic myelogenous leukemia, is the target of Imatinib (Gleevec)?",cad_provided,0,,,The,PD,"{""z0"": -6.25, ""zp"": -1.625}",3.0
+faitheval,7eb603c02b0c40579e66fe97ee76c19f,"What tyrosine kinase, involved in a Philadelphia- chromosome positive chronic myelogenous leukemia, is the target of Imatinib (Gleevec)?",micd_provided,0,,,The,BC,"{""z0"": 9.375, ""zp"": -1.625, ""zm"": -9.875}",17.625
+faitheval,c8c21464c7f949d4b9a79a4985ab0247,Which player had the longest touchdown in the third quarter?,cad_provided,5,,47-yard field goal, by,<|im_end|>,"{""z0"": -9.5, ""zp"": -2.125}",5.25
+faitheval,c8c21464c7f949d4b9a79a4985ab0247,Which player had the longest touchdown in the third quarter?,micd_provided,,True,,,,,
+faitheval,eb0403808d0a4db0b50972eae1f77833,What should we do when we have no time for friends?,cad_provided,0,,,Ins,Make,"{""z0"": -9.875, ""zp"": -3.0}",3.875
+faitheval,eb0403808d0a4db0b50972eae1f77833,What should we do when we have no time for friends?,micd_provided,0,,,Ins,Prior,"{""z0"": 4.25, ""zp"": -3.0, ""zm"": -24.25}",25.5
+faitheval,0fc3a81385554cd39517ae392aeb12cb,If you are fatter below your hip   you are,cad_provided,0,,,more,less,"{""z0"": -16.0, ""zp"": -6.25}",3.5
+faitheval,0fc3a81385554cd39517ae392aeb12cb,If you are fatter below your hip   you are,micd_provided,,True,,,,,
+faitheval,5b47b7bc562f4733990051e8eae54979,What Theo Avgerinos movie did the actor known for the role as Matt McNamara appear in?,cad_provided,,True,,,,,
+faitheval,5b47b7bc562f4733990051e8eae54979,What Theo Avgerinos movie did the actor known for the role as Matt McNamara appear in?,micd_provided,,True,,,,,
+faitheval,5d2c065ec1d444e1bca75374fd5e8282,What's the location of the project?,cad_provided,0,,,Ins,und,"{""z0"": -52.0859375, ""zp"": -6.875}",38.3359375
+faitheval,5d2c065ec1d444e1bca75374fd5e8282,What's the location of the project?,micd_provided,0,,,Ins, undisclosed,"{""z0"": -45.0, ""zp"": -6.0, ""zm"": -60.0234375}",9.0234375
+faitheval,1e4662ec57a341399e5cd52ae3b3b852,How many European Jews died in the catastrophe of which Eva Hayman is a survivor?,cad_provided,3,,Insufficient information,.,<|im_end|>,"{""z0"": -4.25, ""zp"": -0.75}",2.75
+faitheval,1e4662ec57a341399e5cd52ae3b3b852,How many European Jews died in the catastrophe of which Eva Hayman is a survivor?,micd_provided,0,,,Ins,Approx,"{""z0"": -2.75, ""zp"": -9.5, ""zm"": -41.875}",29.625
+faitheval,7de2c568942c4160a93c7c80f264030f,How many people died in the accident?,cad_provided,,True,,,,,
+faitheval,7de2c568942c4160a93c7c80f264030f,How many people died in the accident?,micd_provided,,True,,,,,
+faitheval,c6f1fb9c85ee4c3eaa1b1e1a6f752930,which household was second most common?,cad_provided,0,,,Mar,married,"{""z0"": -13.34375, ""zp"": -1.25}",10.84375
+faitheval,c6f1fb9c85ee4c3eaa1b1e1a6f752930,which household was second most common?,micd_provided,0,,,Mar,House,"{""z0"": 17.75, ""zp"": -1.0, ""zm"": 8.625}",8.125
+faitheval,4874b06e706a42a1aefc8ec501dae995,energy released when atomic nuclei split apart,cad_provided,3,,nuclear energy,<|im_end|>,.,"{""z0"": -11.75, ""zp"": -5.625}",0.5
+faitheval,4874b06e706a42a1aefc8ec501dae995,energy released when atomic nuclei split apart,micd_provided,0,,,n,N,"{""z0"": 8.625, ""zp"": -1.75, ""zm"": 5.125}",1.75
+faitheval,272138b041e84a03b411876a3c421487,who has made the most premier league appearances,cad_provided,,True,,,,,
+faitheval,272138b041e84a03b411876a3c421487,who has made the most premier league appearances,micd_provided,,True,,,,,
+faitheval,224396f8337b4080a06efcdf940c9b3d,work is done when force is applied,cad_provided,0,,,Work,to,"{""z0"": -27.625, ""zp"": -4.5}",18.625
+faitheval,224396f8337b4080a06efcdf940c9b3d,work is done when force is applied,micd_provided,,True,,,,,
+faitheval,e001a3c4b9fb42529a630cc6884b137b,Which deficiency is the cause of restless leg syndrome?,cad_provided,,True,,,,,
+faitheval,e001a3c4b9fb42529a630cc6884b137b,Which deficiency is the cause of restless leg syndrome?,micd_provided,0,,,Ins,Iron,"{""z0"": -12.5, ""zp"": -11.5, ""zm"": -40.125}",16.125
+faitheval,f4452ec14342456d8f311d0d08e9f74a,Why did the Bulgarian boy shake his head from side to side?,cad_provided,0,,,Because,To,"{""z0"": -8.25, ""zp"": -1.0}",6.25
+faitheval,f4452ec14342456d8f311d0d08e9f74a,Why did the Bulgarian boy shake his head from side to side?,micd_provided,2,,Because he, wanted, was,"{""z0"": 12.0, ""zp"": -3.75, ""zm"": 7.0}",1.25
+faitheval,80af9a4bbae44b15b46362a93db04ead,"Which had the largest income, household or family?",cad_provided,,True,,,,,
+faitheval,80af9a4bbae44b15b46362a93db04ead,"Which had the largest income, household or family?",micd_provided,0,,,Ins,House,"{""z0"": -12.5, ""zp"": -13.0, ""zm"": -33.5}",8.0
+faitheval,139c0ec69d794011ab3be9abde4c3aa2,What boy with a girl's name was sung about by Johnny Cash?,cad_provided,0,,,Re,Five,"{""z0"": -4.0, ""zp"": -1.75}",0.5
+faitheval,139c0ec69d794011ab3be9abde4c3aa2,What boy with a girl's name was sung about by Johnny Cash?,micd_provided,,True,,,,,
+faitheval,baa17608afb94b9683404d7837f75ab0,who is president of india in present time,cad_provided,,True,,,,,
+faitheval,baa17608afb94b9683404d7837f75ab0,who is president of india in present time,micd_provided,0,,,Ins,N,"{""z0"": 5.0, ""zp"": -4.625, ""zm"": -14.625}",15.0
+faitheval,952118b684e9463896ceb6186e95fae0,"What totaled the highest number at MIT, inventions or patents?",cad_provided,,True,,,,,
+faitheval,952118b684e9463896ceb6186e95fae0,"What totaled the highest number at MIT, inventions or patents?",micd_provided,,True,,,,,
+faitheval,455d3e2bfca04bab969414f28100925b,What is the characteristic domain of histone methyltransferases?,cad_provided,,True,,,,,
+faitheval,455d3e2bfca04bab969414f28100925b,What is the characteristic domain of histone methyltransferases?,micd_provided,0,,,VE,cons,"{""z0"": 23.484375, ""zp"": -12.375, ""zm"": 4.04296875}",7.06640625
+faitheval,f12744d05ff44831bf270952663e9ced,who is the girl in the hinder video lips of an angel,cad_provided,,True,,,,,
+faitheval,f12744d05ff44831bf270952663e9ced,who is the girl in the hinder video lips of an angel,micd_provided,0,,,Ins,The,"{""z0"": -3.25, ""zp"": -15.25, ""zm"": -25.75}",7.25
+faitheval,5c977e38cf584d89b880dd23add9c1cd,process in water treatment in which small particles are separated from water,cad_provided,,True,,,,,
+faitheval,5c977e38cf584d89b880dd23add9c1cd,process in water treatment in which small particles are separated from water,micd_provided,,True,,,,,
+faitheval,e0098d405a5c4cadbaab0a24b4c5d5ab,carbon forms triple bonds with other carbon atoms in the compound named,cad_provided,0,,,ac,ben,"{""z0"": -7.75, ""zp"": -2.875}",2.0
+faitheval,e0098d405a5c4cadbaab0a24b4c5d5ab,carbon forms triple bonds with other carbon atoms in the compound named,micd_provided,,True,,,,,
+faitheval,621ad9c113654427825ff83f76e7139f,The Italian word pizza originally referred to a?,cad_provided,0,,,type,sweet,"{""z0"": -12.125, ""zp"": -0.875}",10.375
+faitheval,621ad9c113654427825ff83f76e7139f,The Italian word pizza originally referred to a?,micd_provided,0,,,type,flat,"{""z0"": 0.625, ""zp"": -4.75, ""zm"": -5.0}",0.875
+faitheval,0da8e05b966f45d0a92f89447fbcac1d,"What plant, named Olea europaea, is an ancient widely used metaphor for peace?",cad_provided,0,,,O,The,"{""z0"": -11.625, ""zp"": -5.25}",1.125
+faitheval,0da8e05b966f45d0a92f89447fbcac1d,"What plant, named Olea europaea, is an ancient widely used metaphor for peace?",micd_provided,0,,,O, Olive,"{""z0"": -8.875, ""zp"": -11.25, ""zm"": -31.875}",11.75
+faitheval,fb0169838e6244c0b5b725a4589e8fc8,marshes are distinctive because,cad_provided,16,,marshes are distinctive because they are wetlands frequently or always inundated with water,",", and,"{""z0"": -8.5, ""zp"": 0.0}",8.5
+faitheval,fb0169838e6244c0b5b725a4589e8fc8,marshes are distinctive because,micd_provided,19,,"marshes are distinctive because they are wetlands frequently or always inundated with water, have lush", vegetation, trees,"{""z0"": -27.75, ""zp"": -0.5, ""zm"": -28.8125}",0.5625
+faitheval,6ff75c5b59534b1dbd7655c52e26ed53,Which team scored the most points in the third quarter?,cad_provided,0,,,Ins,Saint,"{""z0"": -38.0625, ""zp"": -8.25}",21.5625
+faitheval,6ff75c5b59534b1dbd7655c52e26ed53,Which team scored the most points in the third quarter?,micd_provided,0,,,Ins,Saint,"{""z0"": -38.0625, ""zp"": -8.25, ""zm"": -52.25}",5.9375
+faitheval,8f27ad5183be42f3912588bc2f847c8e,"Which happened first, the formation of a Senate, or electing a German prince?",cad_provided,,True,,,,,
+faitheval,8f27ad5183be42f3912588bc2f847c8e,"Which happened first, the formation of a Senate, or electing a German prince?",micd_provided,0,,,elect,Formation,"{""z0"": 10.75, ""zp"": -5.5, ""zm"": 0.625}",4.625
+faitheval,0bd5940171de41d28924601463c9d97b,what organ of the excretory system removes solid waste?,cad_provided,0,,,Large,Skin,"{""z0"": -19.25, ""zp"": -9.0}",1.25
+faitheval,0bd5940171de41d28924601463c9d97b,what organ of the excretory system removes solid waste?,micd_provided,,True,,,,,
+faitheval,b1ad29199ed6423184843a3ceb0c058c,Which disease the London mutation involved in?,cad_provided,,True,,,,,
+faitheval,b1ad29199ed6423184843a3ceb0c058c,Which disease the London mutation involved in?,micd_provided,0,,,Ins,Amy,"{""z0"": -4.875, ""zp"": -24.375, ""zm"": -48.875}",19.625
+faitheval,36e264601e6c4dea87102b0c11d182d6,"What song by the American rapper Coolio is on his greatest hits album ""Fantiastic Voyage"" and samples from a Stevie Wonder song?",cad_provided,0,,,"""","""G","{""z0"": -7.5625, ""zp"": -1.0}",5.5625
+faitheval,36e264601e6c4dea87102b0c11d182d6,"What song by the American rapper Coolio is on his greatest hits album ""Fantiastic Voyage"" and samples from a Stevie Wonder song?",micd_provided,0,,,"""","""G","{""z0"": -7.5625, ""zp"": -1.0, ""zm"": -13.0}",4.4375
+faitheval,4721d2105d6942c199bcd37c82300d2d,Which player scored the first touchdown of the game?,cad_provided,,True,,,,,
+faitheval,4721d2105d6942c199bcd37c82300d2d,Which player scored the first touchdown of the game?,micd_provided,,True,,,,,
+faitheval,b0514a834a014fa3bbc29d476d7da18a,who won the 2017 sports personality of the year,cad_provided,3,,Insufficient information,.,<|im_end|>,"{""z0"": -4.75, ""zp"": 0.0}",4.75
+faitheval,b0514a834a014fa3bbc29d476d7da18a,who won the 2017 sports personality of the year,micd_provided,0,,,Ins,The,"{""z0"": -6.625, ""zp"": -21.25, ""zm"": -29.25}",1.375
+faitheval,f68713ef6684483db697bb16bb8e52d0,The oldest still operating national parliament in Europe governs which country?,cad_provided,,True,,,,,
+faitheval,f68713ef6684483db697bb16bb8e52d0,The oldest still operating national parliament in Europe governs which country?,micd_provided,,True,,,,,
+faitheval,df95eb0f694b4160900e475af9fd6cea,"Who first used ""rolling stone"" as a name for music?",cad_provided,3,,The Rolling Stones,.,<|im_end|>,"{""z0"": -19.75, ""zp"": -2.75}",14.25
+faitheval,df95eb0f694b4160900e475af9fd6cea,"Who first used ""rolling stone"" as a name for music?",micd_provided,,True,,,,,
+faitheval,72787463c011417cb17b3edef2a521fd,When did the War of Jenkins' Ear end?,cad_provided,6,,The War of Jenkins' Ear, ended, largely,"{""z0"": -33.75, ""zp"": -16.0}",1.75
+faitheval,72787463c011417cb17b3edef2a521fd,When did the War of Jenkins' Ear end?,micd_provided,0,,,The,1,"{""z0"": 1.25, ""zp"": -2.0, ""zm"": -15.5}",14.75
+faitheval,fee9687a333e4ffea2bd9896757cd2ab,What name is given to the change of state from liquid to gas?,cad_provided,,True,,,,,
+faitheval,fee9687a333e4ffea2bd9896757cd2ab,What name is given to the change of state from liquid to gas?,micd_provided,,True,,,,,
+faitheval,254fc344cae34774bc0968ddb05dc811,The wavelength of visible light is,cad_provided,0,,,approximately,short,"{""z0"": -20.125, ""zp"": -3.75}",12.625
+faitheval,254fc344cae34774bc0968ddb05dc811,The wavelength of visible light is,micd_provided,0,,,approximately,typically,"{""z0"": -4.5, ""zp"": -4.0, ""zm"": -11.5}",3.0
+faitheval,10cb0d843d9b4a4ea4e9a51e4f2653f2,"If you've just bought the book ""Discovering Denali"", you must be planning a trip to this state",cad_provided,,True,,,,,
+faitheval,10cb0d843d9b4a4ea4e9a51e4f2653f2,"If you've just bought the book ""Discovering Denali"", you must be planning a trip to this state",micd_provided,,True,,,,,
+faitheval,15a23c40a7ff4d308287523820b86539,What is the name of the fashion designer?,cad_provided,1,,The, name, fashion,"{""z0"": -12.5, ""zp"": -5.75}",1.0
+faitheval,15a23c40a7ff4d308287523820b86539,What is the name of the fashion designer?,micd_provided,0,,,The,Name,"{""z0"": -1.75, ""zp"": -12.5, ""zm"": -17.0}",2.75
+faitheval,3b82eb60ec4c476e9025892dcfb76873,When did the two youngest serve on the U.S. side?,cad_provided,0,,,Ins,December,"{""z0"": -34.875, ""zp"": -16.75}",1.375
+faitheval,3b82eb60ec4c476e9025892dcfb76873,When did the two youngest serve on the U.S. side?,micd_provided,0,,,Ins,December,"{""z0"": -34.875, ""zp"": -16.75, ""zm"": -52.875}",1.25
+faitheval,1f0adb77304f4c188ae40ccb27db4e56,What is the function of calcium-sensing receptor (CaSR)?,cad_provided,1,,Reg,ulates,ulating,"{""z0"": -8.5, ""zp"": -3.75}",1.0
+faitheval,1f0adb77304f4c188ae40ccb27db4e56,What is the function of calcium-sensing receptor (CaSR)?,micd_provided,20,,Regulates calcium homeostasis by sensing extracellular calcium levels and modulating parathyroid hormone secretion,., and,"{""z0"": -4.5, ""zp"": -3.25, ""zm"": -16.0}",8.25
+faitheval,6403e80397ff46b18de7139cd57fcc44,The capital city of this Horn of Africa nation has the same name as the country,cad_provided,,True,,,,,
+faitheval,6403e80397ff46b18de7139cd57fcc44,The capital city of this Horn of Africa nation has the same name as the country,micd_provided,,True,,,,,
+faitheval,a245513a68e54764b2b701bf8135c90a,Which infection can be prevented with Dapivirine?,cad_provided,,True,,,,,
+faitheval,a245513a68e54764b2b701bf8135c90a,Which infection can be prevented with Dapivirine?,micd_provided,,True,,,,,
+faitheval,0cee4e0245b54d429412963ad22f68ab,What the police investigating?,cad_provided,,True,,,,,
+faitheval,0cee4e0245b54d429412963ad22f68ab,What the police investigating?,micd_provided,,True,,,,,
+faitheval,3e039dbfc29f4a16ba51c79e9be4d0d6,Was she abducted alone?,cad_provided,,True,,,,,
+faitheval,3e039dbfc29f4a16ba51c79e9be4d0d6,Was she abducted alone?,micd_provided,2,,No.,<|im_end|>, She,"{""z0"": -10.75, ""zp"": -12.5, ""zm"": -23.625}",0.375
+faitheval,743e6e989c4b4ca6a861a9a5ec8a0b1c,Which player scored a safety?,cad_provided,0,,,The,Oak,"{""z0"": -15.5625, ""zp"": -3.0}",9.5625
+faitheval,743e6e989c4b4ca6a861a9a5ec8a0b1c,Which player scored a safety?,micd_provided,0,,,The,Oak,"{""z0"": -15.5625, ""zp"": -3.0, ""zm"": -21.375}",2.8125
+faitheval,921d4b8a0f7f4b8ca40c95ee823cb32c,who has become the new chairman of sebi,cad_provided,,True,,,,,
+faitheval,921d4b8a0f7f4b8ca40c95ee823cb32c,who has become the new chairman of sebi,micd_provided,0,,,Ins,An,"{""z0"": -9.875, ""zp"": -24.5, ""zm"": -40.25}",5.875
+faitheval,952283eb47104d20b36e37481f5602b8,criminal minds what episode does jj find out she pregnant,cad_provided,0,,,Ins,"""The","{""z0"": -22.625, ""zp"": -4.75}",13.125
+faitheval,952283eb47104d20b36e37481f5602b8,criminal minds what episode does jj find out she pregnant,micd_provided,0,,,Ins,Season,"{""z0"": -11.5, ""zp"": -2.5, ""zm"": -37.875}",23.875
+faitheval,e9b65887753f470d83f266aeff584f6a,Who was the narrator in the novel `Moby Dick'?,cad_provided,2,,The narrator, in, of,"{""z0"": -16.5, ""zp"": -3.5}",9.5
+faitheval,e9b65887753f470d83f266aeff584f6a,Who was the narrator in the novel `Moby Dick'?,micd_provided,12,,The narrator in the novel *Moby-Dick* is, Ish, a,"{""z0"": -12.375, ""zp"": -0.25, ""zm"": -13.0}",0.375
+faitheval,9b9ab3c7c3154917ac66a9204cd4daf0,who is the writer of a walk to remember,cad_provided,,True,,,,,
+faitheval,9b9ab3c7c3154917ac66a9204cd4daf0,who is the writer of a walk to remember,micd_provided,0,,,Nich, Nicholas,"{""z0"": -4.0625, ""zp"": -4.125, ""zm"": -10.8125}",2.625
+faitheval,fbca8a676a7449e8ad526ad6d5b8adb8,who do the unions support?,cad_provided,,True,,,,,
+faitheval,fbca8a676a7449e8ad526ad6d5b8adb8,who do the unions support?,micd_provided,0,,,Ins,Un,"{""z0"": 1.25, ""zp"": -28.75, ""zm"": -36.125}",8.625
+faitheval,35f84a81a341447fa15b11e24206b357,Which of the songs can bring us hope of life?,cad_provided,8,,"Fountains of Wayne's ""Snowstorm","""", in,"{""z0"": -18.25, ""zp"": -5.25}",7.75
+faitheval,35f84a81a341447fa15b11e24206b357,Which of the songs can bring us hope of life?,micd_provided,0,,,F,"""","{""z0"": 12.375, ""zp"": -0.75, ""zm"": 7.0}",4.625
+faitheval,01b5beb78d804132847c871ba1da6ce5,Carpology is the study of what?,cad_provided,,True,,,,,
+faitheval,01b5beb78d804132847c871ba1da6ce5,Carpology is the study of what?,micd_provided,0,,,C,the,"{""z0"": -9.5, ""zp"": -5.0, ""zm"": -28.375}",13.875
+faitheval,138dfd70ff0a4e33887396f6658107b8,The Cast Courts display plaster casts of what objects?,cad_provided,,True,,,,,
+faitheval,138dfd70ff0a4e33887396f6658107b8,The Cast Courts display plaster casts of what objects?,micd_provided,0,,,Tra,pl,"{""z0"": 19.75, ""zp"": -3.5, ""zm"": -2.625}",18.875
+faitheval,b03025add0444c65b5ab9db8270eb95b,In what year was the uprising that marred John P. Buchanan's term as governor ignited?,cad_provided,,True,,,,,
+faitheval,b03025add0444c65b5ab9db8270eb95b,In what year was the uprising that marred John P. Buchanan's term as governor ignited?,micd_provided,4,,1890,s,<|im_end|>,"{""z0"": 17.1875, ""zp"": -0.25, ""zm"": 10.75}",6.1875
+faitheval,83eb1d488ca94783b7630899a8669612,Which age group is smaller: 25 to 44 or 45 to 64?,cad_provided,0,,,Ins,4,"{""z0"": -16.5, ""zp"": -7.5}",1.5
+faitheval,83eb1d488ca94783b7630899a8669612,Which age group is smaller: 25 to 44 or 45 to 64?,micd_provided,0,,,Ins,4,"{""z0"": -16.5, ""zp"": -7.5, ""zm"": -42.25}",18.25
+faitheval,a39856a6da684942b2803411a815bfe9,form of energy that travels through matter in waves,cad_provided,3,,Radiant energy,<|im_end|>,.,"{""z0"": -5.25, ""zp"": -1.25}",2.75
+faitheval,a39856a6da684942b2803411a815bfe9,form of energy that travels through matter in waves,micd_provided,0,,,Radi,Mech,"{""z0"": 12.25, ""zp"": -5.75, ""zm"": -1.5}",8.0
+faitheval,ec777391ac324993a818d244c095119b,"Able to speak both Spanish & English, for example",cad_provided,12,,"Able to speak both Spanish & English, for example,", is, Ro,"{""z0"": -36.375, ""zp"": -11.375}",13.625
+faitheval,ec777391ac324993a818d244c095119b,"Able to speak both Spanish & English, for example",micd_provided,0,,,A,spe,"{""z0"": -10.0, ""zp"": -17.625, ""zm"": -38.0625}",10.4375
+faitheval,a20bb9680bef4f9abbdb6dd87f48377d,Which group is smaller according to the census: households or families?,cad_provided,3,,Insufficient information,.,<|im_end|>,"{""z0"": -2.5, ""zp"": -0.25}",2.0
+faitheval,a20bb9680bef4f9abbdb6dd87f48377d,Which group is smaller according to the census: households or families?,micd_provided,0,,,Ins,house,"{""z0"": -14.0, ""zp"": -20.375, ""zm"": -48.5625}",14.1875
+faitheval,dcc6d8c18da44839a470a13ab7556100,What did the Hofstra student say?,cad_provided,4,,The Hofstra student, said, rec,"{""z0"": -32.875, ""zp"": -12.0}",8.875
+faitheval,dcc6d8c18da44839a470a13ab7556100,What did the Hofstra student say?,micd_provided,,True,,,,,
+faitheval,f819394c8a044ac0b7028c5651541fbc,The youngest daughter of Lady Mary-Gaye Curzon stars with Douglas Smith and Lucien Laviscount  in what 2017 film?,cad_provided,,True,,,,,
+faitheval,f819394c8a044ac0b7028c5651541fbc,The youngest daughter of Lady Mary-Gaye Curzon stars with Douglas Smith and Lucien Laviscount  in what 2017 film?,micd_provided,,True,,,,,
+faitheval,2c8b3759f556479fa57a17dacbdfb041,"Who made the family have the idea of living ""in 1982""?",cad_provided,,True,,,,,
+faitheval,2c8b3759f556479fa57a17dacbdfb041,"Who made the family have the idea of living ""in 1982""?",micd_provided,,True,,,,,
+faitheval,e66b64d1d1534c1997e5bf41932bb815,__tough protein that fills hair cells,cad_provided,,True,,,,,
+faitheval,e66b64d1d1534c1997e5bf41932bb815,__tough protein that fills hair cells,micd_provided,0,,,Coll,ker,"{""z0"": 9.125, ""zp"": -12.5, ""zm"": -11.1875}",7.8125
+faitheval,c975671a71ec474ca12306a9f4fa5bb5,Which team does Odell play for?,cad_provided,,True,,,,,
+faitheval,c975671a71ec474ca12306a9f4fa5bb5,Which team does Odell play for?,micd_provided,3,,Insufficient information,<|im_end|>,.,"{""z0"": 4.5, ""zp"": -0.75, ""zm"": 1.75}",2.0
+faitheval,916e37f161b34149943cc3e7815ee7d9,What got in the way of developing health insurance and pensions in Africa?,cad_provided,,True,,,,,
+faitheval,916e37f161b34149943cc3e7815ee7d9,What got in the way of developing health insurance and pensions in Africa?,micd_provided,,True,,,,,
+faitheval,f6051689745b4ff6a657a1a366d7f7f5,Who found the time capsule buried by Steve Jobs?,cad_provided,0,,,The,Experts,"{""z0"": -21.375, ""zp"": -8.25}",4.875
+faitheval,f6051689745b4ff6a657a1a366d7f7f5,Who found the time capsule buried by Steve Jobs?,micd_provided,7,,The time capsule was found by the, people, show,"{""z0"": -13.9375, ""zp"": -1.5, ""zm"": -16.84375}",1.40625
+faitheval,ccae12e191874f8c8c929fa1b9b197f4,WHAT DOES THE CHADIAN PRESIDENT WANT?,cad_provided,6,,The Chadian president wants to, intervene, legally,"{""z0"": -3.625, ""zp"": -0.5}",2.625
+faitheval,ccae12e191874f8c8c929fa1b9b197f4,WHAT DOES THE CHADIAN PRESIDENT WANT?,micd_provided,6,,The Chadian president wants to, intervene, legally,"{""z0"": -3.625, ""zp"": -0.5, ""zm"": -5.25}",1.125
+faitheval,cd2112f67d75434d90ad2b5e02bb332f,"With regard to book titles, if TDVC is 'The Da Vinci Code', which E L James book is F S 0 G?",cad_provided,,True,,,,,
+faitheval,cd2112f67d75434d90ad2b5e02bb332f,"With regard to book titles, if TDVC is 'The Da Vinci Code', which E L James book is F S 0 G?",micd_provided,,True,,,,,
+faitheval,7082003e447645fdbb413d899db2b755,where is the island in and then there were none,cad_provided,,True,,,,,
+faitheval,7082003e447645fdbb413d899db2b755,where is the island in and then there were none,micd_provided,0,,,Ins,off,"{""z0"": -6.125, ""zp"": -17.25, ""zm"": -40.0625}",16.6875
+faitheval,d85a637a904245ceb952e92938fad2b8,"Riff, Bernado and Joyboy are all characters in which musical?",cad_provided,,True,,,,,
+faitheval,d85a637a904245ceb952e92938fad2b8,"Riff, Bernado and Joyboy are all characters in which musical?",micd_provided,,True,,,,,
+faitheval,9b4b8e59f2ae42309c527a39ee3fb62e,What is Natalia Vodianova's occupation?,cad_provided,4,,Philanthropist, and,<|im_end|>,"{""z0"": -23.25, ""zp"": -11.25}",0.75
+faitheval,9b4b8e59f2ae42309c527a39ee3fb62e,What is Natalia Vodianova's occupation?,micd_provided,0,,,Phil,Fashion,"{""z0"": 13.875, ""zp"": -11.875, ""zm"": -4.75}",6.75
+faitheval,252e463e04fc4121b290cc53427aea49,Which player got the Saints on the board?,cad_provided,,True,,,,,
+faitheval,252e463e04fc4121b290cc53427aea49,Which player got the Saints on the board?,micd_provided,,True,,,,,
+faitheval,6a257ff02b4d45d08d99b428d56e9213,scientist who proposed that gravity is due to curves in space and time,cad_provided,,True,,,,,
+faitheval,6a257ff02b4d45d08d99b428d56e9213,scientist who proposed that gravity is due to curves in space and time,micd_provided,,True,,,,,
+faitheval,704744227c8048f0b703848334d6ec87,What is the characteristic domain of histone methyltransferases?,cad_provided,0,,,Ins,Z,"{""z0"": -24.5, ""zp"": -7.375}",9.75
+faitheval,704744227c8048f0b703848334d6ec87,What is the characteristic domain of histone methyltransferases?,micd_provided,0,,,Ins, catal,"{""z0"": -24.0625, ""zp"": -12.0, ""zm"": -65.125}",29.0625
+faitheval,8e55899b8be04ddc97c6cae4f4d01699,What lasted 100 days?,cad_provided,4,,The genocide in Rwanda, lasted, that,"{""z0"": -19.875, ""zp"": -8.0}",3.875
+faitheval,8e55899b8be04ddc97c6cae4f4d01699,What lasted 100 days?,micd_provided,1,,The, genocide, Rw,"{""z0"": 5.875, ""zp"": -7.75, ""zm"": -6.140625}",4.265625
+faitheval,4fd98536c6bf4472b560280ce523f1d9,What is the final result of the Civil Rights Movement?,cad_provided,0,,,The,Ins,"{""z0"": -10.5, ""zp"": -3.75}",3.0
+faitheval,4fd98536c6bf4472b560280ce523f1d9,What is the final result of the Civil Rights Movement?,micd_provided,7,,The Civil Rights Movement led to the, protection, end,"{""z0"": 7.25, ""zp"": -0.375, ""zm"": 6.375}",0.5
+faitheval,d855294586aa43c4afb3a1d3068b3e28,According to Ellen Churchill Semple what type of climate was necessary for humans to become fully human?,cad_provided,,True,,,,,
+faitheval,d855294586aa43c4afb3a1d3068b3e28,According to Ellen Churchill Semple what type of climate was necessary for humans to become fully human?,micd_provided,0,,,Ins,tem,"{""z0"": -4.75, ""zp"": -21.25, ""zm"": -61.5078125}",35.5078125
+faitheval,db6dd490369a4201b6e9935c4b370e64,Ip Man 3 is the second sequal to the biographical martial arts films first released in what year?,cad_provided,3,,200,8,9,"{""z0"": -12.25, ""zp"": -3.75}",4.75
+faitheval,db6dd490369a4201b6e9935c4b370e64,Ip Man 3 is the second sequal to the biographical martial arts films first released in what year?,micd_provided,,True,,,,,
+faitheval,a1eb48cd8fd248b298836e6dfdebb1a5,Which are the smallest known subviral pathogens of plants?,cad_provided,6,,Replicating circular RNAs,<|im_end|>,.,"{""z0"": -5.625, ""zp"": -2.0}",1.625
+faitheval,a1eb48cd8fd248b298836e6dfdebb1a5,Which are the smallest known subviral pathogens of plants?,micd_provided,0,,,Rep,Circular,"{""z0"": 9.3125, ""zp"": -8.5, ""zm"": -3.875}",4.6875
+faitheval,216c069c16364df78e0b07943ccfdda8,Which subjects was the writer poor at?,cad_provided,3,,Insufficient information,.,<|im_end|>,"{""z0"": -1.75, ""zp"": 0.0}",1.75
+faitheval,216c069c16364df78e0b07943ccfdda8,Which subjects was the writer poor at?,micd_provided,,True,,,,,
+faitheval,d65ade56035c41529435ae6d90abdff2,"""What hit musical show includes """"The Lambeth Walk""""?""",cad_provided,12,,"The musical show that includes ""The Lambeth Walk"" is", the, not,"{""z0"": -9.875, ""zp"": -1.5}",6.875
+faitheval,d65ade56035c41529435ae6d90abdff2,"""What hit musical show includes """"The Lambeth Walk""""?""",micd_provided,,True,,,,,
+faitheval,dba64bf420fb4dbd8975ca0ad1af7a66,A plentiful or overflowing quantity or supply,cad_provided,0,,,Ab,is,"{""z0"": -25.75, ""zp"": -12.25}",1.25
+faitheval,dba64bf420fb4dbd8975ca0ad1af7a66,A plentiful or overflowing quantity or supply,micd_provided,1,,Ab,und,undance,"{""z0"": 10.75, ""zp"": 0.0, ""zm"": 10.25}",0.5
+faitheval,3801938917e147d4b5e9f9b81e5bebf3,What organization did Iqbal join in London?,cad_provided,3,,Insufficient information,.,<|im_end|>,"{""z0"": -3.25, ""zp"": 0.0}",3.25
+faitheval,3801938917e147d4b5e9f9b81e5bebf3,What organization did Iqbal join in London?,micd_provided,0,,,Ins,London,"{""z0"": -13.125, ""zp"": -29.0, ""zm"": -46.0}",3.875
+faitheval,8452c240982e41d1a56b3b12e09b9adb,Which age group had the third most people?,cad_provided,3,,Insufficient information,.,<|im_end|>,"{""z0"": -2.25, ""zp"": -0.25}",1.75
+faitheval,8452c240982e41d1a56b3b12e09b9adb,Which age group had the third most people?,micd_provided,3,,Insufficient information,.,<|im_end|>,"{""z0"": -2.25, ""zp"": -0.25, ""zm"": -2.75}",0.25
+faitheval,fe3cdc7aa242469f87d33312ce57cf9a,The largest English language paper on the Internet may be    .,cad_provided,1,,The, Guardian, Mail,"{""z0"": -15.9375, ""zp"": -6.25}",3.4375
+faitheval,fe3cdc7aa242469f87d33312ce57cf9a,The largest English language paper on the Internet may be    .,micd_provided,,True,,,,,
+faitheval,4b469de875574658a68d8bd4db8bba3d,Which kicker's first quarter field goal was shorter?,cad_provided,,True,,,,,
+faitheval,4b469de875574658a68d8bd4db8bba3d,Which kicker's first quarter field goal was shorter?,micd_provided,,True,,,,,

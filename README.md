@@ -1,5 +1,15 @@
 ## Enhancing contextual understanding in large language models through contrastive decoding
 
+## Local reproduction updates (2026-10-23)
+
+The completed Qwen3 experiments, separate from the original paper implementation below, are available here:
+
+- [NQ-Swap / FaithEval experiment README](experiment1_micd/experiment2_context_faithfulness/README.md): methods, evaluation, results and reproduction instructions.
+- [Experiment report](experiment1_micd/experiment2_context_faithfulness/experiment_report.md) and [case reading guide](experiment1_micd/experiment2_context_faithfulness/formal/导读.md).
+- [Clean-137 method-disagreement analysis](experiment1_micd/outputs/clean_baseline_150_v3_137_20261011/method_disagreement_analysis_zh.md).
+
+The published artifacts include full answers and compact token records; model weights and bulk historical traces are excluded. Paths under `/mnt/data/xiaowenxi` document the original machine. On another machine, use the checked-out experiment directory, install the documented dependencies, and run `python analyze_rerun.py --from-formal --output-dir /your/output/path` for offline analysis without a GPU. Full generation additionally requires local models and the configured model paths.
+
 Large language models (LLMs) tend to inadequately integrate input context during text generation, relying excessively on encoded prior knowledge in model parameters, potentially resulting in generated text with factual inconsistencies or contextually unfaithful content. LLMs utilize two primary knowledge sources: 1) prior (parametric) knowledge from pretraining, and 2) contextual (non-parametric) knowledge from input prompts. The study addresses the open question of how LLMs effectively balance these knowledge sources during the generation process, specifically in the context of open-domain question answering. To address this issue, we introduce a novel approach integrating contrastive decoding with adversarial irrelevant passages as negative samples to enhance robust context grounding during generation. Notably, our method operates at inference time without requiring further training. We conduct comprehensive experiments to demonstrate its applicability and effectiveness, providing empirical evidence showcasing its superiority over existing methodologies.
 
 ## Development

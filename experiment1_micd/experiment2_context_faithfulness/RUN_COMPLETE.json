@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "completed_at": "2026-10-23T09:32:17.316679",
+  "n_samples": 300,
+  "n_answers": 1650,
+  "formal": "formal",
+  "report": "experiment_report.md",
+  "reader": "formal/阅读器.html",
+  "cleanup_record": "cleanup_record.json"
+}

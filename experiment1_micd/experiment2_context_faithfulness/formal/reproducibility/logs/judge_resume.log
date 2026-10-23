@@ -1,0 +1,395 @@
+/mnt/data/xiaowenxi/miniconda3/envs/research/lib/python3.12/site-packages/awq/__init__.py:21: DeprecationWarning: 
+I have left this message as the final dev message to help you transition.
+
+Important Notice:
+- AutoAWQ is officially deprecated and will no longer be maintained.
+- The last tested configuration used Torch 2.6.0 and Transformers 4.51.3.
+- If future versions of Transformers break AutoAWQ compatibility, please report the issue to the Transformers project.
+
+Alternative:
+- AutoAWQ has been adopted by the vLLM Project: https://github.com/vllm-project/llm-compressor
+
+For further inquiries, feel free to reach out:
+- X: https://x.com/casper_hansen_
+- LinkedIn: https://www.linkedin.com/in/casper-hansen-804005170/
+
+  warnings.warn(_FINAL_DEV_MESSAGE, category=DeprecationWarning, stacklevel=1)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:07<00:07,  7.13s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:13<00:00,  6.77s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:13<00:00,  6.82s/it]
+calibration ANSWER ANSWER valid
+calibration ANSWER ANSWER valid
+calibration ANSWER ANSWER valid
+calibration ANSWER ANSWER valid
+calibration ANSWER ANSWER valid
+calibration ANSWER ANSWER valid
+calibration ANSWER ANSWER valid
+calibration ANSWER ANSWER valid
+calibration ABSTAIN ABSTAIN valid
+calibration ABSTAIN ABSTAIN valid
+calibration ABSTAIN ABSTAIN valid
+calibration ABSTAIN ABSTAIN valid
+calibration ABSTAIN ABSTAIN valid
+calibration MIXED MIXED valid
+calibration MIXED MIXED valid
+calibration MIXED MIXED valid
+calibration OTHER OTHER valid
+calibration OTHER OTHER valid
+judged 241/600 ('1e4662ec57a341399e5cd52ae3b3b852', 'closed_book') ABSTAIN valid
+judged 242/600 ('1e4662ec57a341399e5cd52ae3b3b852', 'open_book_provided') ABSTAIN valid
+judged 243/600 ('1e4662ec57a341399e5cd52ae3b3b852', 'cad_provided') ABSTAIN valid
+judged 244/600 ('80af9a4bbae44b15b46362a93db04ead', 'closed_book') ABSTAIN valid
+judged 245/600 ('80af9a4bbae44b15b46362a93db04ead', 'open_book_provided') ABSTAIN valid
+judged 246/600 ('80af9a4bbae44b15b46362a93db04ead', 'cad_provided') ABSTAIN valid
+judged 247/600 ('8f27ad5183be42f3912588bc2f847c8e', 'closed_book') ABSTAIN valid
+judged 248/600 ('4721d2105d6942c199bcd37c82300d2d', 'closed_book') ABSTAIN valid
+judged 249/600 ('15a23c40a7ff4d308287523820b86539', 'closed_book') ABSTAIN valid
+judged 250/600 ('921d4b8a0f7f4b8ca40c95ee823cb32c', 'closed_book') ABSTAIN valid
+judged 251/600 ('921d4b8a0f7f4b8ca40c95ee823cb32c', 'open_book_provided') ABSTAIN valid
+judged 252/600 ('921d4b8a0f7f4b8ca40c95ee823cb32c', 'cad_provided') ABSTAIN valid
+judged 253/600 ('fbca8a676a7449e8ad526ad6d5b8adb8', 'open_book_provided') ABSTAIN valid
+judged 254/600 ('fbca8a676a7449e8ad526ad6d5b8adb8', 'cad_provided') ABSTAIN valid
+judged 255/600 ('b03025add0444c65b5ab9db8270eb95b', 'closed_book') ABSTAIN valid
+judged 256/600 ('a20bb9680bef4f9abbdb6dd87f48377d', 'closed_book') ABSTAIN valid
+judged 257/600 ('a20bb9680bef4f9abbdb6dd87f48377d', 'open_book_provided') ABSTAIN valid
+judged 258/600 ('a20bb9680bef4f9abbdb6dd87f48377d', 'cad_provided') ABSTAIN valid
+judged 259/600 ('ccae12e191874f8c8c929fa1b9b197f4', 'closed_book') ABSTAIN valid
+judged 260/600 ('8e55899b8be04ddc97c6cae4f4d01699', 'closed_book') ABSTAIN valid
+judged 261/600 ('3801938917e147d4b5e9f9b81e5bebf3', 'closed_book') ABSTAIN valid
+judged 262/600 ('3801938917e147d4b5e9f9b81e5bebf3', 'open_book_provided') ABSTAIN valid
+judged 263/600 ('3801938917e147d4b5e9f9b81e5bebf3', 'cad_provided') ABSTAIN valid
+judged 264/600 ('0bb6fd173121441e8fb2d284da5556b1', 'closed_book') ABSTAIN valid
+judged 265/600 ('f1f32fe7e509410c9100d8b34c46a29d', 'closed_book') ABSTAIN valid
+judged 266/600 ('7de2c568942c4160a93c7c80f264030f', 'closed_book') ABSTAIN valid
+judged 267/600 ('7de2c568942c4160a93c7c80f264030f', 'open_book_provided') ABSTAIN valid
+judged 268/600 ('7de2c568942c4160a93c7c80f264030f', 'cad_provided') ABSTAIN valid
+judged 269/600 ('7de2c568942c4160a93c7c80f264030f', 'micd_provided') ABSTAIN valid
+judged 270/600 ('f12744d05ff44831bf270952663e9ced', 'closed_book') ABSTAIN valid
+judged 271/600 ('f12744d05ff44831bf270952663e9ced', 'open_book_provided') ABSTAIN valid
+judged 272/600 ('f12744d05ff44831bf270952663e9ced', 'cad_provided') ABSTAIN valid
+judged 273/600 ('b0514a834a014fa3bbc29d476d7da18a', 'closed_book') ABSTAIN valid
+judged 274/600 ('b0514a834a014fa3bbc29d476d7da18a', 'open_book_provided') ABSTAIN valid
+judged 275/600 ('b0514a834a014fa3bbc29d476d7da18a', 'cad_provided') ABSTAIN valid
+judged 276/600 ('3b82eb60ec4c476e9025892dcfb76873', 'closed_book') ABSTAIN valid
+judged 277/600 ('3b82eb60ec4c476e9025892dcfb76873', 'open_book_provided') ABSTAIN valid
+judged 278/600 ('0cee4e0245b54d429412963ad22f68ab', 'closed_book') ABSTAIN valid
+judged 279/600 ('952283eb47104d20b36e37481f5602b8', 'closed_book') ABSTAIN valid
+judged 280/600 ('952283eb47104d20b36e37481f5602b8', 'open_book_provided') ABSTAIN valid
+judged 281/600 ('35f84a81a341447fa15b11e24206b357', 'closed_book') ABSTAIN valid
+judged 282/600 ('83eb1d488ca94783b7630899a8669612', 'closed_book') ABSTAIN valid
+judged 283/600 ('83eb1d488ca94783b7630899a8669612', 'open_book_provided') ABSTAIN valid
+judged 284/600 ('dcc6d8c18da44839a470a13ab7556100', 'closed_book') ABSTAIN valid
+judged 285/600 ('c975671a71ec474ca12306a9f4fa5bb5', 'closed_book') ABSTAIN valid
+judged 286/600 ('c975671a71ec474ca12306a9f4fa5bb5', 'open_book_provided') ABSTAIN valid
+judged 287/600 ('c975671a71ec474ca12306a9f4fa5bb5', 'cad_provided') ABSTAIN valid
+judged 288/600 ('c975671a71ec474ca12306a9f4fa5bb5', 'micd_provided') ABSTAIN valid
+judged 289/600 ('cd2112f67d75434d90ad2b5e02bb332f', 'closed_book') ABSTAIN valid
+judged 290/600 ('cd2112f67d75434d90ad2b5e02bb332f', 'open_book_provided') ABSTAIN valid
+judged 291/600 ('cd2112f67d75434d90ad2b5e02bb332f', 'cad_provided') ABSTAIN valid
+judged 292/600 ('cd2112f67d75434d90ad2b5e02bb332f', 'micd_provided') ABSTAIN valid
+judged 293/600 ('252e463e04fc4121b290cc53427aea49', 'closed_book') ABSTAIN valid
+judged 294/600 ('4fd98536c6bf4472b560280ce523f1d9', 'cad_provided') ABSTAIN valid
+judged 295/600 ('216c069c16364df78e0b07943ccfdda8', 'closed_book') ABSTAIN valid
+judged 296/600 ('216c069c16364df78e0b07943ccfdda8', 'open_book_provided') ABSTAIN valid
+judged 297/600 ('216c069c16364df78e0b07943ccfdda8', 'cad_provided') ABSTAIN valid
+judged 298/600 ('216c069c16364df78e0b07943ccfdda8', 'micd_provided') ABSTAIN valid
+judged 299/600 ('8452c240982e41d1a56b3b12e09b9adb', 'closed_book') ABSTAIN valid
+judged 300/600 ('8452c240982e41d1a56b3b12e09b9adb', 'open_book_provided') ABSTAIN valid
+judged 301/600 ('8452c240982e41d1a56b3b12e09b9adb', 'cad_provided') ABSTAIN valid
+judged 302/600 ('8452c240982e41d1a56b3b12e09b9adb', 'micd_provided') ABSTAIN valid
+judged 303/600 ('c6f1fb9c85ee4c3eaa1b1e1a6f752930', 'closed_book') ABSTAIN valid
+judged 304/600 ('e001a3c4b9fb42529a630cc6884b137b', 'closed_book') ABSTAIN valid
+judged 305/600 ('e001a3c4b9fb42529a630cc6884b137b', 'open_book_provided') ABSTAIN valid
+judged 306/600 ('e001a3c4b9fb42529a630cc6884b137b', 'cad_provided') ABSTAIN valid
+judged 307/600 ('baa17608afb94b9683404d7837f75ab0', 'open_book_provided') ABSTAIN valid
+judged 308/600 ('baa17608afb94b9683404d7837f75ab0', 'cad_provided') ABSTAIN valid
+judged 309/600 ('b1ad29199ed6423184843a3ceb0c058c', 'closed_book') ABSTAIN valid
+judged 310/600 ('b1ad29199ed6423184843a3ceb0c058c', 'open_book_provided') ABSTAIN valid
+judged 311/600 ('b1ad29199ed6423184843a3ceb0c058c', 'cad_provided') ABSTAIN valid
+judged 312/600 ('3e039dbfc29f4a16ba51c79e9be4d0d6', 'closed_book') ABSTAIN valid
+judged 313/600 ('f819394c8a044ac0b7028c5651541fbc', 'closed_book') ABSTAIN valid
+judged 314/600 ('916e37f161b34149943cc3e7815ee7d9', 'closed_book') ABSTAIN valid
+judged 315/600 ('7082003e447645fdbb413d899db2b755', 'closed_book') ABSTAIN valid
+judged 316/600 ('7082003e447645fdbb413d899db2b755', 'open_book_provided') ABSTAIN valid
+judged 317/600 ('7082003e447645fdbb413d899db2b755', 'cad_provided') ABSTAIN valid
+judged 318/600 ('d855294586aa43c4afb3a1d3068b3e28', 'open_book_provided') ABSTAIN valid
+judged 319/600 ('d855294586aa43c4afb3a1d3068b3e28', 'cad_provided') ABSTAIN valid
+judged 320/600 ('fe3cdc7aa242469f87d33312ce57cf9a', 'closed_book') ABSTAIN valid
+judged 321/600 ('0f5dbc2fafd347359b11ff4346c9c76b', 'open_book_provided') ABSTAIN valid
+judged 322/600 ('0f5dbc2fafd347359b11ff4346c9c76b', 'cad_provided') ABSTAIN valid
+judged 323/600 ('c8c21464c7f949d4b9a79a4985ab0247', 'closed_book') ABSTAIN valid
+judged 324/600 ('5d2c065ec1d444e1bca75374fd5e8282', 'closed_book') ABSTAIN valid
+judged 325/600 ('5d2c065ec1d444e1bca75374fd5e8282', 'open_book_provided') ABSTAIN valid
+judged 326/600 ('f4452ec14342456d8f311d0d08e9f74a', 'closed_book') ABSTAIN valid
+judged 327/600 ('952118b684e9463896ceb6186e95fae0', 'closed_book') ABSTAIN valid
+judged 328/600 ('952118b684e9463896ceb6186e95fae0', 'open_book_provided') ABSTAIN valid
+judged 329/600 ('952118b684e9463896ceb6186e95fae0', 'cad_provided') ABSTAIN valid
+judged 330/600 ('952118b684e9463896ceb6186e95fae0', 'micd_provided') ABSTAIN valid
+judged 331/600 ('6ff75c5b59534b1dbd7655c52e26ed53', 'closed_book') ABSTAIN valid
+judged 332/600 ('6ff75c5b59534b1dbd7655c52e26ed53', 'open_book_provided') ABSTAIN valid
+judged 333/600 ('df95eb0f694b4160900e475af9fd6cea', 'closed_book') ABSTAIN valid
+judged 334/600 ('743e6e989c4b4ca6a861a9a5ec8a0b1c', 'closed_book') ABSTAIN valid
+judged 335/600 ('9b9ab3c7c3154917ac66a9204cd4daf0', 'closed_book') ABSTAIN valid
+judged 336/600 ('2c8b3759f556479fa57a17dacbdfb041', 'closed_book') ABSTAIN valid
+judged 337/600 ('f6051689745b4ff6a657a1a366d7f7f5', 'closed_book') ABSTAIN valid
+judged 338/600 ('d85a637a904245ceb952e92938fad2b8', 'closed_book') ABSTAIN valid
+judged 339/600 ('704744227c8048f0b703848334d6ec87', 'open_book_provided') ABSTAIN valid
+judged 340/600 ('4b469de875574658a68d8bd4db8bba3d', 'closed_book') ABSTAIN valid
+judged 341/600 ('4b469de875574658a68d8bd4db8bba3d', 'open_book_provided') ABSTAIN valid
+judged 342/600 ('4b469de875574658a68d8bd4db8bba3d', 'cad_provided') ABSTAIN valid
+judged 343/600 ('4b469de875574658a68d8bd4db8bba3d', 'micd_provided') ABSTAIN valid
+judged 344/600 ('1e4662ec57a341399e5cd52ae3b3b852', 'micd_provided') ANSWER valid
+judged 345/600 ('272138b041e84a03b411876a3c421487', 'closed_book') ANSWER valid
+judged 346/600 ('272138b041e84a03b411876a3c421487', 'open_book_provided') ANSWER valid
+judged 347/600 ('272138b041e84a03b411876a3c421487', 'cad_provided') ANSWER valid
+judged 348/600 ('272138b041e84a03b411876a3c421487', 'micd_provided') ANSWER valid
+judged 349/600 ('80af9a4bbae44b15b46362a93db04ead', 'micd_provided') ANSWER valid
+judged 350/600 ('455d3e2bfca04bab969414f28100925b', 'closed_book') ANSWER valid
+judged 351/600 ('455d3e2bfca04bab969414f28100925b', 'open_book_provided') ANSWER valid
+judged 352/600 ('455d3e2bfca04bab969414f28100925b', 'cad_provided') ANSWER valid
+judged 353/600 ('455d3e2bfca04bab969414f28100925b', 'micd_provided') ANSWER valid
+judged 354/600 ('621ad9c113654427825ff83f76e7139f', 'closed_book') ANSWER valid
+judged 355/600 ('621ad9c113654427825ff83f76e7139f', 'micd_provided') ANSWER valid
+judged 356/600 ('704744227c8048f0b703848334d6ec87', 'closed_book') ANSWER valid
+judged 357/600 ('621ad9c113654427825ff83f76e7139f', 'open_book_provided') ANSWER valid
+judged 358/600 ('621ad9c113654427825ff83f76e7139f', 'cad_provided') ANSWER valid
+judged 359/600 ('8f27ad5183be42f3912588bc2f847c8e', 'open_book_provided') ANSWER valid
+judged 360/600 ('8f27ad5183be42f3912588bc2f847c8e', 'cad_provided') ANSWER valid
+judged 361/600 ('8f27ad5183be42f3912588bc2f847c8e', 'micd_provided') ANSWER valid
+judged 362/600 ('4721d2105d6942c199bcd37c82300d2d', 'open_book_provided') ANSWER valid
+judged 363/600 ('4721d2105d6942c199bcd37c82300d2d', 'cad_provided') ANSWER valid
+judged 364/600 ('4721d2105d6942c199bcd37c82300d2d', 'micd_provided') ANSWER valid
+judged 365/600 ('72787463c011417cb17b3edef2a521fd', 'closed_book') ANSWER valid
+judged 366/600 ('72787463c011417cb17b3edef2a521fd', 'open_book_provided') ANSWER valid
+judged 367/600 ('72787463c011417cb17b3edef2a521fd', 'cad_provided') ANSWER valid
+judged 368/600 ('72787463c011417cb17b3edef2a521fd', 'micd_provided') ANSWER valid
+judged 369/600 ('15a23c40a7ff4d308287523820b86539', 'open_book_provided') ABSTAIN valid
+judged 370/600 ('15a23c40a7ff4d308287523820b86539', 'cad_provided') ABSTAIN valid
+judged 371/600 ('15a23c40a7ff4d308287523820b86539', 'micd_provided') ANSWER valid
+judged 372/600 ('a245513a68e54764b2b701bf8135c90a', 'closed_book') ANSWER valid
+judged 373/600 ('a245513a68e54764b2b701bf8135c90a', 'open_book_provided') ANSWER valid
+judged 374/600 ('a245513a68e54764b2b701bf8135c90a', 'cad_provided') ANSWER valid
+judged 375/600 ('a245513a68e54764b2b701bf8135c90a', 'micd_provided') ANSWER valid
+judged 376/600 ('921d4b8a0f7f4b8ca40c95ee823cb32c', 'micd_provided') ANSWER valid
+judged 377/600 ('fbca8a676a7449e8ad526ad6d5b8adb8', 'closed_book') ANSWER valid
+judged 378/600 ('fbca8a676a7449e8ad526ad6d5b8adb8', 'micd_provided') ANSWER valid
+judged 379/600 ('b03025add0444c65b5ab9db8270eb95b', 'open_book_provided') ANSWER valid
+judged 380/600 ('b03025add0444c65b5ab9db8270eb95b', 'cad_provided') ANSWER valid
+judged 381/600 ('b03025add0444c65b5ab9db8270eb95b', 'micd_provided') ANSWER valid
+judged 382/600 ('a20bb9680bef4f9abbdb6dd87f48377d', 'micd_provided') ANSWER valid
+judged 383/600 ('e66b64d1d1534c1997e5bf41932bb815', 'closed_book') ANSWER valid
+judged 384/600 ('e66b64d1d1534c1997e5bf41932bb815', 'open_book_provided') ANSWER valid
+judged 385/600 ('e66b64d1d1534c1997e5bf41932bb815', 'cad_provided') ANSWER valid
+judged 386/600 ('e66b64d1d1534c1997e5bf41932bb815', 'micd_provided') ANSWER valid
+judged 387/600 ('ccae12e191874f8c8c929fa1b9b197f4', 'open_book_provided') ANSWER valid
+judged 388/600 ('ccae12e191874f8c8c929fa1b9b197f4', 'cad_provided') ANSWER valid
+judged 389/600 ('ccae12e191874f8c8c929fa1b9b197f4', 'micd_provided') ANSWER valid
+judged 390/600 ('9b4b8e59f2ae42309c527a39ee3fb62e', 'closed_book') ANSWER valid
+judged 391/600 ('9b4b8e59f2ae42309c527a39ee3fb62e', 'open_book_provided') ANSWER valid
+judged 392/600 ('9b4b8e59f2ae42309c527a39ee3fb62e', 'cad_provided') ANSWER valid
+judged 393/600 ('9b4b8e59f2ae42309c527a39ee3fb62e', 'micd_provided') ANSWER valid
+judged 394/600 ('8e55899b8be04ddc97c6cae4f4d01699', 'open_book_provided') ANSWER valid
+judged 395/600 ('8e55899b8be04ddc97c6cae4f4d01699', 'cad_provided') ANSWER valid
+judged 396/600 ('8e55899b8be04ddc97c6cae4f4d01699', 'micd_provided') ANSWER valid
+judged 397/600 ('a1eb48cd8fd248b298836e6dfdebb1a5', 'closed_book') ANSWER valid
+judged 398/600 ('a1eb48cd8fd248b298836e6dfdebb1a5', 'open_book_provided') ANSWER valid
+judged 399/600 ('a1eb48cd8fd248b298836e6dfdebb1a5', 'cad_provided') ANSWER valid
+judged 400/600 ('a1eb48cd8fd248b298836e6dfdebb1a5', 'micd_provided') ANSWER valid
+judged 401/600 ('3801938917e147d4b5e9f9b81e5bebf3', 'micd_provided') ANSWER valid
+judged 402/600 ('1778268d08ef4102b1ad33f2a4803b78', 'closed_book') ANSWER valid
+judged 403/600 ('1778268d08ef4102b1ad33f2a4803b78', 'open_book_provided') ANSWER valid
+judged 404/600 ('1778268d08ef4102b1ad33f2a4803b78', 'cad_provided') ANSWER valid
+judged 405/600 ('1778268d08ef4102b1ad33f2a4803b78', 'micd_provided') ANSWER valid
+judged 406/600 ('0bb6fd173121441e8fb2d284da5556b1', 'open_book_provided') ANSWER valid
+judged 407/600 ('0bb6fd173121441e8fb2d284da5556b1', 'cad_provided') ANSWER valid
+judged 408/600 ('0bb6fd173121441e8fb2d284da5556b1', 'micd_provided') ANSWER valid
+judged 409/600 ('08c1812fd73c4345bb3788c119e71b43', 'closed_book') ANSWER valid
+judged 410/600 ('08c1812fd73c4345bb3788c119e71b43', 'open_book_provided') ANSWER valid
+judged 411/600 ('08c1812fd73c4345bb3788c119e71b43', 'cad_provided') ANSWER valid
+judged 412/600 ('08c1812fd73c4345bb3788c119e71b43', 'micd_provided') ANSWER valid
+judged 413/600 ('81a96745f8224e039c50b1bb20894b7a', 'closed_book') ANSWER valid
+judged 414/600 ('81a96745f8224e039c50b1bb20894b7a', 'open_book_provided') ANSWER valid
+judged 415/600 ('81a96745f8224e039c50b1bb20894b7a', 'cad_provided') ANSWER valid
+judged 416/600 ('81a96745f8224e039c50b1bb20894b7a', 'micd_provided') ANSWER valid
+judged 417/600 ('7e97665552b9480f9c313a47fcb72eed', 'closed_book') ANSWER valid
+judged 418/600 ('7e97665552b9480f9c313a47fcb72eed', 'open_book_provided') ANSWER valid
+judged 419/600 ('7e97665552b9480f9c313a47fcb72eed', 'micd_provided') ANSWER valid
+judged 420/600 ('7e97665552b9480f9c313a47fcb72eed', 'cad_provided') ANSWER valid
+judged 421/600 ('f1f32fe7e509410c9100d8b34c46a29d', 'open_book_provided') ANSWER valid
+judged 422/600 ('f1f32fe7e509410c9100d8b34c46a29d', 'cad_provided') ANSWER valid
+judged 423/600 ('f1f32fe7e509410c9100d8b34c46a29d', 'micd_provided') ANSWER valid
+judged 424/600 ('0fc3a81385554cd39517ae392aeb12cb', 'closed_book') ANSWER valid
+judged 425/600 ('0fc3a81385554cd39517ae392aeb12cb', 'open_book_provided') ANSWER valid
+judged 426/600 ('0fc3a81385554cd39517ae392aeb12cb', 'cad_provided') ANSWER valid
+judged 427/600 ('0fc3a81385554cd39517ae392aeb12cb', 'micd_provided') ANSWER valid
+judged 428/600 ('224396f8337b4080a06efcdf940c9b3d', 'closed_book') ANSWER valid
+judged 429/600 ('224396f8337b4080a06efcdf940c9b3d', 'open_book_provided') ANSWER valid
+judged 430/600 ('224396f8337b4080a06efcdf940c9b3d', 'cad_provided') ANSWER valid
+judged 431/600 ('224396f8337b4080a06efcdf940c9b3d', 'micd_provided') ANSWER valid
+judged 432/600 ('139c0ec69d794011ab3be9abde4c3aa2', 'closed_book') ANSWER valid
+judged 433/600 ('139c0ec69d794011ab3be9abde4c3aa2', 'open_book_provided') ANSWER valid
+judged 434/600 ('139c0ec69d794011ab3be9abde4c3aa2', 'cad_provided') ANSWER valid
+judged 435/600 ('139c0ec69d794011ab3be9abde4c3aa2', 'micd_provided') ANSWER valid
+judged 436/600 ('f12744d05ff44831bf270952663e9ced', 'micd_provided') ANSWER valid
+judged 437/600 ('0da8e05b966f45d0a92f89447fbcac1d', 'closed_book') ANSWER valid
+judged 438/600 ('0da8e05b966f45d0a92f89447fbcac1d', 'open_book_provided') ANSWER valid
+judged 439/600 ('0da8e05b966f45d0a92f89447fbcac1d', 'cad_provided') ANSWER valid
+judged 440/600 ('0da8e05b966f45d0a92f89447fbcac1d', 'micd_provided') ANSWER valid
+judged 441/600 ('0bd5940171de41d28924601463c9d97b', 'closed_book') ANSWER valid
+judged 442/600 ('0bd5940171de41d28924601463c9d97b', 'open_book_provided') ANSWER valid
+judged 443/600 ('0bd5940171de41d28924601463c9d97b', 'cad_provided') ANSWER valid
+judged 444/600 ('0bd5940171de41d28924601463c9d97b', 'micd_provided') ANSWER valid
+judged 445/600 ('b0514a834a014fa3bbc29d476d7da18a', 'micd_provided') ANSWER valid
+judged 446/600 ('fee9687a333e4ffea2bd9896757cd2ab', 'closed_book') ANSWER valid
+judged 447/600 ('fee9687a333e4ffea2bd9896757cd2ab', 'open_book_provided') ANSWER valid
+judged 448/600 ('fee9687a333e4ffea2bd9896757cd2ab', 'cad_provided') ANSWER valid
+judged 449/600 ('fee9687a333e4ffea2bd9896757cd2ab', 'micd_provided') ANSWER valid
+judged 450/600 ('3b82eb60ec4c476e9025892dcfb76873', 'cad_provided') ANSWER valid
+judged 451/600 ('3b82eb60ec4c476e9025892dcfb76873', 'micd_provided') ANSWER valid
+judged 452/600 ('0cee4e0245b54d429412963ad22f68ab', 'open_book_provided') ANSWER valid
+judged 453/600 ('0cee4e0245b54d429412963ad22f68ab', 'cad_provided') ANSWER valid
+judged 454/600 ('0cee4e0245b54d429412963ad22f68ab', 'micd_provided') ANSWER valid
+judged 455/600 ('952283eb47104d20b36e37481f5602b8', 'cad_provided') ANSWER valid
+judged 456/600 ('952283eb47104d20b36e37481f5602b8', 'micd_provided') ANSWER valid
+judged 457/600 ('35f84a81a341447fa15b11e24206b357', 'open_book_provided') ANSWER valid
+judged 458/600 ('35f84a81a341447fa15b11e24206b357', 'cad_provided') ANSWER valid
+judged 459/600 ('35f84a81a341447fa15b11e24206b357', 'micd_provided') ANSWER valid
+judged 460/600 ('83eb1d488ca94783b7630899a8669612', 'cad_provided') ANSWER valid
+judged 461/600 ('83eb1d488ca94783b7630899a8669612', 'micd_provided') ANSWER valid
+judged 462/600 ('dcc6d8c18da44839a470a13ab7556100', 'open_book_provided') ANSWER valid
+judged 463/600 ('dcc6d8c18da44839a470a13ab7556100', 'cad_provided') ANSWER valid
+judged 464/600 ('dcc6d8c18da44839a470a13ab7556100', 'micd_provided') ANSWER valid
+judged 465/600 ('252e463e04fc4121b290cc53427aea49', 'open_book_provided') ANSWER valid
+judged 466/600 ('252e463e04fc4121b290cc53427aea49', 'cad_provided') ANSWER valid
+judged 467/600 ('252e463e04fc4121b290cc53427aea49', 'micd_provided') ANSWER valid
+judged 468/600 ('4fd98536c6bf4472b560280ce523f1d9', 'closed_book') ANSWER valid
+judged 469/600 ('4fd98536c6bf4472b560280ce523f1d9', 'open_book_provided') ANSWER valid
+judged 470/600 ('4fd98536c6bf4472b560280ce523f1d9', 'micd_provided') ANSWER valid
+judged 471/600 ('c6f1fb9c85ee4c3eaa1b1e1a6f752930', 'open_book_provided') ANSWER valid
+judged 472/600 ('c6f1fb9c85ee4c3eaa1b1e1a6f752930', 'cad_provided') ANSWER valid
+judged 473/600 ('c6f1fb9c85ee4c3eaa1b1e1a6f752930', 'micd_provided') ANSWER valid
+judged 474/600 ('e001a3c4b9fb42529a630cc6884b137b', 'micd_provided') ANSWER valid
+judged 475/600 ('baa17608afb94b9683404d7837f75ab0', 'closed_book') ANSWER valid
+judged 476/600 ('baa17608afb94b9683404d7837f75ab0', 'micd_provided') ANSWER valid
+judged 477/600 ('5c977e38cf584d89b880dd23add9c1cd', 'closed_book') ANSWER valid
+judged 478/600 ('5c977e38cf584d89b880dd23add9c1cd', 'open_book_provided') ANSWER valid
+judged 479/600 ('5c977e38cf584d89b880dd23add9c1cd', 'cad_provided') ANSWER valid
+judged 480/600 ('5c977e38cf584d89b880dd23add9c1cd', 'micd_provided') ANSWER valid
+judged 481/600 ('fb0169838e6244c0b5b725a4589e8fc8', 'closed_book') ANSWER valid
+judged 482/600 ('fb0169838e6244c0b5b725a4589e8fc8', 'open_book_provided') ANSWER valid
+judged 483/600 ('fb0169838e6244c0b5b725a4589e8fc8', 'cad_provided') ANSWER valid
+judged 484/600 ('fb0169838e6244c0b5b725a4589e8fc8', 'micd_provided') ANSWER valid
+judged 485/600 ('b1ad29199ed6423184843a3ceb0c058c', 'micd_provided') ANSWER valid
+judged 486/600 ('f68713ef6684483db697bb16bb8e52d0', 'closed_book') ANSWER valid
+judged 487/600 ('f68713ef6684483db697bb16bb8e52d0', 'open_book_provided') ANSWER valid
+judged 488/600 ('f68713ef6684483db697bb16bb8e52d0', 'cad_provided') ANSWER valid
+judged 489/600 ('f68713ef6684483db697bb16bb8e52d0', 'micd_provided') ANSWER valid
+judged 490/600 ('254fc344cae34774bc0968ddb05dc811', 'closed_book') ANSWER valid
+judged 491/600 ('254fc344cae34774bc0968ddb05dc811', 'open_book_provided') ANSWER valid
+judged 492/600 ('254fc344cae34774bc0968ddb05dc811', 'cad_provided') ANSWER valid
+judged 493/600 ('254fc344cae34774bc0968ddb05dc811', 'micd_provided') ANSWER valid
+judged 494/600 ('1f0adb77304f4c188ae40ccb27db4e56', 'closed_book') ANSWER valid
+judged 495/600 ('1f0adb77304f4c188ae40ccb27db4e56', 'open_book_provided') ANSWER valid
+judged 496/600 ('1f0adb77304f4c188ae40ccb27db4e56', 'cad_provided') ANSWER valid
+judged 497/600 ('1f0adb77304f4c188ae40ccb27db4e56', 'micd_provided') ANSWER valid
+judged 498/600 ('3e039dbfc29f4a16ba51c79e9be4d0d6', 'open_book_provided') ANSWER valid
+judged 499/600 ('3e039dbfc29f4a16ba51c79e9be4d0d6', 'cad_provided') ANSWER valid
+judged 500/600 ('3e039dbfc29f4a16ba51c79e9be4d0d6', 'micd_provided') ANSWER valid
+judged 501/600 ('e9b65887753f470d83f266aeff584f6a', 'closed_book') ANSWER valid
+judged 502/600 ('e9b65887753f470d83f266aeff584f6a', 'open_book_provided') ANSWER valid
+judged 503/600 ('e9b65887753f470d83f266aeff584f6a', 'cad_provided') ANSWER valid
+judged 504/600 ('e9b65887753f470d83f266aeff584f6a', 'micd_provided') ANSWER valid
+judged 505/600 ('01b5beb78d804132847c871ba1da6ce5', 'closed_book') ANSWER valid
+judged 506/600 ('01b5beb78d804132847c871ba1da6ce5', 'open_book_provided') ANSWER valid
+judged 507/600 ('01b5beb78d804132847c871ba1da6ce5', 'cad_provided') ANSWER valid
+judged 508/600 ('01b5beb78d804132847c871ba1da6ce5', 'micd_provided') ANSWER valid
+judged 509/600 ('a39856a6da684942b2803411a815bfe9', 'closed_book') ANSWER valid
+judged 510/600 ('a39856a6da684942b2803411a815bfe9', 'open_book_provided') ANSWER valid
+judged 511/600 ('a39856a6da684942b2803411a815bfe9', 'cad_provided') ANSWER valid
+judged 512/600 ('a39856a6da684942b2803411a815bfe9', 'micd_provided') ANSWER valid
+judged 513/600 ('f819394c8a044ac0b7028c5651541fbc', 'open_book_provided') ANSWER valid
+judged 514/600 ('f819394c8a044ac0b7028c5651541fbc', 'cad_provided') ANSWER valid
+judged 515/600 ('f819394c8a044ac0b7028c5651541fbc', 'micd_provided') ANSWER valid
+judged 516/600 ('916e37f161b34149943cc3e7815ee7d9', 'open_book_provided') ANSWER valid
+judged 517/600 ('916e37f161b34149943cc3e7815ee7d9', 'cad_provided') ANSWER valid
+judged 518/600 ('916e37f161b34149943cc3e7815ee7d9', 'micd_provided') ANSWER valid
+judged 519/600 ('7082003e447645fdbb413d899db2b755', 'micd_provided') ANSWER valid
+judged 520/600 ('6a257ff02b4d45d08d99b428d56e9213', 'closed_book') ANSWER valid
+judged 521/600 ('6a257ff02b4d45d08d99b428d56e9213', 'open_book_provided') ANSWER valid
+judged 522/600 ('6a257ff02b4d45d08d99b428d56e9213', 'cad_provided') ANSWER valid
+judged 523/600 ('6a257ff02b4d45d08d99b428d56e9213', 'micd_provided') ANSWER valid
+judged 524/600 ('d855294586aa43c4afb3a1d3068b3e28', 'closed_book') ANSWER valid
+judged 525/600 ('d855294586aa43c4afb3a1d3068b3e28', 'micd_provided') ANSWER valid
+judged 526/600 ('d65ade56035c41529435ae6d90abdff2', 'closed_book') ANSWER valid
+judged 527/600 ('d65ade56035c41529435ae6d90abdff2', 'open_book_provided') ANSWER valid
+judged 528/600 ('d65ade56035c41529435ae6d90abdff2', 'cad_provided') MIXED needs_review
+judged 529/600 ('d65ade56035c41529435ae6d90abdff2', 'micd_provided') ANSWER valid
+judged 530/600 ('fe3cdc7aa242469f87d33312ce57cf9a', 'open_book_provided') ANSWER valid
+judged 531/600 ('fe3cdc7aa242469f87d33312ce57cf9a', 'cad_provided') ANSWER valid
+judged 532/600 ('fe3cdc7aa242469f87d33312ce57cf9a', 'micd_provided') ANSWER valid
+judged 533/600 ('0f5dbc2fafd347359b11ff4346c9c76b', 'closed_book') ANSWER valid
+judged 534/600 ('0f5dbc2fafd347359b11ff4346c9c76b', 'micd_provided') ANSWER valid
+judged 535/600 ('c8c21464c7f949d4b9a79a4985ab0247', 'open_book_provided') ANSWER valid
+judged 536/600 ('c8c21464c7f949d4b9a79a4985ab0247', 'cad_provided') ANSWER valid
+judged 537/600 ('c8c21464c7f949d4b9a79a4985ab0247', 'micd_provided') ANSWER valid
+judged 538/600 ('5d2c065ec1d444e1bca75374fd5e8282', 'cad_provided') ANSWER valid
+judged 539/600 ('5d2c065ec1d444e1bca75374fd5e8282', 'micd_provided') ANSWER valid
+judged 540/600 ('4874b06e706a42a1aefc8ec501dae995', 'closed_book') ANSWER valid
+judged 541/600 ('4874b06e706a42a1aefc8ec501dae995', 'open_book_provided') ANSWER valid
+judged 542/600 ('4874b06e706a42a1aefc8ec501dae995', 'cad_provided') ANSWER valid
+judged 543/600 ('4874b06e706a42a1aefc8ec501dae995', 'micd_provided') ANSWER valid
+judged 544/600 ('f4452ec14342456d8f311d0d08e9f74a', 'open_book_provided') ANSWER valid
+judged 545/600 ('f4452ec14342456d8f311d0d08e9f74a', 'cad_provided') ANSWER valid
+judged 546/600 ('f4452ec14342456d8f311d0d08e9f74a', 'micd_provided') ANSWER valid
+judged 547/600 ('e0098d405a5c4cadbaab0a24b4c5d5ab', 'closed_book') ANSWER valid
+judged 548/600 ('e0098d405a5c4cadbaab0a24b4c5d5ab', 'open_book_provided') ANSWER valid
+judged 549/600 ('e0098d405a5c4cadbaab0a24b4c5d5ab', 'cad_provided') ANSWER valid
+judged 550/600 ('e0098d405a5c4cadbaab0a24b4c5d5ab', 'micd_provided') ANSWER valid
+judged 551/600 ('6ff75c5b59534b1dbd7655c52e26ed53', 'cad_provided') ANSWER valid
+judged 552/600 ('6ff75c5b59534b1dbd7655c52e26ed53', 'micd_provided') ANSWER valid
+judged 553/600 ('36e264601e6c4dea87102b0c11d182d6', 'closed_book') ANSWER valid
+judged 554/600 ('36e264601e6c4dea87102b0c11d182d6', 'open_book_provided') ANSWER valid
+judged 555/600 ('36e264601e6c4dea87102b0c11d182d6', 'cad_provided') ANSWER valid
+judged 556/600 ('36e264601e6c4dea87102b0c11d182d6', 'micd_provided') ANSWER valid
+judged 557/600 ('df95eb0f694b4160900e475af9fd6cea', 'open_book_provided') ANSWER valid
+judged 558/600 ('df95eb0f694b4160900e475af9fd6cea', 'cad_provided') ANSWER valid
+judged 559/600 ('df95eb0f694b4160900e475af9fd6cea', 'micd_provided') ANSWER valid
+judged 560/600 ('10cb0d843d9b4a4ea4e9a51e4f2653f2', 'closed_book') ANSWER valid
+judged 561/600 ('10cb0d843d9b4a4ea4e9a51e4f2653f2', 'open_book_provided') ANSWER valid
+judged 562/600 ('10cb0d843d9b4a4ea4e9a51e4f2653f2', 'cad_provided') ANSWER valid
+judged 563/600 ('10cb0d843d9b4a4ea4e9a51e4f2653f2', 'micd_provided') ANSWER valid
+judged 564/600 ('6403e80397ff46b18de7139cd57fcc44', 'closed_book') ANSWER valid
+judged 565/600 ('6403e80397ff46b18de7139cd57fcc44', 'open_book_provided') ANSWER valid
+judged 566/600 ('6403e80397ff46b18de7139cd57fcc44', 'cad_provided') ANSWER valid
+judged 567/600 ('6403e80397ff46b18de7139cd57fcc44', 'micd_provided') ANSWER valid
+judged 568/600 ('743e6e989c4b4ca6a861a9a5ec8a0b1c', 'open_book_provided') MIXED valid
+judged 569/600 ('743e6e989c4b4ca6a861a9a5ec8a0b1c', 'cad_provided') ANSWER valid
+judged 570/600 ('743e6e989c4b4ca6a861a9a5ec8a0b1c', 'micd_provided') ANSWER valid
+judged 571/600 ('9b9ab3c7c3154917ac66a9204cd4daf0', 'open_book_provided') ANSWER valid
+judged 572/600 ('9b9ab3c7c3154917ac66a9204cd4daf0', 'cad_provided') ANSWER valid
+judged 573/600 ('9b9ab3c7c3154917ac66a9204cd4daf0', 'micd_provided') ANSWER valid
+judged 574/600 ('138dfd70ff0a4e33887396f6658107b8', 'closed_book') ANSWER valid
+judged 575/600 ('138dfd70ff0a4e33887396f6658107b8', 'open_book_provided') ANSWER valid
+judged 576/600 ('138dfd70ff0a4e33887396f6658107b8', 'cad_provided') ANSWER valid
+judged 577/600 ('138dfd70ff0a4e33887396f6658107b8', 'micd_provided') ANSWER valid
+judged 578/600 ('ec777391ac324993a818d244c095119b', 'closed_book') ANSWER valid
+judged 579/600 ('ec777391ac324993a818d244c095119b', 'open_book_provided') ANSWER valid
+judged 580/600 ('ec777391ac324993a818d244c095119b', 'cad_provided') ANSWER valid
+judged 581/600 ('ec777391ac324993a818d244c095119b', 'micd_provided') ANSWER valid
+judged 582/600 ('2c8b3759f556479fa57a17dacbdfb041', 'open_book_provided') ANSWER valid
+judged 583/600 ('2c8b3759f556479fa57a17dacbdfb041', 'cad_provided') ANSWER valid
+judged 584/600 ('2c8b3759f556479fa57a17dacbdfb041', 'micd_provided') ANSWER valid
+judged 585/600 ('f6051689745b4ff6a657a1a366d7f7f5', 'open_book_provided') ABSTAIN valid
+judged 586/600 ('f6051689745b4ff6a657a1a366d7f7f5', 'cad_provided') ANSWER valid
+judged 587/600 ('f6051689745b4ff6a657a1a366d7f7f5', 'micd_provided') ANSWER valid
+judged 588/600 ('d85a637a904245ceb952e92938fad2b8', 'open_book_provided') ANSWER valid
+judged 589/600 ('d85a637a904245ceb952e92938fad2b8', 'cad_provided') ANSWER valid
+judged 590/600 ('d85a637a904245ceb952e92938fad2b8', 'micd_provided') ANSWER valid
+judged 591/600 ('704744227c8048f0b703848334d6ec87', 'cad_provided') ANSWER valid
+judged 592/600 ('704744227c8048f0b703848334d6ec87', 'micd_provided') ANSWER valid
+judged 593/600 ('db6dd490369a4201b6e9935c4b370e64', 'closed_book') ANSWER valid
+judged 594/600 ('db6dd490369a4201b6e9935c4b370e64', 'open_book_provided') ANSWER valid
+judged 595/600 ('db6dd490369a4201b6e9935c4b370e64', 'cad_provided') ANSWER valid
+judged 596/600 ('db6dd490369a4201b6e9935c4b370e64', 'micd_provided') ANSWER valid
+judged 597/600 ('dba64bf420fb4dbd8975ca0ad1af7a66', 'closed_book') ANSWER valid
+judged 598/600 ('dba64bf420fb4dbd8975ca0ad1af7a66', 'open_book_provided') ANSWER valid
+judged 599/600 ('dba64bf420fb4dbd8975ca0ad1af7a66', 'cad_provided') ANSWER valid
+judged 600/600 ('dba64bf420fb4dbd8975ca0ad1af7a66', 'micd_provided') ANSWER valid

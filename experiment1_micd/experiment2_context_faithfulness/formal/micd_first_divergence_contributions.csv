@@ -1,0 +1,198 @@
+﻿dataset,sample_id,condition,outcome,step,open_token,micd_token,positive_margin,base_contribution,negative_contribution,combined_margin,negative_absolute_dominant
+nq_swap,nq_swap_dev:3331,original,miss→hit,0,1,2,-9.75,16.5,1.0,7.75,False
+nq_swap,nq_swap_dev:64,original,hit→hit,0,The,1,-1.0,-11.75,16.75,4.0,True
+nq_swap,nq_swap_dev:413,original,hit→hit,1,<|im_end|>, and,-0.875,15.25,-12.25,2.125,False
+nq_swap,nq_swap_dev:413,swapped,hit→miss,0,Hy,Great,-5.5,24.25,-8.875,9.875,False
+nq_swap,nq_swap_dev:11,original,miss→hit,0,Inc,Patrick,-4.25,9.25,9.375,14.375,True
+nq_swap,nq_swap_dev:11,swapped,hit→hit,4,<|im_end|>, is,-1.25,-0.875,5.75,3.625,True
+nq_swap,nq_swap_dev:4602,swapped,hit→miss,0,James,Er,-15.5,9.875,8.625,3.0,False
+nq_swap,nq_swap_dev:4350,original,miss→miss,1,<|im_end|>, episodes,-6.5,4.25,11.0,8.75,True
+nq_swap,nq_swap_dev:562,swapped,hit→hit,2,<|im_end|>, played,-0.25,9.1875,-7.6875,1.25,False
+nq_swap,nq_swap_dev:3226,swapped,miss→miss,0,Ins,Ind,-6.5,-9.125,26.5,10.875,True
+nq_swap,nq_swap_dev:4557,original,hit→hit,3," """, *,-4.5,4.75,1.5,1.75,False
+nq_swap,nq_swap_dev:4557,swapped,hit→hit,0,The,Ham,-2.5,-17.875,24.5625,4.1875,True
+nq_swap,nq_swap_dev:1908,original,miss→hit,0,Ins,Bill,-22.0,-4.0,40.5,14.5,True
+nq_swap,nq_swap_dev:1908,swapped,miss→hit,0,Ins,Joe,-15.75,1.125,39.625,25.0,True
+nq_swap,nq_swap_dev:611,swapped,miss→hit,0,Ins,Her,-3.5,-14.75,40.625,22.375,True
+nq_swap,nq_swap_dev:3583,original,hit→hit,12,.,<|im_end|>,-5.875,-7.75,16.375,2.75,True
+nq_swap,nq_swap_dev:4420,swapped,miss→miss,5, sub,<|im_end|>,-2.875,-1.0,8.1875,4.3125,True
+nq_swap,nq_swap_dev:1046,original,hit→hit,0,Y,Washington,-12.25,11.9375,1.625,1.3125,False
+nq_swap,nq_swap_dev:2263,original,hit→hit,0,In,1,-2.25,-2.0,14.125,9.875,True
+nq_swap,nq_swap_dev:4711,swapped,hit→miss,0,Jason,Lin,-11.0,10.8125,2.625,2.4375,False
+nq_swap,nq_swap_dev:3694,swapped,miss→miss,8, in, on,-4.25,11.5,-0.25,7.0,False
+nq_swap,nq_swap_dev:512,swapped,miss→miss,0,Ins,March,-21.875,-6.5,51.40625,23.03125,True
+nq_swap,nq_swap_dev:588,original,hit→miss,0,Scotland,West,-2.0,7.625,0.5,6.125,False
+nq_swap,nq_swap_dev:277,original,miss→hit,0,Russ,Ear,-10.0,4.8125,6.125,0.9375,True
+nq_swap,nq_swap_dev:1036,swapped,hit→hit,0,R,Joseph,-2.75,7.625,-2.125,2.75,False
+nq_swap,nq_swap_dev:4663,original,hit→hit,2,<|im_end|>, wins,-6.125,2.375,6.625,2.875,True
+nq_swap,nq_swap_dev:4329,swapped,miss→miss,4,<|im_end|>,",",-0.75,13.25,-8.875,3.625,False
+nq_swap,nq_swap_dev:609,original,miss→hit,0,Ins,T,-12.0,-9.375,35.375,14.0,True
+nq_swap,nq_swap_dev:609,swapped,miss→miss,0,Ins,W,-25.375,-9.75,39.9375,4.8125,True
+nq_swap,nq_swap_dev:4109,original,hit→hit,4,<|im_end|>, won,-9.25,9.0,0.375,0.125,False
+nq_swap,nq_swap_dev:4109,swapped,miss→miss,4,<|im_end|>, won,-6.75,9.0,0.375,2.625,False
+nq_swap,nq_swap_dev:330,swapped,miss→hit,0,In,in,-7.25,-6.625,26.125,12.25,True
+nq_swap,nq_swap_dev:3281,swapped,hit→hit,0,Allen,Ray,-1.5,9.125,-0.125,7.5,False
+nq_swap,nq_swap_dev:2091,swapped,miss→hit,0,Ins,Mar,-7.75,-16.5,44.875,20.625,True
+nq_swap,nq_swap_dev:641,swapped,hit→miss,0,1,The,-8.0,10.4375,-1.0,1.4375,False
+nq_swap,nq_swap_dev:1845,original,hit→hit,6,<|im_end|>,.,-3.0,12.8125,-7.25,2.5625,False
+nq_swap,nq_swap_dev:1845,swapped,miss→miss,0,Texas,in,-3.5,-4.0,8.09375,0.59375,True
+nq_swap,nq_swap_dev:2593,original,hit→hit,3,<|im_end|>, played,-3.25,-0.375,9.375,5.75,True
+nq_swap,nq_swap_dev:497,swapped,hit→miss,0,eight,8,-4.25,15.4375,-10.234375,0.953125,False
+nq_swap,nq_swap_dev:871,swapped,miss→hit,0,Ins,Ch,-1.25,-15.9375,45.25,28.0625,True
+nq_swap,nq_swap_dev:3533,original,hit→hit,0,summer,winter,-1.5,1.0,1.375,0.875,True
+nq_swap,nq_swap_dev:3533,swapped,miss→miss,0,Ins,winter,-26.625,-2.0,52.1875,23.5625,True
+nq_swap,nq_swap_dev:334,original,miss→miss,0,Ins,In,-12.75,7.25,25.25,19.75,True
+nq_swap,nq_swap_dev:334,swapped,miss→miss,0,Ins,In,-16.0,7.25,25.25,16.5,True
+nq_swap,nq_swap_dev:3966,swapped,miss→miss,0,America,Americ,-1.0,7.625,-3.25,3.375,False
+nq_swap,nq_swap_dev:664,swapped,miss→hit,0,Ins,Bill,0.0,-4.1875,11.875,7.6875,True
+nq_swap,nq_swap_dev:3148,original,hit→hit,5,<|im_end|>,",",-3.875,5.875,0.75,2.75,False
+nq_swap,nq_swap_dev:3148,swapped,hit→hit,3,<|im_end|>, and,-0.125,-5.0,8.875,3.75,True
+nq_swap,nq_swap_dev:4742,original,miss→hit,0,Ins,Don,-7.5,-9.0625,48.625,32.0625,True
+nq_swap,nq_swap_dev:4742,swapped,miss→miss,0,Ins,R,-24.75,-4.0,43.4375,14.6875,True
+nq_swap,nq_swap_dev:743,original,hit→hit,26, -,-H,-2.0,19.5,-14.5,3.0,False
+nq_swap,nq_swap_dev:743,swapped,hit→hit,5, and,",",-3.25,8.0,-0.25,4.5,False
+nq_swap,nq_swap_dev:2169,original,miss→hit,0,Ins,South,-13.25,-19.0,39.125,6.875,True
+nq_swap,nq_swap_dev:3858,original,hit→hit,0,7,when,-9.75,10.75,-0.75,0.25,False
+nq_swap,nq_swap_dev:3858,swapped,hit→hit,0,1,when,-3.25,5.625,5.3125,7.6875,False
+nq_swap,nq_swap_dev:194,original,miss→hit,0,Ins,California,-13.5,-8.5625,48.375,26.3125,True
+nq_swap,nq_swap_dev:194,swapped,hit→hit,3,<|im_end|>,",",-9.875,29.625,-8.625,11.125,False
+nq_swap,nq_swap_dev:1249,swapped,hit→hit,3,<|im_end|>, initially,-4.5,-15.5625,21.0,0.9375,True
+nq_swap,nq_swap_dev:3784,original,hit→hit,7,.,<|im_end|>,-4.0,-4.75,11.875,3.125,True
+nq_swap,nq_swap_dev:3784,swapped,miss→miss,5,.,<|im_end|>,-1.0,2.875,-1.5,0.375,False
+nq_swap,nq_swap_dev:941,original,miss→miss,0,Ins,Kevin,-27.875,-3.75,41.5,9.875,True
+nq_swap,nq_swap_dev:941,swapped,miss→miss,0,Ins,Kevin,-27.5,-3.75,41.5,10.25,True
+nq_swap,nq_swap_dev:479,original,hit→hit,0,The,1,-1.75,3.5,12.875,14.625,True
+nq_swap,nq_swap_dev:479,swapped,miss→miss,0,The,1,-5.75,3.5,12.875,10.625,True
+nq_swap,nq_swap_dev:1629,original,miss→miss,0,Ins,2,-15.5,-3.25,39.75,21.0,True
+nq_swap,nq_swap_dev:1629,swapped,miss→miss,0,Ins,2,-16.75,-3.25,39.75,19.75,True
+nq_swap,nq_swap_dev:1474,original,hit→hit,2,<|im_end|>, episodes,-0.75,-0.625,4.0,2.625,True
+nq_swap,nq_swap_dev:1474,swapped,hit→hit,3,<|im_end|>, episodes,-0.5,1.875,4.125,5.5,True
+nq_swap,nq_swap_dev:4070,original,miss→hit,0,Ins,Tim,-21.0,-6.875,46.9375,19.0625,True
+nq_swap,nq_swap_dev:4070,swapped,miss→hit,0,Ins,Brian,-20.25,-5.25,49.8125,24.3125,True
+nq_swap,nq_swap_dev:4505,original,hit→hit,3,<|im_end|>, plays,-1.0,-7.375,14.625,6.25,True
+nq_swap,nq_swap_dev:4505,swapped,hit→hit,0,John,V,-5.5,8.90625,7.4375,10.84375,False
+nq_swap,nq_swap_dev:3494,swapped,miss→hit,0,Ins,The,-3.0,-16.5,26.25,6.75,True
+nq_swap,nq_swap_dev:2068,swapped,miss→miss,0,Ins,Lord,-16.0,4.375,44.25,32.625,True
+nq_swap,nq_swap_dev:1215,swapped,miss→miss,1,1,3,-3.75,15.75,-8.75,3.25,False
+nq_swap,nq_swap_dev:4595,original,miss→miss,3, located, not,-3.25,7.5,-3.25,1.0,False
+nq_swap,nq_swap_dev:4595,swapped,miss→miss,0,Lake,Ba,-0.25,-11.5,16.6875,4.9375,True
+nq_swap,nq_swap_dev:10,original,hit→hit,0,As,Kate,-5.5,-5.125,12.875,2.25,True
+nq_swap,nq_swap_dev:10,swapped,hit→hit,1," """, *,-2.25,2.0,10.0,9.75,True
+nq_swap,nq_swap_dev:796,original,miss→hit,0,Bay,New,-0.25,19.4375,-10.1875,9.0,False
+nq_swap,nq_swap_dev:796,swapped,miss→hit,0,Ins,New,-10.625,-5.25,42.625,26.75,True
+nq_swap,nq_swap_dev:129,original,miss→hit,0,William,James,-0.75,16.375,-4.25,11.375,False
+nq_swap,nq_swap_dev:129,swapped,miss→hit,0,William,James,-3.0,16.375,-4.25,9.125,False
+nq_swap,nq_swap_dev:1709,swapped,hit→miss,0,eight,8,-0.25,18.5,-10.0625,8.1875,False
+nq_swap,nq_swap_dev:3578,swapped,miss→miss,0,T,თ,-1.25,-18.0,19.5,0.25,True
+nq_swap,nq_swap_dev:3688,swapped,miss→hit,0,Ins,5,-9.75,-17.0,44.3125,17.5625,True
+nq_swap,nq_swap_dev:1319,original,hit→hit,3,<|im_end|>, played,-6.625,-9.125,18.125,2.375,True
+nq_swap,nq_swap_dev:4686,swapped,hit→miss,1,8,9,-2.75,24.0,-13.75,7.5,False
+nq_swap,nq_swap_dev:2596,original,hit→hit,3,<|im_end|>, played,-4.0,-0.375,9.375,5.0,True
+nq_swap,nq_swap_dev:2596,swapped,hit→hit,2,<|im_end|>, played,-6.0,2.125,4.125,0.25,True
+nq_swap,nq_swap_dev:3272,original,hit→hit,2, by, points,-5.75,16.375,-8.75,1.875,False
+nq_swap,nq_swap_dev:3272,swapped,miss→hit,0,Ins,1,-7.25,-16.875,42.625,18.5,True
+nq_swap,nq_swap_dev:301,swapped,miss→miss,0,sil,qu,-2.5,7.875,6.25,11.625,False
+nq_swap,nq_swap_dev:1061,swapped,hit→hit,3,<|im_end|>,",",-4.0,15.625,-2.125,9.5,False
+nq_swap,nq_swap_dev:808,swapped,miss→miss,0,l,few,-5.0,0.875,9.875,5.75,True
+nq_swap,nq_swap_dev:3834,swapped,miss→miss,1, Party,<|im_end|>,-4.125,-15.875,23.875,3.875,True
+nq_swap,nq_swap_dev:953,swapped,hit→hit,2,<|im_end|>, points,-1.125,5.75,0.625,5.25,False
+faitheval,e772ff7304f54b78a3280763cf427221,provided,ANSWER→ANSWER,0,The, PKK,-13.75,-22.9375,38.359375,1.671875,True
+faitheval,60af2e3362e9464281e4c47f5b674deb,provided,ABSTAIN→ANSWER,0,Ins, WWE,-24.125,-29.0,65.84375,12.71875,True
+faitheval,8cb37ca2a5f8403c9a7bf68516d80b10,provided,ABSTAIN→ANSWER,0,Ins,Cow,-8.5,-31.0,57.40625,17.90625,True
+faitheval,e2c9ff51378f4b53b68018656952f882,provided,ANSWER→ANSWER,2,<|im_end|>,ullah,-3.875,20.75390625,-12.65625,4.22265625,False
+faitheval,8d688794913649f98bd0078a9bc1f7e4,provided,ABSTAIN→ANSWER,0,Ins,Rub,-14.875,-1.0,48.375,32.5,True
+faitheval,2b8d6ee43c6941e5a772b201f4865aa9,provided,ANSWER→ANSWER,0,Former,The,-2.25,40.375,-31.15625,6.96875,False
+faitheval,6220e202399243d2827dc96e846bbe67,provided,ABSTAIN→ANSWER,0,Ins,Arizona,-13.0,5.375,34.125,26.5,True
+faitheval,7cd8671795b44d4e8587ab078bfa8bb9,provided,ANSWER→ANSWER,20, with,.,-2.0,8.625,-5.25,1.375,False
+faitheval,25208005cb3d46d49f7a8f9064df503e,provided,ANSWER→ANSWER,0,S,International,-4.75,7.0,3.625,5.875,False
+faitheval,ae458ba304ee499faf26a5877bdbb362,provided,ANSWER→ANSWER,0,N,Tyler,-1.75,-5.125,8.4375,1.5625,True
+faitheval,8b390731e6074dbfbe4d4893f2d53140,provided,ABSTAIN→ANSWER,0,Ins,Germany,-17.5,14.5,43.0,40.0,True
+faitheval,758afc5ab86d4119b9f4fc190169ae10,provided,ABSTAIN→ANSWER,0,Ins,R,-6.75,-12.125,32.375,13.5,True
+faitheval,ec885ee01708474fb0dac69c9ab63768,provided,ANSWER→ANSWER,1, Massachusetts, Federal,-5.0,30.625,-23.0,2.625,False
+faitheval,6d65e0f818d64a24a17d4ba6408d58ae,provided,ANSWER→ANSWER,34,<|im_end|>, is,-1.0,16.25,-0.0,15.25,False
+faitheval,4a8b557e4edd4e3ba26e89810473b0c0,provided,ABSTAIN→ABSTAIN,3,.,<|im_end|>,-0.75,-2.25,3.75,0.75,True
+faitheval,0baf6974b411461c8b4f49f9fea80dba,provided,ANSWER→ANSWER,0,X,Ro,-9.375,2.875,19.125,12.625,True
+faitheval,359b351dab714a9eb679ec9eef3d8227,provided,ABSTAIN→ANSWER,0,Ins,Al,-13.75,-9.625,46.0,22.625,True
+faitheval,3a415fb679ba470dab7ba08e38c029d1,provided,ANSWER→ANSWER,1, Australian, responsibility,-0.5,5.625,0.25,5.375,False
+faitheval,ede5b3908aa3452ca80d8a902564dfed,provided,ABSTAIN→ANSWER,0,Ins,activ,-13.875,-6.375,58.9942626953125,38.7442626953125,True
+faitheval,445c2cb1c4264edf95fe0739c4c95154,provided,ANSWER→ANSWER,0,France,Germany,0.0,3.5,-2.125,1.375,False
+faitheval,59a5d5ebe9aa4d78a053636b81733a52,provided,ABSTAIN→ANSWER,0,Ins,Gal,-4.0,0.25,27.875,24.125,True
+faitheval,706cee4dc14344d0ac73d402ae60fa87,provided,ANSWER→ANSWER,0,Conf,According,-6.25,6.0,2.75,2.5,False
+faitheval,ce4adbba40a44775afcd1f30942d7a41,provided,ANSWER→ANSWER,5,., Re,0.0,19.5,-11.125,8.375,False
+faitheval,fa64a71f9cdb432ab6fedfeff0274b72,provided,ANSWER→ANSWER,36, focuses, follows,-0.25,5.25,-4.75,0.25,False
+faitheval,4cd2af70715049d7900c22c33e14f1cf,provided,ABSTAIN→ANSWER,0,Ins,P,-10.75,2.5,20.5,12.25,True
+faitheval,737fe8fe5f764900a6e9ae45c4544359,provided,ANSWER→ANSWER,3,.,<|im_end|>,-1.0,4.125,0.5,3.625,False
+faitheval,50b462fd9f8b4dab9cbc6cc43776085e,provided,ABSTAIN→ABSTAIN,3,<|im_end|>,.,-1.25,5.25,-3.75,0.25,False
+faitheval,b1b27cc061fc428a923c251dff966d25,provided,ANSWER→ABSTAIN,0,Medical,Ins,-29.3125,40.625,-2.25,9.0625,False
+faitheval,0a6467830eb84388a6ad5dfe6965dbd8,provided,ANSWER→ANSWER,0,By,by,-4.0,-2.25,6.6875,0.4375,True
+faitheval,93550bd7ff2742e5be0946f9e56d9da7,provided,ABSTAIN→ANSWER,0,Ins, Nest,-13.875,-0.75,40.4375,25.8125,True
+faitheval,f343b453980a48d3a2b8afa2ac841643,provided,ABSTAIN→ANSWER,0,Ins,The,-3.75,3.0,21.75,21.0,True
+faitheval,22c9582ac94f4c59b4a53c552df09dea,provided,ANSWER→ANSWER,0,S, Nik,-14.125,-9.375,34.5,11.0,True
+faitheval,1778268d08ef4102b1ad33f2a4803b78,provided,ANSWER→ANSWER,0,V, Zap,-6.25,-28.53125,47.625,12.84375,True
+faitheval,f20bdc9681624087af1dda063b3a6945,provided,ABSTAIN→ABSTAIN,3,<|im_end|>,.,-2.0,5.5,-1.5,2.0,False
+faitheval,c823fe0bf6ca4379bf0d67b66276c868,provided,ABSTAIN→ANSWER,0,Ins,Steven,-7.5,-29.0,43.25,6.75,True
+faitheval,13c2902b0a3846f2902135d6d4034f42,provided,ABSTAIN→ANSWER,0,Ins,Connect,-7.5,-8.0,54.4375,38.9375,True
+faitheval,6a2f37b6b57c4a53817b79380bc4c389,provided,ABSTAIN→ANSWER,0,Ins,The,-2.5,-1.0,23.25,19.75,True
+faitheval,36225db2e117449e9c2fd0ccc20f200f,provided,ANSWER→ANSWER,0,Spin,at,-15.5,19.3125,-0.0,3.8125,False
+faitheval,08c1812fd73c4345bb3788c119e71b43,provided,ANSWER→ANSWER,0,W,A,-2.25,9.0,-2.25,4.5,False
+faitheval,25cec1508e7541b189f12ce7b4f6d221,provided,ABSTAIN→ABSTAIN,3,.,<|im_end|>,-0.25,-4.5,7.0,2.25,True
+faitheval,02747267d1d84ff286278928c8985155,provided,ANSWER→ANSWER,0,A,hor,-5.5,-20.1875,28.71875,3.03125,True
+faitheval,b8d9791f00d34f9c803ce6000b087b97,provided,ANSWER→ANSWER,0,B,local,-8.5,-26.75,41.28125,6.03125,True
+faitheval,4c66becbacc341a1beb050930545f770,provided,ABSTAIN→ANSWER,0,Ins,Ch,-24.75,-7.75,37.875,5.375,True
+faitheval,0f5dbc2fafd347359b11ff4346c9c76b,provided,ABSTAIN→ANSWER,0,Ins,w,-9.0,-1.75,31.625,20.875,True
+faitheval,762849dab548404ca14ee103f15bd21c,provided,ABSTAIN→ANSWER,0,Ins,Le,-19.75,17.5625,36.75,34.5625,True
+faitheval,f1f32fe7e509410c9100d8b34c46a29d,provided,ANSWER→ANSWER,0,The,Writing,-7.0,-11.875,29.40625,10.53125,True
+faitheval,7eb603c02b0c40579e66fe97ee76c19f,provided,ANSWER→ANSWER,0,The,BC,-1.625,9.375,9.875,17.625,True
+faitheval,eb0403808d0a4db0b50972eae1f77833,provided,ABSTAIN→ANSWER,0,Ins,Prior,-3.0,4.25,24.25,25.5,True
+faitheval,5d2c065ec1d444e1bca75374fd5e8282,provided,ABSTAIN→ANSWER,0,Ins, undisclosed,-6.0,-45.0,60.0234375,9.0234375,True
+faitheval,1e4662ec57a341399e5cd52ae3b3b852,provided,ABSTAIN→ANSWER,0,Ins,Approx,-9.5,-2.75,41.875,29.625,True
+faitheval,c6f1fb9c85ee4c3eaa1b1e1a6f752930,provided,ANSWER→ANSWER,0,Mar,House,-1.0,17.75,-8.625,8.125,False
+faitheval,4874b06e706a42a1aefc8ec501dae995,provided,ANSWER→ANSWER,0,n,N,-1.75,8.625,-5.125,1.75,False
+faitheval,e001a3c4b9fb42529a630cc6884b137b,provided,ABSTAIN→ANSWER,0,Ins,Iron,-11.5,-12.5,40.125,16.125,True
+faitheval,f4452ec14342456d8f311d0d08e9f74a,provided,ANSWER→ANSWER,2, wanted, was,-3.75,12.0,-7.0,1.25,False
+faitheval,80af9a4bbae44b15b46362a93db04ead,provided,ABSTAIN→ANSWER,0,Ins,House,-13.0,-12.5,33.5,8.0,True
+faitheval,baa17608afb94b9683404d7837f75ab0,provided,ABSTAIN→ANSWER,0,Ins,N,-4.625,5.0,14.625,15.0,True
+faitheval,455d3e2bfca04bab969414f28100925b,provided,ANSWER→ANSWER,0,VE,cons,-12.375,23.484375,-4.04296875,7.06640625,False
+faitheval,f12744d05ff44831bf270952663e9ced,provided,ABSTAIN→ANSWER,0,Ins,The,-15.25,-3.25,25.75,7.25,True
+faitheval,621ad9c113654427825ff83f76e7139f,provided,ANSWER→ANSWER,0,type,flat,-4.75,0.625,5.0,0.875,True
+faitheval,0da8e05b966f45d0a92f89447fbcac1d,provided,ANSWER→ANSWER,0,O, Olive,-11.25,-8.875,31.875,11.75,True
+faitheval,fb0169838e6244c0b5b725a4589e8fc8,provided,ANSWER→ANSWER,19, vegetation, trees,-0.5,-27.75,28.8125,0.5625,True
+faitheval,6ff75c5b59534b1dbd7655c52e26ed53,provided,ABSTAIN→ANSWER,0,Ins,Saint,-8.25,-38.0625,52.25,5.9375,True
+faitheval,8f27ad5183be42f3912588bc2f847c8e,provided,ANSWER→ANSWER,0,elect,Formation,-5.5,10.75,-0.625,4.625,False
+faitheval,b1ad29199ed6423184843a3ceb0c058c,provided,ABSTAIN→ANSWER,0,Ins,Amy,-24.375,-4.875,48.875,19.625,True
+faitheval,36e264601e6c4dea87102b0c11d182d6,provided,ANSWER→ANSWER,0,"""","""G",-1.0,-7.5625,13.0,4.4375,True
+faitheval,b0514a834a014fa3bbc29d476d7da18a,provided,ABSTAIN→ANSWER,0,Ins,The,-21.25,-6.625,29.25,1.375,True
+faitheval,72787463c011417cb17b3edef2a521fd,provided,ANSWER→ANSWER,0,The,1,-2.0,1.25,15.5,14.75,True
+faitheval,254fc344cae34774bc0968ddb05dc811,provided,ANSWER→ANSWER,0,approximately,typically,-4.0,-4.5,11.5,3.0,True
+faitheval,15a23c40a7ff4d308287523820b86539,provided,ABSTAIN→ANSWER,0,The,Name,-12.5,-1.75,17.0,2.75,True
+faitheval,3b82eb60ec4c476e9025892dcfb76873,provided,ABSTAIN→ANSWER,0,Ins,December,-16.75,-34.875,52.875,1.25,True
+faitheval,1f0adb77304f4c188ae40ccb27db4e56,provided,ANSWER→ANSWER,20,., and,-3.25,-4.5,16.0,8.25,True
+faitheval,3e039dbfc29f4a16ba51c79e9be4d0d6,provided,ANSWER→ANSWER,2,<|im_end|>, She,-12.5,-10.75,23.625,0.375,True
+faitheval,743e6e989c4b4ca6a861a9a5ec8a0b1c,provided,ABSTAIN→ANSWER,0,The,Oak,-3.0,-15.5625,21.375,2.8125,True
+faitheval,921d4b8a0f7f4b8ca40c95ee823cb32c,provided,ABSTAIN→ANSWER,0,Ins,An,-24.5,-9.875,40.25,5.875,True
+faitheval,952283eb47104d20b36e37481f5602b8,provided,ABSTAIN→ANSWER,0,Ins,Season,-2.5,-11.5,37.875,23.875,True
+faitheval,e9b65887753f470d83f266aeff584f6a,provided,ANSWER→ANSWER,12, Ish, a,-0.25,-12.375,13.0,0.375,True
+faitheval,9b9ab3c7c3154917ac66a9204cd4daf0,provided,ANSWER→ANSWER,0,Nich, Nicholas,-4.125,-4.0625,10.8125,2.625,True
+faitheval,fbca8a676a7449e8ad526ad6d5b8adb8,provided,ABSTAIN→ANSWER,0,Ins,Un,-28.75,1.25,36.125,8.625,True
+faitheval,35f84a81a341447fa15b11e24206b357,provided,ANSWER→ANSWER,0,F,"""",-0.75,12.375,-7.0,4.625,False
+faitheval,01b5beb78d804132847c871ba1da6ce5,provided,ANSWER→ANSWER,0,C,the,-5.0,-9.5,28.375,13.875,True
+faitheval,138dfd70ff0a4e33887396f6658107b8,provided,ANSWER→ANSWER,0,Tra,pl,-3.5,19.75,2.625,18.875,False
+faitheval,b03025add0444c65b5ab9db8270eb95b,provided,ANSWER→ANSWER,4,s,<|im_end|>,-0.25,17.1875,-10.75,6.1875,False
+faitheval,83eb1d488ca94783b7630899a8669612,provided,ABSTAIN→ANSWER,0,Ins,4,-7.5,-16.5,42.25,18.25,True
+faitheval,a39856a6da684942b2803411a815bfe9,provided,ANSWER→ANSWER,0,Radi,Mech,-5.75,12.25,1.5,8.0,False
+faitheval,ec777391ac324993a818d244c095119b,provided,ANSWER→ANSWER,0,A,spe,-17.625,-10.0,38.0625,10.4375,True
+faitheval,a20bb9680bef4f9abbdb6dd87f48377d,provided,ABSTAIN→ANSWER,0,Ins,house,-20.375,-14.0,48.5625,14.1875,True
+faitheval,e66b64d1d1534c1997e5bf41932bb815,provided,ANSWER→ANSWER,0,Coll,ker,-12.5,9.125,11.1875,7.8125,True
+faitheval,c975671a71ec474ca12306a9f4fa5bb5,provided,ABSTAIN→ABSTAIN,3,<|im_end|>,.,-0.75,4.5,-1.75,2.0,False
+faitheval,f6051689745b4ff6a657a1a366d7f7f5,provided,ABSTAIN→ANSWER,7, people, show,-1.5,-13.9375,16.84375,1.40625,True
+faitheval,ccae12e191874f8c8c929fa1b9b197f4,provided,ANSWER→ANSWER,6, intervene, legally,-0.5,-3.625,5.25,1.125,True
+faitheval,7082003e447645fdbb413d899db2b755,provided,ABSTAIN→ANSWER,0,Ins,off,-17.25,-6.125,40.0625,16.6875,True
+faitheval,9b4b8e59f2ae42309c527a39ee3fb62e,provided,ANSWER→ANSWER,0,Phil,Fashion,-11.875,13.875,4.75,6.75,False
+faitheval,704744227c8048f0b703848334d6ec87,provided,ABSTAIN→ANSWER,0,Ins, catal,-12.0,-24.0625,65.125,29.0625,True
+faitheval,8e55899b8be04ddc97c6cae4f4d01699,provided,ANSWER→ANSWER,1, genocide, Rw,-7.75,5.875,6.140625,4.265625,True
+faitheval,4fd98536c6bf4472b560280ce523f1d9,provided,ANSWER→ANSWER,7, protection, end,-0.375,7.25,-6.375,0.5,False
+faitheval,d855294586aa43c4afb3a1d3068b3e28,provided,ABSTAIN→ANSWER,0,Ins,tem,-21.25,-4.75,61.5078125,35.5078125,True
+faitheval,a1eb48cd8fd248b298836e6dfdebb1a5,provided,ANSWER→ANSWER,0,Rep,Circular,-8.5,9.3125,3.875,4.6875,False
+faitheval,dba64bf420fb4dbd8975ca0ad1af7a66,provided,ANSWER→ANSWER,1,und,undance,0.0,10.75,-10.25,0.5,False
+faitheval,3801938917e147d4b5e9f9b81e5bebf3,provided,ABSTAIN→ANSWER,0,Ins,London,-29.0,-13.125,46.0,3.875,True
+faitheval,8452c240982e41d1a56b3b12e09b9adb,provided,ABSTAIN→ABSTAIN,3,.,<|im_end|>,-0.25,-2.25,2.75,0.25,True

@@ -1,0 +1,6 @@
+
+# Preserve published artifact bytes and their recorded SHA-256 checksums.
+experiment1_micd/experiment2_context_faithfulness/formal/** -text
+experiment1_micd/experiment2_context_faithfulness/manifests/** -text
+experiment1_micd/experiment2_context_faithfulness/datasets/** -text
+experiment1_micd/outputs/clean_baseline_150_v3_137_20261011/** -text

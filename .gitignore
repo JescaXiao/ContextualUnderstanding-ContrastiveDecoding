@@ -60,3 +60,13 @@ tensorboard/
 dist/
 build/
 *.egg-info/
+
+# Published compact experiment artifacts; keep bulk historical traces excluded.
+!experiment1_micd/outputs/
+experiment1_micd/outputs/*
+!experiment1_micd/outputs/clean_baseline_150_v3_137_20261011/
+experiment1_micd/outputs/clean_baseline_150_v3_137_20261011/traces/
+!experiment1_micd/experiment2_context_faithfulness/datasets/*.parquet
+!experiment1_micd/experiment2_context_faithfulness/formal/reproducibility/logs/*.log
+experiment1_micd/experiment2_context_faithfulness/rerun_work/
+experiment1_micd/experiment2_context_faithfulness/smoke/

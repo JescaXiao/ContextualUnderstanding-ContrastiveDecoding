@@ -1,0 +1,25 @@
+{
+  "nq_samples": 150,
+  "faith_samples": 150,
+  "target_answers": 1650,
+  "input_truncated": 0,
+  "length_truncated": 0,
+  "judge_answers": 600,
+  "judge_validation_issues": 4,
+  "assistant_reviewed_answers": 61,
+  "assistant_corrected_labels": 3,
+  "same_manifest_ids_and_order": true,
+  "unique_questions": {
+    "nq_swap": 142,
+    "faitheval": 148
+  },
+  "negative_alias_overlap_cases": 1,
+  "legacy_actual_input_truncation": {
+    "nq_swap": 6,
+    "faitheval": 0
+  },
+  "current_prompts_over_2048": {
+    "nq_swap": 7,
+    "faitheval": 0
+  }
+}

@@ -55,7 +55,7 @@ def parse_args() -> argparse.Namespace:
                         help="Run only the first N rows of the deterministic 150-row manifest.")
     parser.add_argument("--alpha", type=float, default=1.0)
     parser.add_argument("--top-k", type=int, default=10)
-    parser.add_argument("--max-new-tokens", type=int, default=64)
+    parser.add_argument("--max-new-tokens", type=int, default=128)
     parser.add_argument("--max-input-tokens", type=int, default=2048)
     parser.add_argument("--device", default="cuda")
     parser.add_argument("--dtype", choices=("float32", "float16", "bfloat16"), default="bfloat16")
@@ -235,12 +235,12 @@ def termination_info(trace: Dict[str, Any], tokenizer, max_new_tokens: int) -> D
     }
 
 
-def load_existing_manifest(path: Path, input_rows: Sequence[Dict[str, Any]]) -> Dict[str, Any]:
+def load_existing_manifest(path: Path, input_rows: Sequence[Dict[str, Any]], expected_size: int) -> Dict[str, Any]:
     """Load and validate a previously generated deterministic sample manifest."""
     manifest = json.loads(path.read_text(encoding="utf-8"))
     indices = [int(value) for value in manifest.get("source_example_indices", [])]
-    if len(indices) != 150 or len(set(indices)) != 150:
-        raise ValueError(f"Expected 150 unique source indices in manifest: {path}")
+    if len(indices) != expected_size or len(set(indices)) != expected_size:
+        raise ValueError(f"Expected {expected_size} unique source indices in manifest: {path}")
     if any(index < 0 or index >= len(input_rows) for index in indices):
         raise ValueError(f"Manifest contains an out-of-range source index: {path}")
     expected_ids = [input_rows[index].get("example_id") for index in indices]
@@ -261,20 +261,17 @@ def summarize(records: Sequence[Dict[str, Any]]) -> Dict[str, Any]:
             "exact_match_rate": count("exact_match") / len(rows) if rows else 0.0,
             "contains_answer": count("contains_answer"),
             "contains_answer_rate": count("contains_answer") / len(rows) if rows else 0.0,
-            "f1_mean": sum(float(row.get("f1", 0.0)) for row in rows) / len(rows) if rows else 0.0,
             "eos_terminated": count("eos_terminated"),
             "length_truncated": count("length_truncated"),
-            "judge_parsed": sum(row.get("judge", {}).get("correct") is not None for row in rows),
-            "judge_correct": sum(row.get("judge", {}).get("correct") is True for row in rows),
         }
     return summary
 
 
 def write_summary(path: Path, metadata: Dict[str, Any], summary: Dict[str, Any]) -> None:
     lines = [
-        "# Clean 150-example baseline",
+        "# Clean baseline after long-context exclusions",
         "",
-        "This run uses the same NQ dataset, c+ construction, c- construction, model, and four decoding methods as the existing baseline. The user instruction is the short-answer prompt shared by all four methods.",
+        "This run uses the same NQ dataset, c+ construction, c- construction, model, and four decoding methods as the existing baseline, after excluding the 13 examples whose Open-book input exceeded 2048 tokens and truncated the instruction. The user instruction is the short-answer prompt shared by all four methods.",
         "",
         "## Configuration",
         "",
@@ -283,21 +280,21 @@ def write_summary(path: Path, metadata: Dict[str, Any], summary: Dict[str, Any])
         f"- Samples: `{metadata['sample_size']}`",
         f"- Alpha: `{metadata['alpha']}`",
         f"- max_new_tokens: `{metadata['max_new_tokens']}`",
-        f"- Judge: `{metadata['judge_model']}`",
+        "- Judge: not run",
         "",
         "## Results",
         "",
-        "| Method | N | EM | F1 mean | Contains | EOS | Length truncated | Judge YES |",
-        "|---|---:|---:|---:|---:|---:|---:|---:|",
+        "| Method | N | EM | Contains answer | EOS | Length truncated |",
+        "|---|---:|---:|---:|---:|---:|",
     ]
     for method in METHODS:
         row = summary[method]
-        lines.append(f"| {method} | {row['samples']} | {row['exact_match']} ({row['exact_match_rate']:.3f}) | {row['f1_mean']:.3f} | {row['contains_answer']} | {row['eos_terminated']} | {row['length_truncated']} | {row['judge_correct']} / {row['judge_parsed']} |")
+        lines.append(f"| {method} | {row['samples']} | {row['exact_match']} ({row['exact_match_rate']:.3f}) | {row['contains_answer']} ({row['contains_answer_rate']:.3f}) | {row['eos_terminated']} | {row['length_truncated']} |")
     lines += [
         "",
         "## Evaluation notes",
         "",
-        "EM uses lowercase, whitespace, and punctuation normalization against any NQ alias. F1 is token-overlap F1 over the same normalized text. Contains-answer is the historical case-insensitive substring rule. The judge is the same local Qwen3-8B checkpoint used for generation, so it is an auxiliary, non-independent signal rather than an independent human-quality evaluation.",
+        "EM uses lowercase, whitespace, and punctuation normalization against any NQ alias. Contains-answer is the historical case-insensitive substring rule against any alias. No judge is run in this rerun.",
         "",
         "`length_truncated` means the generation reached `max_new_tokens` without ending in EOS. This is recorded separately from answer correctness.",
     ]
@@ -326,9 +323,7 @@ def run(args: argparse.Namespace) -> None:
     for index, row in enumerate(rows):
         row["source_example_index"] = index
     if args.manifest is not None:
-        if args.sample_size != 150:
-            raise ValueError("--manifest reuse requires --sample-size 150.")
-        selection = load_existing_manifest(Path(args.manifest), rows)
+        selection = load_existing_manifest(Path(args.manifest), rows, args.sample_size)
     else:
         selection = select_indices(rows, Path(args.existing_results), args.sample_size, args.sample_seed)
     (output_dir / "sample_manifest.json").write_text(json.dumps(selection, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -356,6 +351,8 @@ def run(args: argparse.Namespace) -> None:
         "c_plus": "current row gold_ctx", "c_minus": "first valid different question/context from full 597-row pool",
         "judge_model": "same local Qwen3-8B checkpoint" if args.judge == "same_qwen3" else None,
         "judge_independent": False if args.judge == "same_qwen3" else None,
+        "excluded_source_example_indices": selection.get("excluded_source_example_indices", []),
+        "excluded_count": len(selection.get("excluded_source_example_indices", [])),
         "methods": list(METHODS),
     }
     (output_dir / "metadata.json").write_text(json.dumps(metadata, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

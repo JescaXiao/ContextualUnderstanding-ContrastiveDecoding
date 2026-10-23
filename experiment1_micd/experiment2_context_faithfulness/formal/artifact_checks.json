@@ -1,0 +1,14 @@
+{
+  "records": 300,
+  "answers": 1650,
+  "traced_steps": 14544,
+  "all_answers_roundtrip_decode": true,
+  "all_chosen_scores_are_maximum": true,
+  "topk_ties_not_errors": 56,
+  "manifest_hashes_and_order_unchanged": true,
+  "all_contexts_unchanged": true,
+  "all_generation_ended_in_eos": true,
+  "all_flagged_and_nonexact_refusal_judgments_reviewed": true,
+  "csv_row_counts_valid": true,
+  "embedded_html_data_valid": true
+}

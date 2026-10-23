@@ -1,5 +1,17 @@
 # MICD Reproduction on Natural Questions
 
+## Latest completed experiments (2026-10-23)
+
+- The cleaned NQ rerun is `outputs/clean_baseline_150_v3_137_20261011/`
+  (137 questions, full answers, EM/contains, no judge).
+- The new [NQ-Swap / FaithEval report](experiment2_context_faithfulness/experiment_report.md)
+  uses the original 150 questions from each dataset and now compares Closed-book,
+  Open-book, CAD, and MICD. Start with the
+  [Chinese reading guide](experiment2_context_faithfulness/formal/导读.md) or
+  [offline results viewer](experiment2_context_faithfulness/formal/阅读器.html).
+- The clean-150 judge results described below are historical and have a different
+  sample set and evaluation protocol; do not mix their totals with these reruns.
+
 This is an independent, lightweight runner for the fixed experiment design:
 
 - model: Qwen3-8B
