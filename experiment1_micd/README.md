@@ -1,5 +1,7 @@
 # MICD Reproduction on Natural Questions
 
+[全部实验总结报告（中文）](EXPERIMENT_SUMMARY_ZH.md)：各阶段设计、结果、评价修正、机制线索与结论边界。
+
 ## Latest completed experiments (2026-10-23)
 
 - The cleaned NQ rerun is `outputs/clean_baseline_150_v3_137_20261011/`

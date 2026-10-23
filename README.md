@@ -2,6 +2,8 @@
 
 ## Local reproduction updates (2026-10-23)
 
+[全部实验总结报告（中文）](experiment1_micd/EXPERIMENT_SUMMARY_ZH.md) covers all completed stages, corrected evaluations, and the limits of the findings.
+
 The completed Qwen3 experiments, separate from the original paper implementation below, are available here:
 
 - [NQ-Swap / FaithEval experiment README](experiment1_micd/experiment2_context_faithfulness/README.md): methods, evaluation, results and reproduction instructions.
