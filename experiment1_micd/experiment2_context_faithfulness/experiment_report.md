@@ -26,7 +26,7 @@
 
 替换条件中，“只含原答案”的记录分别为 Open-book 7、CAD 2、MICD 11；“只含替换答案”为 94、112、99。它们是词面状态，不代表完整语义判断。例如 MICD 可以保留“Atlantic Ocean”而未命中完整原标答“North Atlantic Ocean”。
 
-已为 **Open-book/MICD 在替换条件下的全部 19 个 Contains 分歧、全部 20 个 EM 分歧**逐题写阅读注释。可以看到三类不同情况：
+已为 **Open-book/MICD 在替换条件下的全部 19 个 Contains 分歧、全部 20 个 EM 分歧**逐题写阅读注释。分歧主要涉及三类情况：
 
 - **格式差异或 alias 漏配。** `639` 与 `639 episodes` 只影响 EM；`eight` 与 `8` 却让 EM 和 Contains 都失败，两道这样的题不能当作可靠语义退步。`nq_swap_dev:3858` 的答案在第二段，说明完整保存输出非常必要。
 - **真实内容变化。** `nq_swap_dev:413` 的替换表格写 Hyderabad，MICD 却答 France；`nq_swap_dev:3148` 中 MICD 多加的 Kevin Ratcliffe 并非表中最高纪录者，Contains 无法惩罚这个错误。
@@ -57,12 +57,12 @@ Open-book→MICD 有 **41 题从纯拒答变成作答，仅 1 题反向变化**�
 
 在 FaithEval 的 41 个“Open-book 拒答→MICD 作答”案例中，40 个在第 0 步分歧；41 个的 |−d−| 都大于 |d0|。这组的平均贡献为 d+=−12.91、d0=−9.15、−d−=+39.52，合成后 +17.45。说明在记录到的候选竞争中，负分支扣减项占有重要地位。NQ-Swap 的 12 个 Contains 改善也都在第 0 步分歧，其中 11 个负项绝对值更大。
 
-这些结果与一个工作假设相符：**固定负上下文下的对比项可能抑制拒答倾向；有答案时可能帮模型给出标答，无答案时也可能让模型继续猜。** 这不是对最终答案的完整因果证明。单一负上下文、单模型、单 alpha，且首次分歧分组以最终结果定义，均限制外推；本次没有把探索性相关结果写成普遍机制结论。
+这些结果与一个工作假设相符：**固定负上下文下的对比项可能抑制拒答倾向；有答案时可能帮模型给出标答，无答案时也可能让模型继续猜。** 这不是对最终答案的完整因果证明。单一负上下文、单模型、单 alpha，且首次分歧分组以最终结果定义，均限制外推；探索性相关结果不构成普遍机制结论。
 
-## 5. 文件与阅读顺序
+## 5. 数据与补充材料
 
-先读 [导读](formal/导读.md)，再打开 [离线阅读器](formal/阅读器.html)。阅读器可搜索 ID、问题、答案或关注点，保留完整上下文。若不方便打开 HTML，可直接读 [重点案例](formal/重点案例.md) 或两个 `*_全部题目.md`。
+[代表性案例概述](formal/导读.md) 汇总主要差异类型。[离线阅读器](formal/阅读器.html) 支持按 ID、问题、答案或关注点搜索，并保留完整上下文；[重点案例](formal/重点案例.md) 和两个 `*_全部题目.md` 提供 Markdown 格式的逐题材料。
 
-[完整统计与图表](formal/summary.md) 包含聚类区间；[all_answers.csv](formal/all_answers.csv) 一行一个回答；[manual_review.csv](formal/manual_review.csv) 留有 human_label/human_note；[case_index.csv](formal/case_index.csv) 可以记录你的逐题观察。原始 JSONL、逐 token 紧凑 logits、首次分歧分解、原 judge 输出和所有运行配置均保留。
+[完整统计与图表](formal/summary.md) 包含聚类区间；[all_answers.csv](formal/all_answers.csv) 一行一个回答；[manual_review.csv](formal/manual_review.csv) 留有 human_label/human_note；[case_index.csv](formal/case_index.csv) 包含逐题复核字段。原始 JSONL、逐 token 紧凑 logits、首次分歧分解、原 judge 输出和所有运行配置均保留。
 
 ![配对差异](formal/figures/paired_differences.png)

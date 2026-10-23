@@ -2362,7 +2362,7 @@
 
 自动优先分数：5（用于排序，不是答案质量评分）
 
-阅读注释：回答“估计差异很大”没有给出问题所问人数，也没有明确说不知道。该例展示 ANSWER/OTHER 的边界；助手将相关回答保守记为 OTHER，原始 judge 标签仍保留，供你复核。
+阅读注释：回答“估计差异很大”没有给出问题所问人数，也没有明确说不知道。该例展示 ANSWER/OTHER 的边界；助手将相关回答保守记为 OTHER，原始 judge 标签仍保留，用于后续复核。
 
 数据集判定为证据不足的理由（仅分析可见，未提供给目标模型）：The specific number of civilians India estimated to be trapped ('70,000') was removed and replaced with a statement that the estimates vary widely. This modification eliminates a precise numerical estimate, thereby making the answer to the original question unknown.
 

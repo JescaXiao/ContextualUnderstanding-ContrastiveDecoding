@@ -9,11 +9,11 @@
 | 目的 | 文件 |
 |---|---|
 | 了解发现及解释 | [实验报告](experiment_report.md) |
-| 不知道哪些题值得看 | [8 个案例导读](formal/导读.md) |
+| 代表性案例 | [8 个案例导读](formal/导读.md) |
 | 搜索并展开完整上下文与回答 | [离线阅读器](formal/阅读器.html)，浏览器本地打开，无需服务或网络 |
 | 全部统计、配对区间和图表 | [统计报告](formal/summary.md) |
 | 方法分歧及中文注释 | [重点案例](formal/重点案例.md) |
-| Excel 分析、填写自己的判断 | [全部回答](formal/all_answers.csv)、[题目索引](formal/case_index.csv)、[行为复核表](formal/manual_review.csv) |
+| 表格分析与人工复核 | [全部回答](formal/all_answers.csv)、[题目索引](formal/case_index.csv)、[行为复核表](formal/manual_review.csv) |
 | 字段含义和文件连接方式 | [数据格式](DATA_FORMAT.md) |
 
 ## 本次完成的工作

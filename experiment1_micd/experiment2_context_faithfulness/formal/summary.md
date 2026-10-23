@@ -61,12 +61,12 @@ Closed-book 对原始答案：EM 24/150 (16.0%)，包含 41/150 (27.3%)。
 
 首次分歧文件只解释共同前缀下的 token 分数；后续轨迹不同，不把同一步数当作共同条件，也不声称证明最终答案的因果机制。
 
-## 从哪里开始读
+## 结果文件
 
-1. 打开 `阅读器.html`：离线搜索问题/答案，按数据集和关注分数筛选，展开完整上下文。
-2. 看 `重点案例.md`：方法分歧、评价口径问题和背景样本，包含逐题阅读注释。
-3. 用 `case_index.csv` 记录观察；用 `manual_review.csv` 的 human_label / human_note 留下自己的判定。
+1. `阅读器.html`：离线搜索问题/答案，按数据集和关注分数筛选，展开完整上下文。
+2. `重点案例.md`：方法分歧、评价口径问题和背景样本，包含逐题阅读注释。
+3. `case_index.csv` 提供逐题观察字段；`manual_review.csv` 的 human_label / human_note 用于人工复核。
 4. `all_answers.csv` 一行一个回答，便于 Excel 筛选；两个 `*_全部题目.md` 和 `*_results.jsonl` 保留全部题目。
-5. `first_divergence.csv` 和 `token_traces.jsonl` 用于需要进一步看解码过程时查阅，不必先读。
+5. `first_divergence.csv` 和 `token_traces.jsonl` 记录解码过程及首次分歧。
 
 数据来源：[NQ-Swap](https://huggingface.co/datasets/pminervini/NQ-Swap)、[FaithEval](https://huggingface.co/datasets/Salesforce/FaithEval-unanswerable-v1.0)。

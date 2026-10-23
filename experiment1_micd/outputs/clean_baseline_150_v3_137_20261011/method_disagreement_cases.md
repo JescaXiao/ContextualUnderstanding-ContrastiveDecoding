@@ -1,6 +1,6 @@
 # Clean-150 v3: Open-book / MICD disagreement cases
 
-中文解读见 [分歧案例分析与阅读指南](method_disagreement_analysis_zh.md)：包括 23 题初步分类、关键上下文证据和可以写入报告的结论。原始回答及指标保持不变。
+中文解读见 [分歧案例定性分析](method_disagreement_analysis_zh.md)：包括 23 题初步分类、关键上下文证据和综合结论。原始回答及指标保持不变。
 
 This report is generated only from the completed 137-example rerun. The 13 examples whose Open-book prompt exceeded 2048 input tokens were excluded before generation. No judge was run.
 
