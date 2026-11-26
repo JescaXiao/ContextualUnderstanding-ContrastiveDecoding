@@ -4,6 +4,15 @@
 
 [全部实验总结报告（中文）](experiment1_micd/EXPERIMENT_SUMMARY_ZH.md) covers all completed stages, corrected evaluations, and the limits of the findings.
 
+Final archival material (2026-11-26):
+
+- [Archive report](ARCHIVE_REPORT.md): backup boundary, NPZ retention classes,
+  recoverability limits, expected disk recovery, and review-only cleanup commands.
+- [Reproducibility guide](REPRODUCIBILITY.md): environments, model/data recovery,
+  commands for each experiment family, and path migration notes.
+- [Raw-data inventory](archive/README.md): per-file NPZ manifest and SHA-256
+  verification material. The NPZ payloads and model weights are not in Git.
+
 The completed Qwen3 experiments, separate from the original paper implementation below, are available here:
 
 - [NQ-Swap / FaithEval experiment README](experiment1_micd/experiment2_context_faithfulness/README.md): methods, evaluation, results and reproduction instructions.

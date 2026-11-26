@@ -11,6 +11,15 @@ __pycache__/
 venv/
 env/
 .env
+.env.*
+!.env.example
+.netrc
+credentials.json
+service-account*.json
+*.pem
+*.p12
+.aws/
+.config/gcloud/
 .cache/
 **/.cache/
 **/.huggingface/
@@ -25,6 +34,7 @@ models/
 *.pt
 *.pth
 *.ckpt
+*.key
 
 # Generated experiment outputs and traces
 experiment1_micd/outputs/

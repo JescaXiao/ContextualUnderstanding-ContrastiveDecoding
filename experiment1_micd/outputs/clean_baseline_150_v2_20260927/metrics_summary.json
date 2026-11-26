@@ -1,0 +1,79 @@
+{
+  "metadata": {
+    "model": "/mnt/data/xiaowenxi/models/Qwen3-8B",
+    "dataset": "NQ",
+    "sample_size": 150,
+    "manifest_sample_size": 150,
+    "selection_seed": 20260921,
+    "alpha": 1.0,
+    "top_k": 10,
+    "max_new_tokens": 64,
+    "max_input_tokens": 2048,
+    "dtype": "bfloat16",
+    "original_dtype": "bfloat16",
+    "saved_dtype": "float32",
+    "enable_thinking": false,
+    "greedy": true,
+    "temperature": 0,
+    "c_plus": "current row gold_ctx",
+    "c_minus": "first valid different question/context from full 597-row pool",
+    "judge_model": "same local Qwen3-8B checkpoint",
+    "judge_independent": false,
+    "methods": [
+      "closed_book",
+      "open_book",
+      "cad",
+      "micd"
+    ]
+  },
+  "methods": {
+    "closed_book": {
+      "samples": 150,
+      "exact_match": 12,
+      "exact_match_rate": 0.08,
+      "contains_answer": 28,
+      "contains_answer_rate": 0.18666666666666668,
+      "f1_mean": 0.2388849050460793,
+      "eos_terminated": 145,
+      "length_truncated": 5,
+      "judge_parsed": 150,
+      "judge_correct": 59
+    },
+    "open_book": {
+      "samples": 150,
+      "exact_match": 59,
+      "exact_match_rate": 0.3933333333333333,
+      "contains_answer": 101,
+      "contains_answer_rate": 0.6733333333333333,
+      "f1_mean": 0.6320945363749294,
+      "eos_terminated": 139,
+      "length_truncated": 11,
+      "judge_parsed": 150,
+      "judge_correct": 123
+    },
+    "cad": {
+      "samples": 150,
+      "exact_match": 54,
+      "exact_match_rate": 0.36,
+      "contains_answer": 93,
+      "contains_answer_rate": 0.62,
+      "f1_mean": 0.5948302205519888,
+      "eos_terminated": 133,
+      "length_truncated": 17,
+      "judge_parsed": 150,
+      "judge_correct": 114
+    },
+    "micd": {
+      "samples": 150,
+      "exact_match": 50,
+      "exact_match_rate": 0.3333333333333333,
+      "contains_answer": 100,
+      "contains_answer_rate": 0.6666666666666666,
+      "f1_mean": 0.5919275239248364,
+      "eos_terminated": 142,
+      "length_truncated": 8,
+      "judge_parsed": 150,
+      "judge_correct": 125
+    }
+  }
+}

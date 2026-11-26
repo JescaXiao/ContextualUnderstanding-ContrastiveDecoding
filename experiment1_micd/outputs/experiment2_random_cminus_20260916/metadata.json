@@ -1,0 +1,20 @@
+{
+  "dataset": "NQ",
+  "model": "/mnt/data/xiaowenxi/models/Qwen3-8B",
+  "sample_size": 100,
+  "alpha": 1.0,
+  "seed": 42,
+  "selection_seed": 2023,
+  "c_plus": "gold_ctx",
+  "c_minus": "random another valid NQ example gold_context",
+  "top_k": 10,
+  "max_new_tokens": 15,
+  "max_input_tokens": 2048,
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "temperature": 0,
+  "save_full_logits": "none",
+  "raw_full_logits_saved": false,
+  "note": "Postprocessed from completed results.jsonl; no model inference was run."
+}

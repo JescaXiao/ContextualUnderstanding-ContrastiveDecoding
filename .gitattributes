@@ -4,3 +4,9 @@ experiment1_micd/experiment2_context_faithfulness/formal/** -text
 experiment1_micd/experiment2_context_faithfulness/manifests/** -text
 experiment1_micd/experiment2_context_faithfulness/datasets/** -text
 experiment1_micd/outputs/clean_baseline_150_v3_137_20261011/** -text
+
+# Preserve generated research artifacts byte-for-byte. CSVs may use CRLF and
+# large JSONL/Markdown outputs are data products rather than reviewable source.
+archive/*.csv -text -diff
+experiment1_micd/analysis/**/*.csv -text -diff
+experiment1_micd/outputs/** -text -diff

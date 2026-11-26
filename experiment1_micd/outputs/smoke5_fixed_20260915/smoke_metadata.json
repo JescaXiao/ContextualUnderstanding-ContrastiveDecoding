@@ -1,0 +1,11 @@
+{
+  "sample_size": 5,
+  "max_new_tokens": 15,
+  "max_input_tokens": 2048,
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "sampling": "greedy_argmax",
+  "peak_memory_allocated_bytes": 16944648704,
+  "peak_memory_reserved_bytes": 17878220800,
+  "elapsed_seconds": 265.6399178504944
+}

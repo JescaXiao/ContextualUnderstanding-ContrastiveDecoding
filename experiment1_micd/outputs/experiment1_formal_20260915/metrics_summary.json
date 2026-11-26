@@ -1,0 +1,36 @@
+{
+  "dataset": "NQ",
+  "model": "/mnt/data/xiaowenxi/models/Qwen3-8B",
+  "sample_size": 300,
+  "alpha": 1.0,
+  "methods": {
+    "closed_book": {
+      "samples": 300,
+      "contains_answer": 32,
+      "contains_answer_rate": 0.10666666666666667,
+      "exact_match": 0,
+      "exact_match_rate": 0.0
+    },
+    "open_book": {
+      "samples": 300,
+      "contains_answer": 99,
+      "contains_answer_rate": 0.33,
+      "exact_match": 0,
+      "exact_match_rate": 0.0
+    },
+    "cad": {
+      "samples": 300,
+      "contains_answer": 104,
+      "contains_answer_rate": 0.3466666666666667,
+      "exact_match": 1,
+      "exact_match_rate": 0.0033333333333333335
+    },
+    "micd": {
+      "samples": 300,
+      "contains_answer": 89,
+      "contains_answer_rate": 0.2966666666666667,
+      "exact_match": 0,
+      "exact_match_rate": 0.0
+    }
+  }
+}

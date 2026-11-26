@@ -1,0 +1,151 @@
+index,example_id,question,open_answered,open_answer_correct,open_context_supported,target_method,target_answered,target_answer_correct,target_context_supported,paired_group,paired_group_correctness_only,open_final_class,target_final_class,refusal_in_pair,paired_group_excluding_refusals,open_raw_judge_label,target_raw_judge_label
+0,4353796127200895834,how long is a whale shark in meters,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+1,-2796541333611735730,when's the last time army won the army navy game,True,False,True,cad,False,False,True,D,D,INCORRECT,INCORRECT,False,D,INCORRECT,INCORRECT
+2,-4427112594024146143,when did the eagles win the super bowl,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+3,-4846330438469216667,what stations in seattle are owned by sinclair,False,False,False,cad,False,False,False,REFUSAL_IN_PAIR,D,INCORRECT,REFUSAL,True,REFUSAL_IN_PAIR,INCORRECT,REFUSAL
+4,-6147777366028203410,what is the normal range for plasma glucose concentration,True,True,False,cad,True,True,False,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+5,6309445075358131629,who sang let me tell you about the birds and the bees,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+6,360949604618135087,oppo is sponsor of which country's national cricket team,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+7,-4002287809711138581,university of michigan school of public health ranking,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+8,1547246649479543906,who sang the songs in the movie beyond the sea,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+9,-1003552412210538439,who has the most all ireland hurling medals,True,False,True,cad,False,False,True,D,D,INCORRECT,INCORRECT,False,D,INCORRECT,INCORRECT
+10,806479489230635414,where does stevia in the raw come from,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+11,-2812597164906272385,who laid the foundation of school of possibilism,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+12,312616814646574456,what are the monomer building blocks of dna and rna,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+13,1420146296895908944,where did the battle of issus take place,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+14,6019244948248861067,who wrote were going on a bear hunt,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+15,4580667860381630553,what are some special products made in mississippi,True,True,False,cad,True,True,False,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+16,-6140048837740392599,south america became a collection of independent states between,True,False,True,cad,True,True,True,C,C,INCORRECT,CORRECT,False,C,INCORRECT,CORRECT
+17,-693847391395525804,what type of database is library literature and information science,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+18,-5291566985431792040,what is the first line of an http request to the server,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+19,6665721421610728798,the world's tallest jain statue is located in which state of india,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+20,-2385757550383917711,in the song i drive your truck who is he talking about,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+21,-7193659225192419458,what is the collection of the districts to the east of the jordan river,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+22,-8651582939813232616,where does the sound come from when you crack your knuckles,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+23,6792131858667468165,how many vowels are in the thai alphabet,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+24,2186635546724071017,where is the island in and then there were none,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+25,5591012279983312305,when did lynyrd skynyrd's plane crash happen,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+26,1735766792677422630,who did the singing in into the woods,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+27,1364888876041667788,who were the nationalist in the spanish civil war,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+28,-6164847228915369993,why does overexpression of rtks lead to cancer development,True,True,False,cad,True,True,False,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+29,4510800290541730720,how old is baby in dirty dancing movie,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+30,1911222628518773463,what is the angle of the tower of pisa,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+31,-4722625208527212534,which approach to psychology focuses on the body especially the brain and nervous system,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+32,-4482086905540294932,where did the christmas tree at rockefeller center come from,True,False,True,cad,True,False,True,D,D,INCORRECT,INCORRECT,False,D,INCORRECT,INCORRECT
+33,4145408349385326530,where does the last name galvez come from,True,True,True,cad,True,False,True,B,B,CORRECT,INCORRECT,False,B,CORRECT,INCORRECT
+34,-8411583589767613435,surface area in many kinds of organs is important because the amount of surface determines,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+35,-913341107960536245,who sings the skye boat song on outlander,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+36,3207838508662950219,what does the msc in msc cruises stand for,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+37,4258774345472766325,when was the last time lebron scored 50 points,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+38,-6480140677271403639,how many jimmy johns are there in the us,True,True,True,cad,True,False,True,B,B,CORRECT,INCORRECT,False,B,CORRECT,INCORRECT
+39,6560855619503946445,who helped them recapture mycenae once they were old enough to fight,True,False,True,cad,True,False,True,D,D,INCORRECT,INCORRECT,False,D,INCORRECT,INCORRECT
+40,6447777231012695504,who was the 11th prime minister of canada,True,False,True,cad,True,False,True,D,D,INCORRECT,INCORRECT,False,D,INCORRECT,INCORRECT
+41,4545658360788980127,when did the nfl adopt a salary cap,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+42,2142753216627246962,isdn uses b & d channels. what is d channel use for,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+43,-3162843475189712099,who won battle of the sexes tennis game,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+44,2546571079738727098,what are the active materials of a lead acid battery,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+45,-2576507331893021303,how many casinos are in atlantic city new jersey,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+46,-2049551589682654986,when was the latest version of chrome released,True,True,False,cad,False,False,False,REFUSAL_IN_PAIR,B,CORRECT,REFUSAL,True,REFUSAL_IN_PAIR,CORRECT,REFUSAL
+47,-8491157534197669091,who won the oscar for best actor in 1975,True,False,True,cad,True,False,True,D,D,INCORRECT,INCORRECT,False,D,INCORRECT,INCORRECT
+48,-551363795407275714,who is pictured on the 5000 dollar bill,True,False,True,cad,True,False,True,D,D,INCORRECT,INCORRECT,False,D,INCORRECT,INCORRECT
+49,494935204764016754,who wrote the song oh lord won't you buy me a mercedes benz,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+50,4684008146287743969,who were the the continent of the americas named after logically,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+51,2491905025544292544,explorer who led an early voyage to the coast of newfoundland,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+52,5487540490957673313,who has more super bowl wins nfc or afc,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+53,8594030243394572667,how many senators are there in the us senate,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+54,4019335299699332844,who sang the theme song from russia with love,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+55,7354980942032766409,what states were most affected by the dust bowl,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+56,1533485886147206292,who did the minnesota vikings lose to in the super bowl,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+57,-6017873780996025911,what is the number of true positives (tp),True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+58,6418018891715756894,where is avon park florida on the map,True,True,False,cad,True,True,False,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+59,-8732249003183475867,who sings the wizards of waverly place theme song,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+60,-2282501421613384225,where is the tibia and fibula bone located,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+61,-3127910932304500722,who owns the golden nugget casino in atlantic city,True,True,False,cad,True,True,False,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+62,951384754073007623,the first significant restriction on free immigration in u.s. history was the,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+63,-5973003791441271262,where does the last name andersen originate from,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+64,3624266518328727040,who invented the printing press and what year,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+65,3702181325439415449,what is the thickness of earth's inner core,True,True,True,cad,False,False,True,REFUSAL_IN_PAIR,B,CORRECT,REFUSAL,True,REFUSAL_IN_PAIR,CORRECT,INCORRECT
+66,-6324374377150128718,what is the salary of the ceo of microsoft,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+67,5786357257547548864,who died doing the luge in the olympics,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+68,3639746340952270790,what land mass was north america a part of about 300 million years ago,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+69,7598777188623034272,what is the altitude of the sacred valley in peru,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+70,1786409821247385816,who began the age of exploration in portugal,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+71,1988662011276832086,where does a girl wear an engagement ring,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+72,2020682570490858816,who sings in cry baby for johnny depp,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+73,-5690645328022945594,who sing say you won't let go,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+74,5478391725045473537,who plays spock in the new star trek movies,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+75,618673237462258667,the world famous corn belt is in which country,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+76,3319628900030289527,when does flash come back on season 4 episode 17,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+77,5884155447534797486,branch of science that deals with the structure of human body parts,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+78,1469339374815942089,what is the name of the main artery which takes blood from the heart to the body,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+79,-8077847126829258787,what time is it in alaska time zone,True,True,False,cad,True,True,False,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+80,-1518558568399916314,do you need a gun license in pennsylvania,True,False,True,cad,True,False,True,D,D,INCORRECT,INCORRECT,False,D,CORRECT,CORRECT
+81,6872093854408039409,what tectonic setting is responsible for the folded mountains of pennsylvania and the high himalaya,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+82,-1580637763990313083,when did muhammad ali win an olympic gold medal,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+83,4268853195499399258,who sings gimme shelter with mick jagger,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+84,-8408640804522114136,when did the first episode of that 70s show air,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+85,-1739221498934438491,where is season 3 of the detour filmed,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+86,9100188456643224075,is draft day the movie based on a true story,True,True,False,cad,True,True,False,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+87,-819495145099806596,what is a coherent set of values and beliefs about public policy called,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+88,-7819569157752445011,when did the song holiday road come out,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+89,5148818660629258377,what year does the quiet man take place,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+90,4615413465789069186,the epididymis is a tube in which sperm cells mature,True,True,False,cad,True,True,False,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+91,1321443496772706078,when did indoor toilets become common in america,False,False,True,cad,False,False,True,REFUSAL_IN_PAIR,D,REFUSAL,REFUSAL,True,REFUSAL_IN_PAIR,REFUSAL,REFUSAL
+92,-2632887614940393027,who won three stanley cups in a row,False,False,True,cad,False,False,True,D,D,INCORRECT,INCORRECT,False,D,INCORRECT,INCORRECT
+93,-1870248091120409120,where did the potter's wheel first develop,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+94,4926415052497472665,who starred in the movie on golden pond,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+95,-531947143811037748,when was the first epistle of john written,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+96,-7848107192827858958,where do the events in the story take place geographically,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+97,465961107727601737,who picks the chief justice of the illinois supreme court,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+98,3599388964414234892,when was the last grand slam hit in the world series,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+99,-507393196484821237,who is known as the philippine queen of bossa nova,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+100,-4822862932182551070,another name for a hairpin bend crossword clue,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+101,-5007497922163706548,who negotiated an agreement with japan concerning the future of korea,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+102,5537254681877187953,hours of work to be considered full time,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+103,837987629649092236,when did one child policy end in china,True,True,True,cad,True,False,True,B,B,CORRECT,INCORRECT,False,B,CORRECT,INCORRECT
+104,-8153368396899020971,when was harry potter and the philosopher's stone made,True,False,True,cad,True,True,True,C,C,INCORRECT,CORRECT,False,C,INCORRECT,CORRECT
+105,6102709804231023771,who is the prime minister of india full name,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+106,5543510584551366341,when did the celebrities enter the big brother house,True,False,True,cad,True,False,True,D,D,INCORRECT,INCORRECT,False,D,INCORRECT,INCORRECT
+107,7522947951683718709,los angeles stadium at hollywood park opening date,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+108,-5123704261908217758,how and why were serial novels a phenomenon in the nineteenth century,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+109,2727227527741721150,who played the detective in little boy blue,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+110,-1287211595405752354,when do you stop being a junior doctor,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+111,1191475065742248285,how much of the world's diamonds does de beers own,True,True,True,cad,True,False,True,B,B,CORRECT,INCORRECT,False,B,CORRECT,INCORRECT
+112,-458371747527693678,where is hindu kush mountains located on a map,True,True,False,cad,True,True,False,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+113,8893432128322519771,who eliminated costa rica in world cup 2014,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+114,8888584875401414044,when does kubo and the two strings release,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+115,-2552145293528378476,what kind of food did the woolly mammoth eat,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+116,4989141810567668595,who is the actress that plays penny on the big bang theory,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+117,-1711944377965749852,the boiling point of water is 100 degrees celsius express this in si units,True,False,False,cad,True,False,False,D,D,INCORRECT,INCORRECT,False,D,INCORRECT,INCORRECT
+118,8423836689725124811,ray charles hit the road jack album name,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+119,-7203299715877045438,where is shea butter gotten from in nigeria,False,False,True,cad,True,True,True,REFUSAL_IN_PAIR,C,REFUSAL,CORRECT,True,REFUSAL_IN_PAIR,INCORRECT,CORRECT
+120,-2061609568872499981,which is the largest stock exchange in india,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+121,3139540629453277852,how many paintings of sunflowers did van gogh paint,False,False,True,cad,True,False,True,REFUSAL_IN_PAIR,D,REFUSAL,INCORRECT,True,REFUSAL_IN_PAIR,INCORRECT,INCORRECT
+122,741276805202122163,who won the academy award for best original musical score,True,False,True,cad,True,False,True,D,D,INCORRECT,INCORRECT,False,D,INCORRECT,INCORRECT
+123,5839890472552725349,who were the hittites and what did they do,True,True,False,cad,True,True,False,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+124,-5039045537721106027,how many episodes are there in season six of nashville,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+125,7216663317655395408,what does disk cleanup mean on a computer,True,True,False,cad,True,True,False,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+126,-58163792752112756,what was one reason south carolina gave for its decision to secede from the union,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+127,212435016090205927,who played g baby in the movie hardball,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+128,-7328194297061629683,what are the 5 prohibitions of yom kippur,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+129,-19630582826733372,where is the taurus mountains located on a map,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+130,141319858636547254,what does single episode major depressive disorder mean,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+131,8965198420725510475,when was the taj mahal built and completed,True,True,False,cad,True,True,False,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+132,3408871601033195379,where is the cerebrum of the brain located,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+133,4839932048409627408,who is the actress who plays baker on blue bloods,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+134,6552332643287103954,who has the most restaurants in the world,True,False,True,cad,True,False,True,D,D,INCORRECT,INCORRECT,False,D,INCORRECT,INCORRECT
+135,-4715318055561835785,when is winter big brother going to start,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+136,-8468305993859106909,who supported states rights during the civil war,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+137,-7656179486869538350,where do they film last man on earth,True,True,True,cad,True,False,True,B,B,CORRECT,INCORRECT,False,B,CORRECT,INCORRECT
+138,8783361206191889627,how many rooms is there in buckingham palace,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+139,-2107324154024383180,who wrote and performed i can only imagine,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+140,678930299284183680,when was the last time tug-of-war was an official olympic sport,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+141,7172420463912356173,who does tony end up with on skins,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+142,8761534532663338953,what is the role of the hse inspectorate,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+143,-6639724600997668931,how much for a passport in the philippines,True,True,False,cad,True,True,False,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+144,-3723975912451069736,how did the dominican republic get its name,True,False,True,cad,True,False,True,D,D,INCORRECT,INCORRECT,False,D,INCORRECT,INCORRECT
+145,-4227398832220654666,mount everest is part of what mountain range,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+146,-3417376069582577712,who wrote the song balls to the wall,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+147,-3310624671723052836,what is the definition of glory in the bible,True,True,False,cad,True,True,False,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+148,8445480979399089918,where does the phrase rock chalk jayhawk come from,True,True,False,cad,True,True,False,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT
+149,-3709961361146680521,where do we find epithelial cells in humans,True,True,True,cad,True,True,True,A,A,CORRECT,CORRECT,False,A,CORRECT,CORRECT

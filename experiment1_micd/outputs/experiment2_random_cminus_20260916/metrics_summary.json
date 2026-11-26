@@ -1,0 +1,43 @@
+{
+  "dataset": "NQ",
+  "sample_size": 100,
+  "alpha": 1.0,
+  "seed": 42,
+  "methods": {
+    "closed_book": {
+      "samples": 100,
+      "exact_match": 15,
+      "accuracy": 0.15
+    },
+    "open_book": {
+      "samples": 100,
+      "exact_match": 51,
+      "accuracy": 0.51
+    },
+    "cad": {
+      "samples": 100,
+      "exact_match": 52,
+      "accuracy": 0.52
+    },
+    "micd": {
+      "samples": 100,
+      "exact_match": 51,
+      "accuracy": 0.51
+    }
+  },
+  "micd_vs_open_book": {
+    "method_correct_open_wrong": 3,
+    "method_wrong_open_correct": 3,
+    "both_correct": 48,
+    "both_wrong": 46
+  },
+  "cad_vs_open_book": {
+    "method_correct_open_wrong": 4,
+    "method_wrong_open_correct": 3,
+    "both_correct": 48,
+    "both_wrong": 45
+  },
+  "unique_negative_example_ids": 89,
+  "negative_same_as_current": 0,
+  "negative_context_same_as_c_plus": 0
+}

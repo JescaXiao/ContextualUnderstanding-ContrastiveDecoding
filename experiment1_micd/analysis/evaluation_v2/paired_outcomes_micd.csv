@@ -1,0 +1,401 @@
+experiment,index,source_example_index,example_id,open_correct_v2,micd_correct_v2,outcome,open_answer,method_answer
+experiment1_fixed_cminus,0,392,-8006002028754190814,False,True,C_open_wrong_method_correct,"Under the Articles of Confederation, the **states** had the most governmental","Under the Articles of Confederation, **the states had the most governmental power"
+experiment1_fixed_cminus,1,457,8076743617384207713,True,True,A_open_correct_method_correct,"The Saudi Crown Prince, Prince Mohammad bin Salman, attended King Saud University,","Prince Mohammad bin Salman, the Saudi Crown Prince, attended King Saud University,"
+experiment1_fixed_cminus,2,398,1547060614805522730,False,False,D_open_wrong_method_wrong,The rate-limiting enzyme of the Krebs cycle is **isocit,The **rate-limiting enzyme** of the Krebs cycle is **is
+experiment1_fixed_cminus,3,327,6792131858667468165,False,False,D_open_wrong_method_wrong,The Thai alphabet has **15 vowel symbols** (Thai: สระ,The Thai alphabet has **15 vowel symbols** (Thai: สระ
+experiment1_fixed_cminus,4,584,2403376289624018951,False,False,D_open_wrong_method_wrong,"The song ""When the Going Gets Tough, the Tough Get Going"" by","""Billy Ocean - *When the Going Gets Tough (It Gets Going)*"
+experiment1_fixed_cminus,5,345,212435016090205927,True,False,B_open_correct_method_wrong,DeWayne Warren played the character G-Baby (also known as J,"In the movie *Hardball*, the character G-Baby, also known"
+experiment1_fixed_cminus,6,102,7882691903232616365,False,False,D_open_wrong_method_wrong,The term that means the study of the nature and causes of disease is **,The term that means the study of the nature and causes of disease is **
+experiment1_fixed_cminus,7,126,-1985459647494342298,False,False,D_open_wrong_method_wrong,"Based on the context provided, a typical modern-day major league team's active",A Major League Baseball (MLB) team typically has **12 pitchers
+experiment1_fixed_cminus,8,310,-531947143811037748,True,True,A_open_correct_method_correct,The First Epistle of John was probably written in Ephesus between AD,The First Epistle of John was probably written in Ephesus between AD
+experiment1_fixed_cminus,9,544,-6670763525071174086,False,False,D_open_wrong_method_wrong,The provision of reservation of seats in the legislature in India is intended to address,Reservation of seats in the legislature is provided to ensure **equal representation** and
+experiment1_fixed_cminus,10,540,3210705843619214061,False,False,D_open_wrong_method_wrong,India's rank in terms of **economic growth** is not directly provided in,"As of **2023**, **India's rank in terms of"
+experiment1_fixed_cminus,11,308,494935204764016754,False,False,D_open_wrong_method_wrong,"The song ""Oh Lord, Won't You Buy Me a Mercedes Benz""","The song **""Oh Lord, Won't You Buy Me a Mercedes-Benz"
+experiment1_fixed_cminus,12,182,-2796541333611735730,True,True,A_open_correct_method_correct,The last time the **Army** won the **Army-Navy Game**,"As of **2024**, the **last time Army won the"
+experiment1_fixed_cminus,13,238,-6140048837740392599,False,False,D_open_wrong_method_wrong,South America became a collection of independent states between **the early 19,South America became a collection of independent states between **the early 18
+experiment1_fixed_cminus,14,180,-1870248091120409120,True,False,B_open_correct_method_wrong,"The potter's wheel first developed in the Near East, around 4","The potter's wheel first developed in the **Near East**, around **"
+experiment1_fixed_cminus,15,17,-2812597164906272385,True,False,B_open_correct_method_wrong,The foundation of the school of possibilism was laid by **Strabo,The foundation of the **possibilism** school in cultural geography was laid
+experiment1_fixed_cminus,16,215,806479489230635414,False,False,D_open_wrong_method_wrong,Stevia in the raw comes from the leaves of the plant species *,Stevia in the raw comes from the leaves of the plant species **
+experiment1_fixed_cminus,17,371,-551363795407275714,False,False,D_open_wrong_method_wrong,The 5000 dollar bill is not currently in circulation in the,"As of now, there is **no official 5000 dollar"
+experiment1_fixed_cminus,18,71,5478391725045473537,True,True,A_open_correct_method_correct,Zachary John Quinto plays Spock in the new Star Trek movies,Zachary John Quinto plays Spock in the new Star Trek movies
+experiment1_fixed_cminus,19,129,57534108542742158,True,True,A_open_correct_method_correct,"The NFL games in London are played at Wembley Stadium. Initially,","NFL games in London are primarily played at **Wembley Stadium**, which"
+experiment1_fixed_cminus,20,39,4019335299699332844,True,False,B_open_correct_method_wrong,The theme song from *Russia with Love* was sung by Matt Monro,The theme song from *Russia with Love* (which is part of the
+experiment1_fixed_cminus,21,204,-9044027905927172037,False,False,D_open_wrong_method_wrong,"Based on the context provided, there are **two** main books featuring Winn",There are **two** main books featuring Winnie the Pooh:
+experiment1_fixed_cminus,22,158,-6480140677271403639,False,False,D_open_wrong_method_wrong,"As of the information provided, Jimmy John's has more than 2,","As of 2014, Jimmy John's had more than"
+experiment1_fixed_cminus,23,491,2401915830495655749,False,True,C_open_wrong_method_correct,"Based on the context provided, in 2015, **1","As of 2015, **13.5%**"
+experiment1_fixed_cminus,24,595,-3028443905799016518,False,False,D_open_wrong_method_wrong,The passage does not explicitly state how many times the Golden State Warriors have been,"As of the **2024 NBA season**, the **Golden State"
+experiment1_fixed_cminus,25,587,6418018891715756894,False,False,D_open_wrong_method_wrong,"Avon Park, Florida, is located in northwestern Highlands County. On","Avon Park, Florida, is located in **northwestern Highlands County**"
+experiment1_fixed_cminus,26,349,7687115121611301468,False,False,D_open_wrong_method_wrong,The Rajya Sabha members are indirectly elected by the state legislators of Assam,"In the Indian Parliament, the **Rajya Sabha** (Council of"
+experiment1_fixed_cminus,27,514,7021100033340324960,False,False,D_open_wrong_method_wrong,A Pat O'Brien Hurricane is a sweet alcoholic drink that typically contains the following,A **Pat O'Brien's Hurricane** is a sweet and colorful cocktail that
+experiment1_fixed_cminus,28,67,-1317942101497986450,False,False,D_open_wrong_method_wrong,Season 8 of *Game of Thrones* premiered on **April 1,Season 8 of *Game of Thrones* premiered on **July 1
+experiment1_fixed_cminus,29,77,-1425049791898563664,False,False,D_open_wrong_method_wrong,"The line ""I will not go quietly into that good night"" is from","""I will not go quietly into that good night"" is a line from the"
+experiment1_fixed_cminus,30,550,-5701095019889675000,False,False,D_open_wrong_method_wrong,"The song ""Just Dropped In (To See What Condition My Condition Was","""What Condition My Condition Is In"" was originally recorded by **Teddy Hill"
+experiment1_fixed_cminus,31,472,-3685348946876214102,True,True,A_open_correct_method_correct,The lead singer of Depeche Mode is David Gahan.,The lead singer of Depeche Mode is David Gahan. He has
+experiment1_fixed_cminus,32,510,6102709804231023771,False,False,D_open_wrong_method_wrong,The full name of the Prime Minister of India is Narendra Damodardas,Full name of the Prime Minister of India is **Narendra Damodard
+experiment1_fixed_cminus,33,31,-5491608596844802544,False,False,D_open_wrong_method_wrong,The United Kingdom declared war on France in 1803 primarily due,Britain declared war on France in 1803 primarily due to **
+experiment1_fixed_cminus,34,125,-5039045537721106027,True,True,A_open_correct_method_correct,There are 16 episodes in season six of *Nashville*.,Season six of *Nashville* consists of **16 episodes**
+experiment1_fixed_cminus,35,242,1733376160582221624,False,False,D_open_wrong_method_wrong,"The last year the Eagles went to the Super Bowl, based on the context",The last year the Eagles went to the Super Bowl was **201
+experiment1_fixed_cminus,36,109,5695822721888688847,False,False,D_open_wrong_method_wrong,The Forbidden City was ordered to be built by the Yongle Emperor. He,The Yongle Emperor ordered the Forbidden City to be built. He made Beijing
+experiment1_fixed_cminus,37,75,2129315990503064870,False,False,D_open_wrong_method_wrong,"The Ouija board game came out on July 1, 1","The Ouija board game came out on **July 1,"
+experiment1_fixed_cminus,38,70,5639549384591145661,False,False,D_open_wrong_method_wrong,The end of the 2017 NFL season was on **February,The end of the 2017 NFL season was on **February
+experiment1_fixed_cminus,39,143,6419695748325791865,False,False,D_open_wrong_method_wrong,"In the *Alvin and the Chipmunks* film series, **","In the *Alvin and the Chipmunks* film series, **"
+experiment1_fixed_cminus,40,397,2142753216627246962,True,False,B_open_correct_method_wrong,The D channel in ISDN is used to carry **control and signaling information,"In ISDN (Integrated Services Digital Network), the **D channel** is"
+experiment1_fixed_cminus,41,573,3702181325439415449,False,False,D_open_wrong_method_wrong,The text provided does not explicitly state the thickness of the Earth's inner core,"The Earth's inner core has a radius of about **1,22"
+experiment1_fixed_cminus,42,208,8888584875401414044,False,False,D_open_wrong_method_wrong,"""Kubo and the Two Strings"" was released on August 19",*Kubo and the Two Strings* was released on **August 19
+experiment1_fixed_cminus,43,186,5884155447534797486,False,False,D_open_wrong_method_wrong,The branch of science that deals with the structure of human body parts is **,The branch of science that deals with the structure of the human body parts is
+experiment1_fixed_cminus,44,545,1547246649479543906,True,False,B_open_correct_method_wrong,Kevin Spacey sang the songs in the movie *Beyond the Sea*. He,"In the movie *Beyond the Sea*, the songs were sung by **Kevin"
+experiment1_fixed_cminus,45,216,3912284475003722742,False,False,D_open_wrong_method_wrong,"In *Ratatouille*, the voice of the little chef, Skinner","In *Ratatouille*, the voice of **Skinner**, the"
+experiment1_fixed_cminus,46,297,5900977074377897432,False,False,D_open_wrong_method_wrong,"The most recent technological change to the U.S. economy, as described in","The most recent technological change to the U.S. economy, as described in"
+experiment1_fixed_cminus,47,276,312616814646574456,True,True,A_open_correct_method_correct,The monomer building blocks of DNA and RNA are **nucleotides,The monomer building blocks of DNA and RNA are **nucleotides
+experiment1_fixed_cminus,48,121,8525164515994325329,False,False,D_open_wrong_method_wrong,The designer in *The Devil Wears Prada* is **Valent,"In the movie *The Devil Wears Prada*, the designer is **"
+experiment1_fixed_cminus,49,57,-8411583589767613435,False,False,D_open_wrong_method_wrong,Surface area in many kinds of organs is important because the amount of surface determines,Surface area in many kinds of organs is important because the amount of surface determines
+experiment1_fixed_cminus,50,383,2247250807557083996,False,False,D_open_wrong_method_wrong,"The passage in 1 John 5:7-8, known as",The disputed passage in **1 John 5:7-8** (
+experiment1_fixed_cminus,51,486,-6317843198214421041,False,False,D_open_wrong_method_wrong,The winner of the **Women's Royal Rumble Match** at **W,"As of the **2025 Women's Royal Rumble Match**,"
+experiment1_fixed_cminus,52,157,360949604618135087,True,True,A_open_correct_method_correct,Oppo is the sponsor of India's national cricket team.,Oppo is the sponsor of India's national cricket team.
+experiment1_fixed_cminus,53,301,3639746340952270790,False,False,D_open_wrong_method_wrong,"About 300 million years ago, North America was part of the","About 300 million years ago, during the late Paleozoic"
+experiment1_fixed_cminus,54,89,3394342679382237403,False,False,D_open_wrong_method_wrong,The last name **Taylor** originated in the **British Isles** and has,The last name **Taylor** originated in **France** as a **Norm
+experiment1_fixed_cminus,55,516,1059245342091045794,False,False,D_open_wrong_method_wrong,The invention of the chip in debit cards is not directly attributed to a single,"Debit cards, which are a type of chip card, evolved from the"
+experiment1_fixed_cminus,56,415,-7819569157752445011,True,True,A_open_correct_method_correct,"The song ""Holiday Road"" came out in 1983.","""Holiday Road"" came out in **1983**. It"
+experiment1_fixed_cminus,57,321,4353796127200895834,True,False,B_open_correct_method_wrong,The average size of an adult whale shark is about 9.7 meters,A mature whale shark can grow up to about **12.65
+experiment1_fixed_cminus,58,282,2491905025544292544,False,True,C_open_wrong_method_correct,The explorer who led an early voyage to the coast of Newfoundland was **Jac,Jacques Cartier is the explorer who led an early voyage to the coast
+experiment1_fixed_cminus,59,326,1533485886147206292,False,False,D_open_wrong_method_wrong,The Minnesota Vikings have never won a Super Bowl. They have lost in the,"To date, the **Minnesota Vikings have never won a Super Bowl**."
+experiment1_fixed_cminus,60,290,-4715318055561835785,False,False,D_open_wrong_method_wrong,"Winter Big Brother, also known as Big Brother: Celebrity Edition, is set","Winter Big Brother, also known as Big Brother: Celebrity Edition, is set"
+experiment1_fixed_cminus,61,138,6563592320308552203,False,False,D_open_wrong_method_wrong,The wavelength of X-rays ranges from 0.01 to 1,The wavelength of X-rays ranges from **0.01 to 1
+experiment1_fixed_cminus,62,163,-1518558568399916314,False,True,C_open_wrong_method_correct,"In Pennsylvania, a gun license is required for certain activities. Specifically, a","In **Pennsylvania**, you **do not need a gun license** to"
+experiment1_fixed_cminus,63,449,6447777231012695504,False,False,D_open_wrong_method_wrong,The 11th Prime Minister of Canada was **John Abbott**.,Lester Bowles Pearson was the **11th Prime Minister of Canada
+experiment1_fixed_cminus,64,79,353421942758169811,False,False,D_open_wrong_method_wrong,The Zebras in *Peppa Pig* are a family consisting of,"In *Peppa Pig*, the **Zebras** are a family"
+experiment1_fixed_cminus,65,365,1172792682698457582,False,False,D_open_wrong_method_wrong,"Based on the information provided in the table, the tree for Rockefeller Center was","Rockefeller Center's Christmas tree has had several original locations over the years,"
+experiment1_fixed_cminus,66,232,1904684183043481574,False,False,D_open_wrong_method_wrong,"The Eagles played in the Super Bowl on **February 6, 2",Philadelphia Eagles played in **Super Bowl XXXIX** on **February 6
+experiment1_fixed_cminus,67,148,-2615988099636476869,False,False,D_open_wrong_method_wrong,"After the president, the succession order is as follows:","If the President of the United States dies, resigns, or is removed"
+experiment1_fixed_cminus,68,522,1786409821247385816,True,True,A_open_correct_method_correct,The age of exploration in Portugal began under **Afonso IV of Portugal,King **Afonso IV of Portugal** began the age of exploration in
+experiment1_fixed_cminus,69,355,-8408640804522114136,False,False,D_open_wrong_method_wrong,The first episode of *That '70s Show* aired on August,The first episode of *That '70s Show* aired on **
+experiment1_fixed_cminus,70,120,837987629649092236,False,False,D_open_wrong_method_wrong,"The One Child Policy in China ended on **January 1, 2","China's One Child Policy officially ended on **January 1, 2"
+experiment1_fixed_cminus,71,21,6309445075358131629,False,False,D_open_wrong_method_wrong,"The song ""Let Me Tell You About the Birds and the Bees""","The song ""Let Me Tell You About the Birds and the Bees"""
+experiment1_fixed_cminus,72,280,-6933377434468493740,False,False,D_open_wrong_method_wrong,The film *I Don't Feel at Home in This World Anymore,"""I Don't Feel at Home in This World Anymore"" was written"
+experiment1_fixed_cminus,73,183,1012541351190124000,False,False,D_open_wrong_method_wrong,"The new touchback rule in the NFL, introduced on March 23","Starting in the **2016 NFL season**, the NFL implemented a"
+experiment1_fixed_cminus,74,1,8594030243394572667,True,True,A_open_correct_method_correct,There are 100 senators in the U.S. Senate.,There are **100 senators** in the U.S. Senate.
+experiment1_fixed_cminus,75,288,6825646691617297520,True,True,A_open_correct_method_correct,The complete collection of DNA and genes is called the **genome**.,The complete collection of DNA and genes in an organism is called the **genome
+experiment1_fixed_cminus,76,146,-3600432421032150277,True,True,A_open_correct_method_correct,"At the end of *King Lear*, **Albany** lives.","At the end of *King Lear*, **Albany** lives."
+experiment1_fixed_cminus,77,205,-9040998025357365895,False,False,D_open_wrong_method_wrong,Drivers who get to race in the Daytona Clash are those who meet specific criteria,Drivers who qualify for the **2018 Daytona Clash** are those
+experiment1_fixed_cminus,78,173,-5819004748085766639,True,True,A_open_correct_method_correct,There are 26 episodes in Adventure Time season 1.,Adventure Time season 1 has **26 episodes**.
+experiment1_fixed_cminus,79,257,-6164847228915369993,False,False,D_open_wrong_method_wrong,Overexpression of receptor tyrosine kinases (RTKs) can,Overexpression of Receptor Tyrosine Kinases (RTKs)
+experiment1_fixed_cminus,80,444,-7848107192827858958,False,False,D_open_wrong_method_wrong,The events in the story of the Book of Esther take place in **Pers,"To answer the question **""Where do the events in the story take place"
+experiment1_fixed_cminus,81,96,2186635546724071017,False,False,D_open_wrong_method_wrong,"In *And Then There Were None*, the island is located off the Devon","In *And Then There Were None* by Agatha Christie, the island"
+experiment1_fixed_cminus,82,434,8753987902863757141,True,False,B_open_correct_method_wrong,The revolution period of Venus is 224.7 Earth days.,Venus has a **revolution period** (or orbital period) of **
+experiment1_fixed_cminus,83,501,4615413465789069186,True,True,A_open_correct_method_correct,"Yes, the epididymis is a tube in which sperm cells mature","Yes, that's correct. The **epididymis** is"
+experiment1_fixed_cminus,84,438,-5904934687784134086,False,False,D_open_wrong_method_wrong,The power to approve or veto legislation is held by the **President** of,"According to the Constitution, the **President** has the power to **approve"
+experiment1_fixed_cminus,85,90,5328438809332726480,False,False,D_open_wrong_method_wrong,"""War for the Planet of the Apes"" premiered in New York City","""War for the Planet of the Apes"" premiered in New York City"
+experiment1_fixed_cminus,86,409,7172420463912356173,True,True,A_open_correct_method_correct,"Based on the context provided, Tony ends up with Michelle. The passage states","On *Skins*, **Tony** ends up with **Michelle**."
+experiment1_fixed_cminus,87,373,-3417376069582577712,False,False,D_open_wrong_method_wrong,"The song ""Balls to the Wall"" was written by Udo Dir","""The song **'Balls to the Wall'** was written by **"
+experiment1_fixed_cminus,88,333,2567803341516865697,False,False,D_open_wrong_method_wrong,They started assigning Social Security numbers at birth **after the Tax Reform Act of,They started assigning Social Security numbers at birth **after the Tax Reform Act of
+experiment1_fixed_cminus,89,437,-2061609568872499981,False,False,D_open_wrong_method_wrong,The largest stock exchange in India is the National Stock Exchange of India Limited (,The largest stock exchange in India is the **National Stock Exchange of India Limited
+experiment1_fixed_cminus,90,569,5786357257547548864,True,True,A_open_correct_method_correct,Nodar Kumaritashvili died doing the luge during the,Nodar Kumaritashvili died during a training run for the
+experiment1_fixed_cminus,91,160,979125442976838000,False,False,D_open_wrong_method_wrong,"The real name of Saudi Arabia, as given in the context, is **","The official name of Saudi Arabia, as given in the text, is **"
+experiment1_fixed_cminus,92,394,2435796066046322163,True,False,B_open_correct_method_wrong,"The city of Oslo, Norway donates a Christmas tree to Trafal","each year, a Christmas tree is donated to Trafalgar Square by"
+experiment1_fixed_cminus,93,169,3624266518328727040,True,True,A_open_correct_method_correct,"Johannes Gutenberg invented the printing press, and he developed it around the",Johannes Gutenberg invented the printing press. He developed the system around the
+experiment1_fixed_cminus,94,59,-6324374377150128718,False,False,D_open_wrong_method_wrong,"The salary of the CEO of Microsoft, Satya Nadella, was $","As of 2018, the salary of the CEO of Microsoft"
+experiment1_fixed_cminus,95,494,3437580462180422030,True,True,A_open_correct_method_correct,The input that tells the computer which task to execute is **source code**,The input that tells the computer which task to execute is **source code**
+experiment1_fixed_cminus,96,34,4258647591080003263,False,False,D_open_wrong_method_wrong,"In *The Lion King*, Zazu is a **red-billed horn","In *The Lion King*, Zazu is a **red-billed horn"
+experiment1_fixed_cminus,97,248,-8732249003183475867,False,False,D_open_wrong_method_wrong,"The theme song ""Everything Is Not What It Seems"" from *Wizards","The theme song for *Wizards of Waverly Place*, titled **"
+experiment1_fixed_cminus,98,456,3864930130255054488,False,False,D_open_wrong_method_wrong,"The song ""Can't Help Falling in Love"" was written by Hugo Per","""Can't Help Falling in Love"" was written by **Hugo Per"
+experiment1_fixed_cminus,99,244,6147480559877930832,True,True,A_open_correct_method_correct,The money in South Korea is called the **won**. It is also,The money in South Korea is called the **won**. It is officially
+experiment1_fixed_cminus,100,250,-3596243774806301994,False,False,D_open_wrong_method_wrong,Anna Murphy is known for her role as Tara / Ghost of Christmas Past in,Anna Murphy played the role of **Tara / Ghost of Christmas Past**
+experiment1_fixed_cminus,101,38,-693847391395525804,True,True,A_open_correct_method_correct,Library Literature and Information Science is a **bibliographic database**. It,"""Library Literature and Information Science"" is a **bibliographic database**"
+experiment1_fixed_cminus,102,521,465961107727601737,True,True,A_open_correct_method_correct,The chief justice of the Illinois Supreme Court is elected by the court from its,The chief justice of the Illinois Supreme Court is **elected by the court
+experiment1_fixed_cminus,103,296,-7569155561607180003,False,False,D_open_wrong_method_wrong,"The last significant earthquake in New Zealand, as of the most recent data,","As of **October 2024**, the **last significant earthquake"
+experiment1_fixed_cminus,104,198,-7675585242740496397,False,False,D_open_wrong_method_wrong,Ibuprofen became available over the counter (OTC) in the,Ibuprofen became available over the counter (OTC) in the
+experiment1_fixed_cminus,105,451,1834961239491311230,True,True,A_open_correct_method_correct,"Today, the Panama Canal is owned and operated by the **Panamanian","Today, the Panama Canal is **owned and operated by the government of Panama"
+experiment1_fixed_cminus,106,589,6598465593542733817,True,True,A_open_correct_method_correct,"Based on the data provided in the table, **Lake Superior** is the",The largest Great Lake in North America is **Lake Superior**.
+experiment1_fixed_cminus,107,14,-873107511766305306,True,True,A_open_correct_method_correct,"Zero was first used in mathematical operations in the 7th century, as","Zero was first used in mathematical operations in the **7th century**, as"
+experiment1_fixed_cminus,108,219,1191475065742248285,False,False,D_open_wrong_method_wrong,"Based on the context provided, De Beers no longer owns a majority of","As of 2013, De Beers held a **3"
+experiment1_fixed_cminus,109,441,6521877788261380307,True,True,A_open_correct_method_correct,The first Prime Minister of France was Michel Debré.,The first Prime Minister of France was **Michel Debré**.
+experiment1_fixed_cminus,110,305,4510800290541730720,True,True,A_open_correct_method_correct,"In the *Dirty Dancing* movie, Baby is **17 years old","In the *Dirty Dancing* movie, Baby Houseman is **17"
+experiment1_fixed_cminus,111,300,1420146296895908944,True,False,B_open_correct_method_wrong,"The Battle of Issus took place in southern Anatolia, near the mouth",The Battle of Issus took place near the mouth of the Pinarus
+experiment1_fixed_cminus,112,340,-2385757550383917711,False,False,D_open_wrong_method_wrong,"In the song ""I Drive Your Truck,"" the narrator is talking about his","In the song *""I Drive Your Truck,""* the narrator is talking about"
+experiment1_fixed_cminus,113,590,7926898160122122610,False,False,D_open_wrong_method_wrong,The provided information does not specify the exact time it took for Voyager 1,Voyager 1 did not reach Pluto. It flew by Jupiter and
+experiment1_fixed_cminus,114,179,-6147777366028203410,False,False,D_open_wrong_method_wrong,"The normal range for plasma glucose concentration, when tested while fasting, is between",The **normal range for plasma glucose concentration** (measured while fasting)
+experiment1_fixed_cminus,115,440,-5485083764516112660,True,True,A_open_correct_method_correct,"No, *High School Musical 3: Senior Year* is not a","Yes, **High School Musical 3: Senior Year** is considered a"
+experiment1_fixed_cminus,116,581,-3127910932304500722,False,True,C_open_wrong_method_correct,"As of the information provided, the Golden Nugget Atlantic City is owned by","As of the information provided, Landry's, Inc. owns the Golden"
+experiment1_fixed_cminus,117,99,8251044183838767734,True,True,A_open_correct_method_correct,They put up the Rockefeller Center Christmas Tree in mid November.,They put up the Rockefeller Center Christmas Tree in **mid November**. The
+experiment1_fixed_cminus,118,50,-1580637763990313083,False,True,C_open_wrong_method_correct,Muhammad Ali won an Olympic gold medal in the light heavyweight division at the,Muhammad Ali won an Olympic gold medal at the **1960
+experiment1_fixed_cminus,119,433,6019244948248861067,False,True,C_open_wrong_method_correct,"""WE'RE GOING ON A BEAR HUNT"" was written",*We're Going on a Bear Hunt* was written by **Michael Rosen
+experiment1_fixed_cminus,120,35,6009212502620981150,True,False,B_open_correct_method_wrong,"The biggest NFL stadium in the United States is **MetLife Stadium**, located","Currently, **AT&T Stadium**, located in **Arlington, Texas"
+experiment1_fixed_cminus,121,336,-8468305993859106909,False,False,D_open_wrong_method_wrong,"During the Civil War, **Southern states** and their leaders, particularly those","During the Civil War, **Southern nationalism** or the ""Cause"" was"
+experiment1_fixed_cminus,122,137,-8650219331660850947,True,True,A_open_correct_method_correct,"Yes, the guys from Florida Georgia Line are married. ","Yes, both members of **Florida Georgia Line** — **Tyler Hubbard**"
+experiment1_fixed_cminus,123,91,-7223601253318877532,False,True,C_open_wrong_method_correct,The first time LeBron James went to the NBA Finals was in **20,LeBron James first went to the NBA Finals in **2007
+experiment1_fixed_cminus,124,141,-8036273344877520260,True,False,B_open_correct_method_wrong,The word that means the separation of church and state is **separationism,"The word that means the separation of church and state is **""separation"
+experiment1_fixed_cminus,125,106,-4846330438469216667,False,True,C_open_wrong_method_correct,"Based on the data provided, the **KOMO - TV** station","In Seattle, **KOMO-TV (channel 4)** is owned"
+experiment1_fixed_cminus,126,362,-1996951438961136762,False,False,D_open_wrong_method_wrong,"The architectural elements forming rib vaults, such as those found in Wells Cathedral","Rib vaults are a key feature of Gothic architecture, and they are formed"
+experiment1_fixed_cminus,127,307,-3803615232264819992,False,False,D_open_wrong_method_wrong,"During the Great Depression in the 1930s, the U","During the Great Depression in the 1930s, the U"
+experiment1_fixed_cminus,128,570,3726618328020262231,False,False,D_open_wrong_method_wrong,The outcome of the famous 1954 case *Brown v.,The landmark **Brown v. Board of Education of Topeka** (
+experiment1_fixed_cminus,129,525,-6042961626812330221,False,False,D_open_wrong_method_wrong,"To remove the defect of vision caused by presbyopia, the most common","To remove or manage the defect of vision caused by **presbyopia**,"
+experiment1_fixed_cminus,130,150,-1532176139689397674,False,False,D_open_wrong_method_wrong,The width of the Mississippi River in the Lower Mississippi portion exceeds 1 mile,The width of the Mississippi River in the Lower Mississippi portion exceeds 1 mile
+experiment1_fixed_cminus,131,24,6230352510064329328,False,False,D_open_wrong_method_wrong,"The first time the term ""Internet"" was used as the name of the","The first time the term ""Internet"" was used in its modern sense as"
+experiment1_fixed_cminus,132,194,-947899001492255867,True,True,A_open_correct_method_correct,The first British team to win the European Cup was Celtic. They achieved this,The first British team to win the European Cup was **Celtic**
+experiment1_fixed_cminus,133,463,-720512252272678238,False,False,D_open_wrong_method_wrong,"The movie *The Post* began filming on May 30,","""The Post"" began principal photography on **May 30, 2"
+experiment1_fixed_cminus,134,189,1070572237499172286,True,False,B_open_correct_method_wrong,"The song ""After You've Gone"" was written by Turner Layton,","""**After You've Gone**"" was written by **Turner Lay"
+experiment1_fixed_cminus,135,519,4258774345472766325,False,False,D_open_wrong_method_wrong,The last time LeBron James scored 50 points was on **November,LeBron James last scored **50 points** on **November 3
+experiment1_fixed_cminus,136,489,1469339374815942089,False,False,D_open_wrong_method_wrong,The main artery that takes blood from the heart to the body is the **,The main artery that takes blood from the heart to the body is the **
+experiment1_fixed_cminus,137,359,7078422108284431587,True,True,A_open_correct_method_correct,"Based on the table provided, the Spice Girls are the biggest selling female group","According to sales figures provided in the table, **Spice Girls** are"
+experiment1_fixed_cminus,138,302,-1344850267781439277,False,False,D_open_wrong_method_wrong,The ninth and final season of *Adventure Time* premiered on **April,"As of 2024, there are no new episodes of *"
+experiment1_fixed_cminus,139,170,-4596109823642374278,True,True,A_open_correct_method_correct,"Yes, **Columbia Presbyterian Hospital** is the same as **New York","Yes, **Columbia Presbyterian Hospital** is the same as **New York"
+experiment1_fixed_cminus,140,358,-4427112594024146143,True,False,B_open_correct_method_wrong,The Philadelphia Eagles won the Super Bowl in **2017 (Super,"Philadelphia Eagles won **Super Bowl LII** on **February 4,"
+experiment1_fixed_cminus,141,128,-864239359964960011,False,False,D_open_wrong_method_wrong,"The limit of resolution of the human eye, based on the context provided,","The **limit of resolution of the human eye**, based on the angular size"
+experiment1_fixed_cminus,142,337,-8651582939813232616,False,False,D_open_wrong_method_wrong,The sound that comes from cracking your knuckles is caused by carbon dioxide cav,The sound that comes from cracking your knuckles is caused by **carbon dioxide
+experiment1_fixed_cminus,143,348,-1608179127534867277,False,False,D_open_wrong_method_wrong,"The World Chess Tournament 2017, known as the Chess World",The 2017 Chess World Cup was held in Tbilisi
+experiment1_fixed_cminus,144,62,-4042391161693864280,False,False,D_open_wrong_method_wrong,"The author of the hymn ""Great Is Thy Faithfulness"" is Thomas","The author of the hymn **""Great Is Thy Faithfulness""**"
+experiment1_fixed_cminus,145,353,8425722572012517003,False,False,D_open_wrong_method_wrong,The TV series *Death in Paradise* is filmed on the French Caribbean island,*Death in Paradise* is filmed on the French Caribbean island of **Gu
+experiment1_fixed_cminus,146,512,-576490417021141590,False,False,D_open_wrong_method_wrong,*God of War: Ghost of Sparta* takes place in **anc,*God of War: Ghost of Sparta* takes place in **anc
+experiment1_fixed_cminus,147,176,-2576507331893021303,True,True,A_open_correct_method_correct,"New Jersey currently has seven casinos, all of which are located in Atlantic City","New Jersey currently has seven casinos, all of which are located in Atlantic City"
+experiment1_fixed_cminus,148,299,9072437082895561605,True,True,A_open_correct_method_correct,Frederik Barth has suggested that the system of social stratification in Pakistan,Frederik Barth has suggested that the system of social stratification in Pakistan
+experiment1_fixed_cminus,149,387,95888218441734902,False,False,D_open_wrong_method_wrong,"In the film *Battle of the Sexes*, Jack Kramer is played by","In the film *Battle of the Sexes*, Jack Kramer is played by"
+experiment1_fixed_cminus,150,262,-3162843475189712099,True,True,A_open_correct_method_correct,Billie Jean King won the Battle of the Sexes tennis game.,Billie Jean King won the Battle of the Sexes tennis match. She
+experiment1_fixed_cminus,151,452,-535648230475805474,False,False,D_open_wrong_method_wrong,A simple gear train is used in the **differential** of an automobile,"A **simple gear train** is used in many real-life applications, but"
+experiment1_fixed_cminus,152,142,-3867298580313722493,True,True,A_open_correct_method_correct,Ric Flair returned to WCW in February 1993,Ric Flair returned to WCW in February 1993 as
+experiment1_fixed_cminus,153,144,-7441664959761486909,False,False,D_open_wrong_method_wrong,The first cell phone call was made in New York City. Martin Cooper made,"The first mobile telephone call was made on **April 3, 1"
+experiment1_fixed_cminus,154,20,5537254681877187953,False,True,C_open_wrong_method_correct,The number of hours of work to be considered full time is generally determined by,"Typically, **35 to 40 hours per week** are"
+experiment1_fixed_cminus,155,112,618673237462258667,True,True,A_open_correct_method_correct,The Corn Belt is in the United States.,The Corn Belt is in the United States.
+experiment1_fixed_cminus,156,265,-7675299797121221951,False,False,D_open_wrong_method_wrong,The result of the War of 1812 between Great Britain and,The result of the War of 1812 was **two centuries
+experiment1_fixed_cminus,157,107,-8311261765349453370,True,True,A_open_correct_method_correct,The smoking ban in public places started in **1995** when,Public smoking bans in the United States began in **1995**
+experiment1_fixed_cminus,158,184,2326758035558088175,False,False,D_open_wrong_method_wrong,To have a bias means to have a prejudice in favor of or against something,To have a bias means to hold a prejudice in favor of or against a
+experiment1_fixed_cminus,159,520,-7328194297061629683,False,False,D_open_wrong_method_wrong,"The five prohibitions of Yom Kippur, as listed in the","On **Yom Kippur**, the holiest day of the Jewish"
+experiment1_fixed_cminus,160,78,-6638858301927955236,False,True,C_open_wrong_method_correct,"Based on the context provided, the winner of America's Next Top Model Cycle","Jourdan Miller from Bend, Oregon won **America's Next Top Model"
+experiment1_fixed_cminus,161,80,8761534532663338953,False,False,D_open_wrong_method_wrong,The role of the Health and Safety Executive (HSE) Inspectorate is,The Health and Safety Executive (HSE) Inspectorate is responsible for **
+experiment1_fixed_cminus,162,549,951384754073007623,False,False,D_open_wrong_method_wrong,the first significant restriction on free immigration in U.S. history was the **,the first significant restriction on free immigration in U.S. history was the **
+experiment1_fixed_cminus,163,44,-1739221498934438491,True,True,A_open_correct_method_correct,Season 3 of *The Detour* is filmed in Alaska.,Season 3 of *The Detour* is filmed in **Alaska
+experiment1_fixed_cminus,164,41,5267267408295554461,True,True,A_open_correct_method_correct,This case of product tampering occurred in the Chicago metropolitan area.,This case of product tampering occurred in the Chicago metropolitan area.
+experiment1_fixed_cminus,165,404,-5690645328022945594,False,False,D_open_wrong_method_wrong,"The song ""Say You Won't Let Go"" is sung by British singer","""Say You Won't Let Go"" is sung by British singer and songwriter"
+experiment1_fixed_cminus,166,119,-458371747527693678,False,False,D_open_wrong_method_wrong,The Hindu Kush mountains are located near the Afghan-Pakistan border on a map,The Hindu Kush mountains are located on a map near the Afghan-Pakistan border
+experiment1_fixed_cminus,167,558,8423836689725124811,False,False,D_open_wrong_method_wrong,"The album name for Ray Charles's ""Hit the Road Jack"" is **","""Hit the Road Jack"" is a single by Ray Charles from the album"
+experiment1_fixed_cminus,168,552,-4149743943446114336,False,True,C_open_wrong_method_correct,The creature in *Jeepers Creepers 3* was played,"Jonathan Breck played the creature, the Creeper, in *Jeep"
+experiment1_fixed_cminus,169,114,4684008146287743969,True,True,A_open_correct_method_correct,The continent of the Americas was named after **Amerigo Vespucci,The continent of the Americas was named after **Amerigo Vespucci
+experiment1_fixed_cminus,170,475,-443161487340218392,False,False,D_open_wrong_method_wrong,"In **Season 2** of *The X-Files*, **S","In **Season 2** of *The X-Files*, **D"
+experiment1_fixed_cminus,171,63,7598777188623034272,False,False,D_open_wrong_method_wrong,The Sacred Valley in Peru has elevations along the Urubamba River ranging,"The Sacred Valley, located in the Peruvian Andes, has varying alt"
+experiment1_fixed_cminus,172,524,1911222628518773463,False,False,D_open_wrong_method_wrong,The angle of the Tower of Pisa is approximately **3.99,"As of its current lean, the **angle of the Leaning Tower of"
+experiment1_fixed_cminus,173,153,-7779074658565223924,False,False,D_open_wrong_method_wrong,The Tam-Tams in Montreal typically start around 10:30,Tam-Tams in Montreal typically start around **10:30 am
+experiment1_fixed_cminus,174,458,1735766792677422630,True,True,A_open_correct_method_correct,"The singing in *Into the Woods* was performed by the cast, with","In *Into the Woods*, the singing was performed by the cast, with"
+experiment1_fixed_cminus,175,117,5148818660629258377,False,False,D_open_wrong_method_wrong,The film *The Quiet Man* takes place in the 192,*The Quiet Man* takes place in the **1920s
+experiment1_fixed_cminus,176,465,3207838508662950219,True,False,B_open_correct_method_wrong,The MSC in MSC Cruises stands for **Mediterranean Shipping Company,"The ""MSC"" in **MSC Cruises** stands for **Medit"
+experiment1_fixed_cminus,177,585,-1177164544786365294,False,False,D_open_wrong_method_wrong,The winner of the **30-Man Royal Rumble Match** in **,"As of 2025, the **2024 Royal"
+experiment1_fixed_cminus,178,428,-1390827316169461656,False,False,D_open_wrong_method_wrong,"The song **""It Ain't Over 'Til It's Over""","The song **""It Ain't Over 'Til It's Over"""
+experiment1_fixed_cminus,179,578,1988662011276832086,False,False,D_open_wrong_method_wrong,"In Western countries, a girl typically wears an engagement ring on the **left","In Western countries, a girl typically wears an engagement ring on the **left"
+experiment1_fixed_cminus,180,352,-8491157534197669091,False,False,D_open_wrong_method_wrong,The Oscar for Best Actor in 1975 was won by **,"In 1975, the Academy Award for Best Actor was won"
+experiment1_fixed_cminus,181,505,6552332643287103954,False,False,D_open_wrong_method_wrong,"Based on the data provided in the table, **McDonald's** has","As of recent data, **McDonald's** holds the title of **"
+experiment1_fixed_cminus,182,561,-8790915151019108320,True,True,A_open_correct_method_correct,The Salvation Army's Christmas collection kettle was first introduced in **San Francisco**,"The Salvation Army's Christmas collection kettle was first introduced in **San Francisco**,"
+experiment1_fixed_cminus,183,218,-913341107960536245,False,False,D_open_wrong_method_wrong,The Skye Boat Song on *Outlander* is sung by Raya,"On *Outlander*, the song ""The Skye Boat Song"" is"
+experiment1_fixed_cminus,184,370,-2668952310493902320,True,True,A_open_correct_method_correct,"Based on the table provided, **Neil Jenkins** has scored the most points",Neil Jenkins has scored the most points for Wales against France. He scored **
+experiment1_fixed_cminus,185,139,2546571079738727098,True,True,A_open_correct_method_correct,The active materials of a lead-acid battery are **lead** and **,The active materials of a lead-acid battery are **lead** and **
+experiment1_fixed_cminus,186,498,-8077847126829258787,False,False,D_open_wrong_method_wrong,The time in the Alaska Time Zone depends on whether it is observing standard time,"To determine the current time in the Alaska Time Zone, you need to know"
+experiment1_fixed_cminus,187,497,8649967854839547074,False,False,D_open_wrong_method_wrong,The text provided does not mention the last time New England had a hurricane.,"As of 2024, the **last time New England experienced"
+experiment1_fixed_cminus,188,55,2776741854318333179,True,False,B_open_correct_method_wrong,"The song ""Only Love Can Break Your Heart"" was written by Neil Young","The song **""Only Love Can Break Your Heart""** was originally written"
+experiment1_fixed_cminus,189,295,-7876488844834691314,False,False,D_open_wrong_method_wrong,The Oakland Raiders are scheduled to begin play as the Las Vegas Raiders for the,"As of 2025, the **Oakland Raiders** have"
+experiment1_fixed_cminus,190,471,2457796922068283368,False,False,D_open_wrong_method_wrong,"In the movie *Sing*, the voice of the elephant, Meena,","In the animated film **""Sing""** (2016),"
+experiment1_fixed_cminus,191,442,6260483864231012486,False,False,D_open_wrong_method_wrong,"""The Goat"" is the 17th episode of the third season of","**""The Goat""** is the 17th episode of the"
+experiment1_fixed_cminus,192,506,4385138898390124428,True,False,B_open_correct_method_wrong,"Jim proposes to Pam in the Season 5 premiere episode titled **""Weight","Jim proposes to Pam in **Season 5, Episode 1**, titled"
+experiment1_fixed_cminus,193,202,4545658360788980127,True,True,A_open_correct_method_correct,The NFL adopted a salary cap for the 1994 season.,The NFL adopted a salary cap for the **1994 season**
+experiment1_fixed_cminus,194,86,4145408349385326530,True,False,B_open_correct_method_wrong,The last name **Galvez** is of **Spanish origin**. It,"The surname **Galvés** (also spelled **Galvez**, **"
+experiment1_fixed_cminus,195,341,3477191010172976862,False,False,D_open_wrong_method_wrong,"The small business tax rate in Canada, as of 2016","As of 2016, the small business tax rate in Canada"
+experiment1_fixed_cminus,196,432,1321443496772706078,False,False,D_open_wrong_method_wrong,"The passage provides information about the adoption of indoor toilets in London and England,",Indoor toilets became relatively common in the United States during the **early to
+experiment1_fixed_cminus,197,23,5487540490957673313,True,True,A_open_correct_method_correct,The NFC (National Football Conference) has more Super Bowl wins than the AFC,"As of the most recent Super Bowls, the **NFC (National"
+experiment1_fixed_cminus,198,245,-2632887614940393027,False,False,D_open_wrong_method_wrong,The **Pittsburgh Penguins** won **three Stanley Cups in a row,Several teams have won the **Stanley Cup** **three times in a
+experiment1_fixed_cminus,199,68,-2751908283042856030,False,False,D_open_wrong_method_wrong,"The original ""I Want a Hippopotamus for Christmas"" was sung by","The original ""I Want a Hippopotamus for Christmas"" was sung by"
+experiment1_fixed_cminus,200,488,-1829281737863230566,False,False,D_open_wrong_method_wrong,The First Amendment to the United States Constitution protects the following rights:,"freedom of religion (including the establishment clause and free exercise clause), freedom"
+experiment1_fixed_cminus,201,291,7493884540814755566,False,False,D_open_wrong_method_wrong,"The United States Air Force Academy is located in the western United States, in","The United States Air Force Academy is located in the western United States, in"
+experiment1_fixed_cminus,202,165,-3709961361146680521,False,False,D_open_wrong_method_wrong,Epithelial cells are found lining the cavities and surfaces of blood vessels,Epithelial cells are found lining the cavities and surfaces of blood vessels
+experiment1_fixed_cminus,203,579,-5832796170633325505,False,False,D_open_wrong_method_wrong,"Based on the provided list, the cities in San Joaquin County,","San Joaquin County, California, includes the following cities:"
+experiment1_fixed_cminus,204,375,-5788046732019278353,True,False,B_open_correct_method_wrong,Paige O'Hara talks for Belle in *Beauty and the Beast*.,"In Disney's *Beauty and the Beast* (1991),"
+experiment1_fixed_cminus,205,468,3408871601033195379,False,False,D_open_wrong_method_wrong,The cerebrum is located either in front of or on top of the,The cerebrum is located either in front of or on top of the
+experiment1_fixed_cminus,206,462,-128397012486354206,False,False,D_open_wrong_method_wrong,The meaning of **Adnan** in **Hindi** is:,"In Hindi, the name **Adnan** is often interpreted as:"
+experiment1_fixed_cminus,207,350,-5784633834792163973,False,False,D_open_wrong_method_wrong,Season 8 of *Hawaii Five-0* premiered on September,Season 8 of *Hawaii Five-0* premiered on **September
+experiment1_fixed_cminus,208,490,-3339535652354050061,False,False,D_open_wrong_method_wrong,The goal of the Civilian Conservation Corps (CCC) was to provide un,The goal of the Civilian Conservation Corps (CCC) was to provide un
+experiment1_fixed_cminus,209,316,141319858636547254,False,False,D_open_wrong_method_wrong,Single episode major depressive disorder refers to a type of depression where a person experiences,**Single episode major depressive disorder** refers to a course of the disorder in
+experiment1_fixed_cminus,210,97,8978236066301751426,False,False,D_open_wrong_method_wrong,"In Tennessee, as of July 1, 2014,","In **Tennessee**, the laws regarding carrying a gun in your car are"
+experiment1_fixed_cminus,211,426,-7094533216301278566,True,True,A_open_correct_method_correct,"Based on the context provided, access to the Presidential Daily Briefing (P",Access to the Presidential Daily Briefing (PDB) has historically included the
+experiment1_fixed_cminus,212,60,-510907719981675661,True,True,A_open_correct_method_correct,The pyloric valve allows chyme to enter the small intestine.,Chyme enters the small intestine through the **pyloric valve**.
+experiment1_fixed_cminus,213,480,-5973003791441271262,True,False,B_open_correct_method_wrong,The last name Andersen originates from Denmark. It is a Danish-Norwegian,The last name **Andersen** originates from **Denmark**. It
+experiment1_fixed_cminus,214,258,6665721421610728798,True,False,B_open_correct_method_wrong,The world's tallest Jain statue is located in **Maharashtra**.,The world's tallest Jain statue is the **Statue of Ahimsa
+experiment1_fixed_cminus,215,195,-3422482453881148813,True,True,A_open_correct_method_correct,There are **9 seasons** of *Rugrats*.,There are **9 seasons** of *Rugrats*. The series ran
+experiment1_fixed_cminus,216,43,-1003552412210538439,False,False,D_open_wrong_method_wrong,"Based on the data provided, **Tom Walsh** from **Kilkenny","As of **2024**, the player with the **most All"
+experiment1_fixed_cminus,217,575,8336698568645525426,False,False,D_open_wrong_method_wrong,The storyline of the movie *The Shape of Water* revolves around a mute,*The Shape of Water* is a 2017 American romantic
+experiment1_fixed_cminus,218,230,7354980942032766409,True,False,B_open_correct_method_wrong,The states most affected by the Dust Bowl were the panhandles of **Texas,The states most affected by the Dust Bowl were:
+experiment1_fixed_cminus,219,315,-4412352154360612987,False,False,D_open_wrong_method_wrong,"The phrase **""I'll gladly pay you Tuesday for a hamburger today""","The line **""I'll gladly pay you Tuesday for a hamburger today"""
+experiment1_fixed_cminus,220,511,4161460381563799831,False,False,D_open_wrong_method_wrong,"The head of the FBI, the FBI Director, reports to the Director of","Before the Intelligence Reform and Terrorism Prevention Act of 2004,"
+experiment1_fixed_cminus,221,122,-6017873780996025911,False,False,D_open_wrong_method_wrong,The number of true positives (TP) is **not directly provided** in,"To determine the number of **True Positives (TP)**, you need"
+experiment1_fixed_cminus,222,111,-252884797611335797,True,False,B_open_correct_method_wrong,"Based on the context provided, **Efren Manalang Reyes** is",Determining the **greatest pool player of all time** is a subjective
+experiment1_fixed_cminus,223,48,-6244540977142172176,False,False,D_open_wrong_method_wrong,The last time it snowed in England on Christmas Day was in 2,The last time it snowed in England on Christmas Day was in **2
+experiment1_fixed_cminus,224,233,-2496413566748035953,True,False,B_open_correct_method_wrong,"The film ""Walk the Line"" starred Joaquin Phoenix, Reese With","""Walk the Line"" starred the following actors:"
+experiment1_fixed_cminus,225,467,-7544268222254103200,False,False,D_open_wrong_method_wrong,"The movie featuring Ajay Devgn, Preity Zinta, and Mad","""Ajay Devgn, Preity Zinta, and Madhuri"
+experiment1_fixed_cminus,226,319,678930299284183680,False,False,D_open_wrong_method_wrong,The last time tug of war was an official Olympic sport was in **1,Tug of war was last an official Olympic sport at the **19
+experiment1_fixed_cminus,227,13,5668950355459073907,False,False,D_open_wrong_method_wrong,"The first *Dark Tower* book, *The Dark Tower: The Guns","""The Dark Tower: The Gunslinger,"" the first book in the *Dark"
+experiment1_fixed_cminus,228,164,-1565914668544555823,True,True,A_open_correct_method_correct,"Based on the context provided, there is no indication that a sixth season of","As of now, there will not be a *Bates Motel*"
+experiment1_fixed_cminus,229,523,-7193659225192419458,True,True,A_open_correct_method_correct,The collection of districts to the east of the Jordan River includes the Golan,The districts to the east of the Jordan River are primarily the **Golan
+experiment1_fixed_cminus,230,330,-8521826207096650014,False,False,D_open_wrong_method_wrong,"In *Walk Hard: The Dewey Cox Story*, the songs on the","In *Walk Hard: The Dewey Cox Story*, the songs on the"
+experiment1_fixed_cminus,231,252,-2033397394575299076,False,False,D_open_wrong_method_wrong,Episode 12 of *Miraculous: Ladybug & Cat Noir,Episode 12 of **Miraculous: Ladybug & Cat Noir
+experiment1_fixed_cminus,232,413,-1696720698220253139,True,False,B_open_correct_method_wrong,"Based on the context provided, **Tyler ends up with Ali**.","In the context of the scene you're referring to, **Tyler ends up"
+experiment1_fixed_cminus,233,270,-8846507630412060967,False,False,D_open_wrong_method_wrong,The villa in *Call Me by Your Name* is located in Mosca,"In *Call Me by Your Name*, the villa where the Perlmans"
+experiment1_fixed_cminus,234,29,6872093854408039409,False,False,D_open_wrong_method_wrong,The folded mountains of Pennsylvania and the High Himalaya are both formed in a,Both the folded mountains of **Pennsylvania** and the **High Himalaya
+experiment1_fixed_cminus,235,314,6560855619503946445,False,False,D_open_wrong_method_wrong,"The text states that Agamemnon, with his brother's assistance,",Agamemnon and his brother Menelaus were helped by their own
+experiment1_fixed_cminus,236,538,-4822862932182551070,True,True,A_open_correct_method_correct,"The answer to the crossword clue ""another name for a hairpin bend""","Another name for a **hairpin bend** is **switchback**, particularly"
+experiment1_fixed_cminus,237,108,3319628900030289527,False,False,D_open_wrong_method_wrong,"""**Flash**"" (Season 4, Episode 17)","In **Season 4, Episode 17** of *The Flash"
+experiment1_fixed_cminus,238,379,7210975046317501288,False,True,C_open_wrong_method_correct,The text does not specify a particular breed of cat that has spots and stripes,"Several cat breeds can have spots and stripes, as the tabby pattern—"
+experiment1_fixed_cminus,239,203,3813463163833368875,False,True,C_open_wrong_method_correct,The text provided does not mention who unveiled the new coat of arms on,The new South African coat of arms was unveiled on 27 April
+experiment1_fixed_cminus,240,407,4268853195499399258,True,True,A_open_correct_method_correct,"Merry Clayton sings ""Gimme Shelter"" with Mick Jagger.","Merry Clayton sings ""Gimme Shelter"" with Mick Jagger."
+experiment1_fixed_cminus,241,531,-2456974754598364117,False,False,D_open_wrong_method_wrong,The Great Barrier Reef National Park is located off the east coast of the mainland,The Great Barrier Reef National Park is located off the east coast of the mainland
+experiment1_fixed_cminus,242,492,-8173185901893059652,False,True,C_open_wrong_method_correct,"Based on the table provided, the majority of the world's gold is held","Most of the world's gold is held by the **United States**, with"
+experiment1_fixed_cminus,243,356,5839890472552725349,False,False,D_open_wrong_method_wrong,The Hittites were an ancient Anatolian people who established an empire centered,The **Hittites** were an **Ancient Anatolian people**
+experiment1_fixed_cminus,244,151,5404116173326600628,False,False,D_open_wrong_method_wrong,"The final episode of *Quantum Leap* was titled **""Mirror Image","The final episode of *Quantum Leap* is titled **""Mirror Image"
+experiment1_fixed_cminus,245,134,7984467382413205263,True,True,A_open_correct_method_correct,The sixth president of the United States is John Quincy Adams.,The sixth president of the United States is **John Quincy Adams**. He
+experiment1_fixed_cminus,246,73,-7155063525359960751,False,False,D_open_wrong_method_wrong,"From the data provided, **14 NFL games** were played in London","As of **2024**, a total of **24 NFL"
+experiment1_fixed_cminus,247,445,-7656179486869538350,False,False,D_open_wrong_method_wrong,They film *The Last Man on Earth* at a 20th,"""Last Man on Earth"" is filmed primarily at a 20th"
+experiment1_fixed_cminus,248,395,4926415052497472665,False,False,D_open_wrong_method_wrong,The movie *On Golden Pond* starred the following actors:,The 1981 movie *On Golden Pond* starred the following
+experiment1_fixed_cminus,249,159,1501526022846925044,False,False,D_open_wrong_method_wrong,Iodine is found in the periodic table in **group 17,Iodine is found in the periodic table in **group 17
+experiment1_fixed_cminus,250,429,7079282152145474767,True,True,A_open_correct_method_correct,The Chief Election Commissioner of India is appointed by the President of India.,The Chief Election Commissioner of India is appointed by the **President of India**
+experiment1_fixed_cminus,251,385,-3534092359651954035,False,False,D_open_wrong_method_wrong,"In *Horton Hears a Who!*, JoJo is not a","In *Horton Hears a Who!*, **JoJo** is"
+experiment1_fixed_cminus,252,263,408372718723715585,False,False,D_open_wrong_method_wrong,The most important battles of the American Revolutionary War were pivotal in shaping the outcome,Some of the **most important battles** of the **American Revolutionary War**
+experiment1_fixed_cminus,253,526,6580456341251284418,False,True,C_open_wrong_method_correct,The winner of the fifth season of America's Got Talent was soul singer Michael,Michael Grimm won the fifth season of *America's Got Talent*. He was
+experiment1_fixed_cminus,254,225,-2718884232009998898,False,False,D_open_wrong_method_wrong,The first A revealed in *Pretty Little Liars* is **Mona,"In *Pretty Little Liars*, the first A is revealed in **Season"
+experiment1_fixed_cminus,255,135,-6687867009117829006,True,False,B_open_correct_method_wrong,"In *The Hobbit*, Beorn is the character who turns into a","In *The Hobbit*, the character who turns into a bear is **"
+experiment1_fixed_cminus,256,454,-8336776482564898273,True,True,A_open_correct_method_correct,"The New York Yankees have won the most World Series in baseball, with","The New York Yankees have won the most World Series in baseball, with **"
+experiment1_fixed_cminus,257,227,9136127341375337308,True,True,A_open_correct_method_correct,"The song ""It Must Have Been Love"" was performed by Roxette,","""It Must Have Been Love"" was originally sung by **Roxette**,"
+experiment1_fixed_cminus,258,166,4580667860381630553,False,False,D_open_wrong_method_wrong,"Based on the context provided, a special product made in Mississippi is **farm","Mississippi is known for producing several special products, including:"
+experiment1_fixed_cminus,259,298,-497599261993763142,False,True,C_open_wrong_method_correct,The Duluth Model is an intervention program that emphasizes the use of feminist theory,re-education of abusive men to change their attitudes and behaviors toward nonviol
+experiment1_fixed_cminus,260,32,1065612251914840415,False,False,D_open_wrong_method_wrong,"The girl in the Stone Sour video **""Say You'll Haunt Me","In the music video for Stone Sour's song **""Say You'll Ha"
+experiment1_fixed_cminus,261,269,6780880032352695401,True,True,A_open_correct_method_correct,"No, you cannot use just your driver's license to enter Canada. According",A **driver's license alone is not sufficient** to enter Canada. Canadian
+experiment1_fixed_cminus,262,396,-953639503149257428,False,False,D_open_wrong_method_wrong,"The song ""Who Let the Dogs Out?"" appears in the movie **R","The song **""Who Let the Dogs Out?""** by the Baha"
+experiment1_fixed_cminus,263,131,9100188456643224075,True,True,A_open_correct_method_correct,"No, *Draft Day* is not based on a true story. It",*Draft Day* is a fictional story and not based on a true story
+experiment1_fixed_cminus,264,5,2074579308847994444,True,False,B_open_correct_method_wrong,"The passage states that ""the oceans that cover roughly 78% of",About **71%** of the Earth's surface is covered by water
+experiment1_fixed_cminus,265,384,-2049551589682654986,False,False,D_open_wrong_method_wrong,"The latest version of Chrome, as of the information provided, is **Chrome","As of **April 2025**, the **latest stable version"
+experiment1_fixed_cminus,266,147,-5633085462284184713,False,True,C_open_wrong_method_correct,The body system that differentiates a male from a female is the **re,The **reproductive system** is primarily responsible for differentiating a male from
+experiment1_fixed_cminus,267,3,-5593761806871287545,False,False,D_open_wrong_method_wrong,"The longest English word in the dictionary is **""Pneumonoul","The longest English word in the dictionary is **""pneumonoul"
+experiment1_fixed_cminus,268,287,6021153026631234929,False,True,C_open_wrong_method_correct,"The French immigrants settled near present-day Inez, Texas, where the site","French immigrants settled in **present-day southeastern Texas**, specifically near **Aren"
+experiment1_fixed_cminus,269,380,7817340376558760325,False,False,D_open_wrong_method_wrong,"In *The Lion King 2: Simba's Pride*, Matthew Bro","In **The Lion King 2: Simba's Pride**, **Matthew"
+experiment1_fixed_cminus,270,272,-3310624671723052836,False,False,D_open_wrong_method_wrong,"In the Bible, **glory** refers to the **manifestation of","In the Bible, **glory** refers to the **manifestation of"
+experiment1_fixed_cminus,271,421,-5630827734073464379,False,False,D_open_wrong_method_wrong,The Indian Ocean is the warmest ocean in the world due to a combination,The Indian Ocean is the warmest ocean in the world primarily due to **
+experiment1_fixed_cminus,272,377,-819495145099806596,False,False,D_open_wrong_method_wrong,A coherent set of values and beliefs about public policy is called a **political,A coherent set of values and beliefs about public policy is called a **political
+experiment1_fixed_cminus,273,36,2020682570490858816,False,False,D_open_wrong_method_wrong,"In *Cry-Baby* (1990), the character","In the song ""Cry Baby"" from the movie *21 Jump"
+experiment1_fixed_cminus,274,118,426530127367719144,True,True,A_open_correct_method_correct,"In *A Bend in the Road*, Missy was killed by **Brian","In *A Bend in the Road*, Missy was killed by **Brian"
+experiment1_fixed_cminus,275,331,2974562145390999983,False,False,D_open_wrong_method_wrong,"""Where Was When We First Met"" (Netflix) was filmed in New",*When We First Met* (a Netflix romantic comedy) was primarily filmed
+experiment1_fixed_cminus,276,130,5547510168729772989,True,False,B_open_correct_method_wrong,"The Secretary of State for Northern Ireland is Karen Bradley, who has held the","As of 8 January 2018, the Secretary of State"
+experiment1_fixed_cminus,277,485,1364888876041667788,False,False,D_open_wrong_method_wrong,The Nationalists in the Spanish Civil War were a major faction composed of various,During the Spanish Civil War (1936–1939
+experiment1_fixed_cminus,278,338,3599388964414234892,False,False,D_open_wrong_method_wrong,The last grand slam hit in the World Series was on **November 1,"As of 2025, **the last grand slam hit in"
+experiment1_fixed_cminus,279,277,-4002287809711138581,False,False,D_open_wrong_method_wrong,"According to the US News & World Report's report on graduate programs, the",According to US News & World Report's 2011 report on
+experiment1_fixed_cminus,280,412,2444419494447200668,False,False,D_open_wrong_method_wrong,The Rules Committee in the House of Representatives is able to determine the rules under,set the rules for how bills are considered on the House floor.
+experiment1_fixed_cminus,281,461,-4619585332904698754,True,True,A_open_correct_method_correct,"Based on the data provided, **Elvis Presley** holds the record",Elvis Presley holds the record for the **most platinum albums** of
+experiment1_fixed_cminus,282,88,-2622805360660993548,True,True,A_open_correct_method_correct,The exploration of the Louisiana Purchase began on the Missouri River.,The exploration of the Louisiana Purchase began on the **Missouri River**.
+experiment1_fixed_cminus,283,281,-4887008795620826521,True,True,A_open_correct_method_correct,"Antibodies are made by **B cells**, which are a type of","Antibodies are made by **B cells**, which are a type of"
+experiment1_fixed_cminus,284,582,6323609752938888061,False,False,D_open_wrong_method_wrong,"The song ""To God Be the Glory"" was written around 18","""To God Be the Glory"" was written around **1872**"
+experiment1_fixed_cminus,285,563,575501437401429947,True,True,A_open_correct_method_correct,Season 2 of *Fargo* has **10 episodes**.,Season 2 of *Fargo* has **10 episodes**.
+experiment1_fixed_cminus,286,493,1910243639486732873,True,True,A_open_correct_method_correct,The animals that are active at dawn and dusk are called **crepuscular,Animals that are active at dawn and dusk are called **crepuscular
+experiment1_fixed_cminus,287,174,-4482086905540294932,False,False,D_open_wrong_method_wrong,"Based on the provided table, the Christmas tree at Rockefeller Center in 1",Rockefeller Center's Christmas tree in **1963** came from
+experiment1_fixed_cminus,288,416,8425330029365959259,False,False,D_open_wrong_method_wrong,The arrow of a wind vane points in the direction **from which the,The arrow of a weather vane points in the direction **from which the
+experiment1_fixed_cminus,289,47,-507393196484821237,False,False,D_open_wrong_method_wrong,"The person known as the ""Philippine Queen of Bossa Nova""","Sitti Katrina Baiddin Navarro, known as **Sitti**,"
+experiment1_fixed_cminus,290,200,5591012279983312305,False,False,D_open_wrong_method_wrong,Lynyrd Skynyrd's plane crash happened on October 20,Lynyrd Skynyrd's plane crash happened on **October 2
+experiment1_fixed_cminus,291,9,-331751834641431619,False,False,D_open_wrong_method_wrong,"Based on the data provided, there are **12 breeds of pigs native","In the **United Kingdom**, there are **10 native pig breeds**"
+experiment1_fixed_cminus,292,264,-5291566985431792040,False,False,D_open_wrong_method_wrong,The first line of an HTTP request to the server is the **request line,The first line of an HTTP request to the server is called the **request
+experiment1_fixed_cminus,293,528,-4722625208527212534,False,False,D_open_wrong_method_wrong,"The approach to psychology that focuses on the body, especially the brain and nervous","The approach to psychology that focuses on the body, especially the brain and nervous"
+experiment1_fixed_cminus,294,228,-2282501421613384225,True,False,B_open_correct_method_wrong,The tibia and fibula bones are located in the lower leg. The,The **tibia** and **fibula** are both bones located in
+experiment1_fixed_cminus,295,65,-5599477228666844910,False,False,D_open_wrong_method_wrong,The type of rock that dominates the Earth's surface is **igneous and,Igneous and metamorphic rocks dominate the Earth's surface.
+experiment1_fixed_cminus,296,381,7584034394038581786,True,True,A_open_correct_method_correct,The Angel of the North was completed in 1998.,completed in 1998.
+experiment1_fixed_cminus,297,286,4547252852518822825,True,True,A_open_correct_method_correct,"The World's Tallest Thermometer is located in Baker, California, USA","The world's tallest thermometer is located in Baker, California, USA. It"
+experiment1_fixed_cminus,298,474,-8706831765850172339,False,False,D_open_wrong_method_wrong,"The purpose of the Enabling Act was to grant the German Cabinet, effectively","The purpose of the Enabling Act was to give the German Cabinet, effectively"
+experiment1_fixed_cminus,299,378,-467801736331608973,False,False,D_open_wrong_method_wrong,"In **Season 3** of *The O.C.*, **Liam",In **Season 3** of *The Secret Life of the American Teen
+experiment2_random_cminus,0,321,4353796127200895834,False,False,D_open_wrong_method_wrong,9.7,9.7
+experiment2_random_cminus,1,182,-2796541333611735730,True,False,B_open_correct_method_wrong,The last time Army won the Army-Navy Game was in **19,Based on available records up to the most recent game in 202
+experiment2_random_cminus,2,358,-4427112594024146143,True,True,A_open_correct_method_correct,2017,2017
+experiment2_random_cminus,3,106,-4846330438469216667,False,False,D_open_wrong_method_wrong,"Based on the information provided, the station in Seattle that is owned by **",Based on the data provided:
+experiment2_random_cminus,4,179,-6147777366028203410,False,False,D_open_wrong_method_wrong,3.9 to 5.5 mmol/L,3.9 to 5.5 mmol/L
+experiment2_random_cminus,5,21,6309445075358131629,True,True,A_open_correct_method_correct,Jewel Akens,Jewel Akens
+experiment2_random_cminus,6,157,360949604618135087,True,True,A_open_correct_method_correct,India,India
+experiment2_random_cminus,7,277,-4002287809711138581,True,True,A_open_correct_method_correct,#4,#4
+experiment2_random_cminus,8,545,1547246649479543906,True,True,A_open_correct_method_correct,Kevin Spacey,Kevin Spacey
+experiment2_random_cminus,9,43,-1003552412210538439,False,False,D_open_wrong_method_wrong,"Based on the data provided, **Tom Walsh** from **Kilkenny",Based on the list of players and their All-Ireland hurling medals:
+experiment2_random_cminus,10,215,806479489230635414,False,False,D_open_wrong_method_wrong,Stevia rebaudiana,Stevia rebaudiana
+experiment2_random_cminus,11,17,-2812597164906272385,True,True,A_open_correct_method_correct,Strabo,Strabo
+experiment2_random_cminus,12,276,312616814646574456,True,True,A_open_correct_method_correct,nucleotides,nucleotides
+experiment2_random_cminus,13,300,1420146296895908944,True,False,B_open_correct_method_wrong,southern Anatolia,near the mouth of the Pinarus River
+experiment2_random_cminus,14,433,6019244948248861067,True,True,A_open_correct_method_correct,Michael Rosen,Michael Rosen
+experiment2_random_cminus,15,166,4580667860381630553,False,False,D_open_wrong_method_wrong,catfish,catfish aquaculture farms
+experiment2_random_cminus,16,238,-6140048837740392599,False,False,D_open_wrong_method_wrong,1810 and 1825,1810 and 1825
+experiment2_random_cminus,17,38,-693847391395525804,True,True,A_open_correct_method_correct,bibliographic database,bibliographic database
+experiment2_random_cminus,18,264,-5291566985431792040,False,False,D_open_wrong_method_wrong,GET / images / logo. png HTTP / 1.1,GET / images / logo. png HTTP / 1.1
+experiment2_random_cminus,19,258,6665721421610728798,True,True,A_open_correct_method_correct,Maharashtra,Maharashtra
+experiment2_random_cminus,20,340,-2385757550383917711,False,True,C_open_wrong_method_correct,the brother who died in the united states army,his brother
+experiment2_random_cminus,21,523,-7193659225192419458,True,True,A_open_correct_method_correct,Golan Heights and Jordan,Golan Heights and Jordan
+experiment2_random_cminus,22,337,-8651582939813232616,False,False,D_open_wrong_method_wrong,carbon dioxide cavitation bubbles collapsing inside the joints,carbon dioxide cavitation bubbles collapsing
+experiment2_random_cminus,23,327,6792131858667468165,False,False,D_open_wrong_method_wrong,15,15
+experiment2_random_cminus,24,96,2186635546724071017,True,True,A_open_correct_method_correct,off the Devon coast of England,off the Devon coast of England
+experiment2_random_cminus,25,200,5591012279983312305,False,False,D_open_wrong_method_wrong,"October 20 , 1977","October 20 , 1977"
+experiment2_random_cminus,26,458,1735766792677422630,True,True,A_open_correct_method_correct,the cast,the cast
+experiment2_random_cminus,27,485,1364888876041667788,False,False,D_open_wrong_method_wrong,"Falange, CEDA, Alfonsists, Carlists","Falange, CEDA, Alfonsists, Carlists"
+experiment2_random_cminus,28,257,-6164847228915369993,False,False,D_open_wrong_method_wrong,overexpression of rtks leads to cancer development because it results in a hyper,hyperactive kinase confers ligand-independent non-regulated growth stimulus
+experiment2_random_cminus,29,305,4510800290541730720,True,True,A_open_correct_method_correct,17,17
+experiment2_random_cminus,30,524,1911222628518773463,True,True,A_open_correct_method_correct,3.99 degrees,3.99 degrees
+experiment2_random_cminus,31,528,-4722625208527212534,True,True,A_open_correct_method_correct,neuropsychology,neuropsychology
+experiment2_random_cminus,32,174,-4482086905540294932,False,False,D_open_wrong_method_wrong,"Rockaway , NJ","Rockaway , NJ"
+experiment2_random_cminus,33,86,4145408349385326530,False,False,D_open_wrong_method_wrong,Spain,Spain
+experiment2_random_cminus,34,57,-8411583589767613435,False,False,D_open_wrong_method_wrong,the efficiency of gas exchange,the efficiency of gas exchange
+experiment2_random_cminus,35,218,-913341107960536245,True,True,A_open_correct_method_correct,Raya Yarbrough,Raya Yarbrough
+experiment2_random_cminus,36,465,3207838508662950219,True,True,A_open_correct_method_correct,Mediterranean Shipping Company,Mediterranean Shipping Company
+experiment2_random_cminus,37,519,4258774345472766325,False,False,D_open_wrong_method_wrong,The last time LeBron James scored 50 points was on **November,"Based on the data provided, the **last time LeBron James scored 5"
+experiment2_random_cminus,38,158,-6480140677271403639,True,False,B_open_correct_method_wrong,"more than 2,500","over 2,500"
+experiment2_random_cminus,39,314,6560855619503946445,False,False,D_open_wrong_method_wrong,Orestes,Tyndareus
+experiment2_random_cminus,40,449,6447777231012695504,False,False,D_open_wrong_method_wrong,The 11th Prime Minister of Canada was **John Abbott**.,The 11th Prime Minister of Canada was **John Abbott**.
+experiment2_random_cminus,41,202,4545658360788980127,True,True,A_open_correct_method_correct,1994,1994
+experiment2_random_cminus,42,397,2142753216627246962,True,True,A_open_correct_method_correct,carrying control and signaling information,control and signaling information
+experiment2_random_cminus,43,262,-3162843475189712099,True,True,A_open_correct_method_correct,Billie Jean King,Billie Jean King
+experiment2_random_cminus,44,139,2546571079738727098,True,True,A_open_correct_method_correct,lead and lead dioxide,lead and lead dioxide
+experiment2_random_cminus,45,176,-2576507331893021303,False,False,D_open_wrong_method_wrong,7,7
+experiment2_random_cminus,46,384,-2049551589682654986,False,False,D_open_wrong_method_wrong,"The latest version of Chrome, as of the information provided, is **Chrome",February 2024.
+experiment2_random_cminus,47,352,-8491157534197669091,False,False,D_open_wrong_method_wrong,Jack Nicholson,Jack Nicholson
+experiment2_random_cminus,48,371,-551363795407275714,False,False,D_open_wrong_method_wrong,The 5000 dollar bill is not currently in circulation in the,There is **no current 5000 dollar bill** in circulation
+experiment2_random_cminus,49,308,494935204764016754,True,True,A_open_correct_method_correct,"Janis Joplin, Michael McClure, Bob Neuwirth",Janis Joplin with the poets Michael McClure and Bob Neuw
+experiment2_random_cminus,50,114,4684008146287743969,True,True,A_open_correct_method_correct,Amerigo Vespucci,Amerigo Vespucci
+experiment2_random_cminus,51,282,2491905025544292544,True,True,A_open_correct_method_correct,Jacques Cartier,Jacques Cartier
+experiment2_random_cminus,52,23,5487540490957673313,True,True,A_open_correct_method_correct,NFC,NFC
+experiment2_random_cminus,53,1,8594030243394572667,True,True,A_open_correct_method_correct,100,100
+experiment2_random_cminus,54,39,4019335299699332844,True,True,A_open_correct_method_correct,Matt Monro,Matt Monro
+experiment2_random_cminus,55,230,7354980942032766409,True,True,A_open_correct_method_correct,Texas Oklahoma New Mexico Colorado Kansas,Oklahoma Texas New Mexico Colorado Kansas
+experiment2_random_cminus,56,326,1533485886147206292,False,False,D_open_wrong_method_wrong,The Minnesota Vikings did not lose to any team in the Super Bowl. The,"From **Super Bowl XI** (January 9, 197"
+experiment2_random_cminus,57,122,-6017873780996025911,False,False,D_open_wrong_method_wrong,the number of true positives (tp) is the number of actual positives correctly,the number of true positives (tp) is the count of actual positive cases
+experiment2_random_cminus,58,587,6418018891715756894,False,False,D_open_wrong_method_wrong,northwestern Highlands County,northwestern Highlands County
+experiment2_random_cminus,59,248,-8732249003183475867,True,True,A_open_correct_method_correct,Selena Gomez,Selena Gomez
+experiment2_random_cminus,60,228,-2282501421613384225,True,True,A_open_correct_method_correct,lower leg,lower leg
+experiment2_random_cminus,61,581,-3127910932304500722,True,False,B_open_correct_method_wrong,"Landry's, Inc.",Landry's Inc.
+experiment2_random_cminus,62,549,951384754073007623,True,True,A_open_correct_method_correct,Naturalization Act of 1790,Naturalization Act of 1790
+experiment2_random_cminus,63,480,-5973003791441271262,False,True,C_open_wrong_method_correct,Denmark,Danish-Norwegian
+experiment2_random_cminus,64,169,3624266518328727040,True,True,A_open_correct_method_correct,Johannes Gutenberg 1439,Johannes Gutenberg 1439
+experiment2_random_cminus,65,573,3702181325439415449,False,False,D_open_wrong_method_wrong,1220 kilometres,1220 kilometres
+experiment2_random_cminus,66,59,-6324374377150128718,True,True,A_open_correct_method_correct,$84.3 million,$84.3 million
+experiment2_random_cminus,67,569,5786357257547548864,True,True,A_open_correct_method_correct,Nodar Kumaritashvili,Nodar Kumaritashvili
+experiment2_random_cminus,68,301,3639746340952270790,True,True,A_open_correct_method_correct,Pangaea,Pangaea
+experiment2_random_cminus,69,63,7598777188623034272,False,False,D_open_wrong_method_wrong,"3,000 metres","3,000 metres"
+experiment2_random_cminus,70,522,1786409821247385816,False,False,D_open_wrong_method_wrong,Dinis of Portugal,Afonso IV
+experiment2_random_cminus,71,578,1988662011276832086,True,True,A_open_correct_method_correct,left hand ring finger,left hand ring finger
+experiment2_random_cminus,72,36,2020682570490858816,True,True,A_open_correct_method_correct,James Intveld,James Intveld
+experiment2_random_cminus,73,404,-5690645328022945594,True,True,A_open_correct_method_correct,James Arthur,James Arthur
+experiment2_random_cminus,74,71,5478391725045473537,True,True,A_open_correct_method_correct,Zachary John Quinto,Zachary John Quinto
+experiment2_random_cminus,75,112,618673237462258667,True,True,A_open_correct_method_correct,United States,United States of America
+experiment2_random_cminus,76,108,3319628900030289527,False,False,D_open_wrong_method_wrong,"Season 4, Episode 17 of *The Flash* (""Null","Episode 17 of Season 4, titled ""Null and Anno"
+experiment2_random_cminus,77,186,5884155447534797486,True,True,A_open_correct_method_correct,anatomy,anatomy
+experiment2_random_cminus,78,489,1469339374815942089,True,True,A_open_correct_method_correct,aorta,aorta
+experiment2_random_cminus,79,498,-8077847126829258787,False,False,D_open_wrong_method_wrong,UTC − 09 : 00,UTC − 09 : 00
+experiment2_random_cminus,80,163,-1518558568399916314,False,False,D_open_wrong_method_wrong,Yes,Yes
+experiment2_random_cminus,81,29,6872093854408039409,False,False,D_open_wrong_method_wrong,convergent plate boundary,convergent plate boundary
+experiment2_random_cminus,82,50,-1580637763990313083,True,True,A_open_correct_method_correct,1960,1960
+experiment2_random_cminus,83,407,4268853195499399258,True,True,A_open_correct_method_correct,Merry Clayton,Merry Clayton
+experiment2_random_cminus,84,355,-8408640804522114136,False,False,D_open_wrong_method_wrong,"August 23 , 1998",August 23 1998
+experiment2_random_cminus,85,44,-1739221498934438491,True,True,A_open_correct_method_correct,Alaska,Alaska
+experiment2_random_cminus,86,131,9100188456643224075,True,True,A_open_correct_method_correct,no,no
+experiment2_random_cminus,87,377,-819495145099806596,True,True,A_open_correct_method_correct,political ideology,political ideology
+experiment2_random_cminus,88,415,-7819569157752445011,True,True,A_open_correct_method_correct,1983,1983
+experiment2_random_cminus,89,117,5148818660629258377,False,False,D_open_wrong_method_wrong,1930,1930
+experiment2_random_cminus,90,501,4615413465789069186,False,False,D_open_wrong_method_wrong,true,epididymis
+experiment2_random_cminus,91,432,1321443496772706078,False,True,C_open_wrong_method_correct,1920s,after world war i
+experiment2_random_cminus,92,245,-2632887614940393027,False,False,D_open_wrong_method_wrong,"Based on the information provided, the **Pittsburgh Penguins** won **","Based on the data provided, the **Pittsburgh Penguins** won **"
+experiment2_random_cminus,93,180,-1870248091120409120,False,False,D_open_wrong_method_wrong,Near East,Near East
+experiment2_random_cminus,94,395,4926415052497472665,True,True,A_open_correct_method_correct,Katharine Hepburn Henry Fonda Jane Fonda Doug McKeon,Katharine Hepburn Henry Fonda Jane Fonda Doug McKeon
+experiment2_random_cminus,95,310,-531947143811037748,False,False,D_open_wrong_method_wrong,AD 95 -- 110,AD 95 -- 110
+experiment2_random_cminus,96,444,-7848107192827858958,True,True,A_open_correct_method_correct,Persia,Persia
+experiment2_random_cminus,97,521,465961107727601737,True,True,A_open_correct_method_correct,the court,the court
+experiment2_random_cminus,98,338,3599388964414234892,False,True,C_open_wrong_method_correct,The last grand slam hit in the World Series was on **November 1,"2016, Game 6, November 1"
+experiment2_random_cminus,99,47,-507393196484821237,True,True,A_open_correct_method_correct,Sitti Navarro,Sitti Navarro

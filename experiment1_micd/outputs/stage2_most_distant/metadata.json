@@ -1,0 +1,20 @@
+{
+  "dataset": "NQ",
+  "model": "/mnt/data/xiaowenxi/models/Qwen3-8B",
+  "sample_size": 100,
+  "alpha": 1.0,
+  "seed": 42,
+  "top_k": 10,
+  "max_new_tokens": 15,
+  "max_input_tokens": 2048,
+  "dtype": "bfloat16",
+  "enable_thinking": false,
+  "do_sample": false,
+  "save_full_logits": "all",
+  "c_plus": "gold_ctx",
+  "c_minus_method": "most_distant",
+  "fixed_context_source": null,
+  "embedding_model": "/mnt/data/xiaowenxi/models/contriever-msmarco",
+  "embedding_pool_size": 597,
+  "embedding_max_length": 512
+}

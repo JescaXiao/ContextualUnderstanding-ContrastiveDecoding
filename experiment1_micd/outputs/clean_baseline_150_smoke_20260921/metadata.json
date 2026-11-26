@@ -1,0 +1,27 @@
+{
+  "model": "/mnt/data/xiaowenxi/models/Qwen3-8B",
+  "dataset": "NQ",
+  "sample_size": 2,
+  "manifest_sample_size": 150,
+  "selection_seed": 20260921,
+  "alpha": 1.0,
+  "top_k": 10,
+  "max_new_tokens": 30,
+  "max_input_tokens": 2048,
+  "dtype": "bfloat16",
+  "original_dtype": "bfloat16",
+  "saved_dtype": "float32",
+  "enable_thinking": false,
+  "greedy": true,
+  "temperature": 0,
+  "c_plus": "current row gold_ctx",
+  "c_minus": "first valid different question/context from full 597-row pool",
+  "judge_model": "same local Qwen3-8B checkpoint",
+  "judge_independent": false,
+  "methods": [
+    "closed_book",
+    "open_book",
+    "cad",
+    "micd"
+  ]
+}

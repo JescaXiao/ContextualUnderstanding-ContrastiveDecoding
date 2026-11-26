@@ -1,0 +1,14 @@
+{
+  "dataset": "NQ",
+  "model": "/mnt/data/xiaowenxi/models/Qwen3-8B",
+  "sample_size": 5,
+  "alpha": 1.0,
+  "seed": 42,
+  "c_minus_method": "random",
+  "correct": 2,
+  "accuracy": 0.4,
+  "contains_answer": 2,
+  "unique_negative_example_ids": 5,
+  "negative_same_as_current": 0,
+  "negative_context_same_as_c_plus": 0
+}

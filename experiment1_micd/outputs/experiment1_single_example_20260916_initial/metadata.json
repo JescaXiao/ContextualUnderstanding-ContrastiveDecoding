@@ -1,0 +1,25 @@
+{
+  "dataset": "NQ",
+  "model": "/mnt/data/xiaowenxi/models/Qwen3-8B",
+  "alpha": 1.0,
+  "sample_size": 1,
+  "source_row_index": 173,
+  "example_id": "-5819004748085766639",
+  "negative_example_id": 0,
+  "max_new_tokens": 15,
+  "max_input_tokens": 2048,
+  "top_k": 10,
+  "temperature": 0,
+  "do_sample": false,
+  "enable_thinking": false,
+  "dtype": "bfloat16",
+  "saved_dtype": "float32",
+  "prompt_format": "identical_short_answer_instruction",
+  "normalized_exact_match": "lowercase, trim, collapse whitespace, remove Unicode punctuation",
+  "methods": [
+    "closed_book",
+    "open_book",
+    "cad",
+    "micd"
+  ]
+}

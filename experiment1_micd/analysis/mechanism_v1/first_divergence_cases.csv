@@ -1,0 +1,401 @@
+experiment,category,index,source_example_index,example_id,first_divergence_step,open_length,micd_length,cad_length,closed_length,open_eos,micd_eos,cad_eos,length_difference_open_micd,gold_alignment_status
+experiment1_fixed_cminus,C,0,392,-8006002028754190814,7,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,A,1,457,8076743617384207713,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,2,398,1547060614805522730,1,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,3,327,6792131858667468165,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,4,584,2403376289624018951,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,B,5,345,212435016090205927,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,6,102,7882691903232616365,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,7,126,-1985459647494342298,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,8,310,-531947143811037748,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,9,544,-6670763525071174086,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,10,540,3210705843619214061,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,11,308,494935204764016754,2,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,12,182,-2796541333611735730,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,13,238,-6140048837740392599,14,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,B,14,180,-1870248091120409120,9,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,B,15,17,-2812597164906272385,4,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,16,215,806479489230635414,14,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,17,371,-551363795407275714,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,18,71,5478391725045473537,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,A,19,129,57534108542742158,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,B,20,39,4019335299699332844,9,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,21,204,-9044027905927172037,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,22,158,-6480140677271403639,2,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,C,23,491,2401915830495655749,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,24,595,-3028443905799016518,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,25,587,6418018891715756894,9,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,26,349,7687115121611301468,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,27,514,7021100033340324960,1,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,28,67,-1317942101497986450,12,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,29,77,-1425049791898563664,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,30,550,-5701095019889675000,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,31,472,-3685348946876214102,13,14,15,14,15,True,False,True,1,unavailable
+experiment1_fixed_cminus,D,32,510,6102709804231023771,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,33,31,-5491608596844802544,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,34,125,-5039045537721106027,0,15,15,13,15,False,False,True,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,35,242,1733376160582221624,10,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,36,109,5695822721888688847,1,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,37,75,2129315990503064870,9,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,38,70,5639549384591145661,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,39,143,6419695748325791865,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,B,40,397,2142753216627246962,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,41,573,3702181325439415449,1,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,42,208,8888584875401414044,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,43,186,5884155447534797486,10,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,B,44,545,1547246649479543906,0,15,15,15,15,False,False,True,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,45,216,3912284475003722742,10,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,46,297,5900977074377897432,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,A,47,276,312616814646574456,,15,15,15,15,False,False,True,0,no_token_divergence
+experiment1_fixed_cminus,D,48,121,8525164515994325329,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,49,57,-8411583589767613435,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,50,383,2247250807557083996,1,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,51,486,-6317843198214421041,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,52,157,360949604618135087,,13,13,15,15,True,True,False,0,no_token_divergence
+experiment1_fixed_cminus,D,53,301,3639746340952270790,9,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,54,89,3394342679382237403,8,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,55,516,1059245342091045794,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,56,415,-7819569157752445011,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,B,57,321,4353796127200895834,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,C,58,282,2491905025544292544,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,59,326,1533485886147206292,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,60,290,-4715318055561835785,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,61,138,6563592320308552203,7,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,C,62,163,-1518558568399916314,1,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,63,449,6447777231012695504,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,64,79,353421942758169811,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,65,365,1172792682698457582,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,66,232,1904684183043481574,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,67,148,-2615988099636476869,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,68,522,1786409821247385816,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,69,355,-8408640804522114136,14,15,15,11,15,False,False,True,0,unavailable
+experiment1_fixed_cminus,D,70,120,837987629649092236,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,71,21,6309445075358131629,,15,15,15,15,False,False,True,0,no_token_divergence
+experiment1_fixed_cminus,D,72,280,-6933377434468493740,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,73,183,1012541351190124000,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,74,1,8594030243394572667,2,15,15,15,15,True,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,75,288,6825646691617297520,7,15,15,15,15,True,False,True,0,unavailable
+experiment1_fixed_cminus,A,76,146,-3600432421032150277,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,77,205,-9040998025357365895,2,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,78,173,-5819004748085766639,0,14,13,3,15,True,True,True,-1,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,79,257,-6164847228915369993,3,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,80,444,-7848107192827858958,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,81,96,2186635546724071017,7,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,B,82,434,8753987902863757141,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,83,501,4615413465789069186,2,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,84,438,-5904934687784134086,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,85,90,5328438809332726480,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,A,86,409,7172420463912356173,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,87,373,-3417376069582577712,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,88,333,2567803341516865697,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,89,437,-2061609568872499981,8,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,90,569,5786357257547548864,9,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,91,160,979125442976838000,1,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,B,92,394,2435796066046322163,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,93,169,3624266518328727040,8,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,94,59,-6324374377150128718,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,95,494,3437580462180422030,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,96,34,4258647591080003263,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,97,248,-8732249003183475867,3,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,98,456,3864930130255054488,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,99,244,6147480559877930832,14,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,100,250,-3596243774806301994,2,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,101,38,-693847391395525804,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,102,521,465961107727601737,9,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,103,296,-7569155561607180003,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,104,198,-7675585242740496397,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,A,105,451,1834961239491311230,6,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,A,106,589,6598465593542733817,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,107,14,-873107511766305306,9,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,108,219,1191475065742248285,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,109,441,6521877788261380307,7,13,15,15,15,True,False,False,2,unavailable
+experiment1_fixed_cminus,A,110,305,4510800290541730720,9,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,B,111,300,1420146296895908944,7,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,112,340,-2385757550383917711,3,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,113,590,7926898160122122610,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,114,179,-6147777366028203410,1,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,115,440,-5485083764516112660,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,C,116,581,-3127910932304500722,6,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,A,117,99,8251044183838767734,9,13,15,13,15,True,False,True,2,canonical_alias_step_alignment
+experiment1_fixed_cminus,C,118,50,-1580637763990313083,8,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,C,119,433,6019244948248861067,0,15,15,13,15,False,False,True,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,B,120,35,6009212502620981150,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,121,336,-8468305993859106909,7,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,A,122,137,-8650219331660850947,2,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,C,123,91,-7223601253318877532,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,B,124,141,-8036273344877520260,12,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,C,125,106,-4846330438469216667,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,126,362,-1996951438961136762,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,127,307,-3803615232264819992,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,128,570,3726618328020262231,1,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,129,525,-6042961626812330221,2,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,130,150,-1532176139689397674,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,131,24,6230352510064329328,10,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,132,194,-947899001492255867,10,15,15,15,15,False,False,True,0,unavailable
+experiment1_fixed_cminus,D,133,463,-720512252272678238,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,B,134,189,1070572237499172286,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,135,519,4258774345472766325,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,136,489,1469339374815942089,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,A,137,359,7078422108284431587,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,138,302,-1344850267781439277,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,139,170,-4596109823642374278,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,B,140,358,-4427112594024146143,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,141,128,-864239359964960011,1,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,142,337,-8651582939813232616,12,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,143,348,-1608179127534867277,1,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,144,62,-4042391161693864280,6,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,145,353,8425722572012517003,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,146,512,-576490417021141590,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,A,147,176,-2576507331893021303,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,A,148,299,9072437082895561605,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,149,387,95888218441734902,,15,15,15,15,False,False,True,0,no_token_divergence
+experiment1_fixed_cminus,A,150,262,-3162843475189712099,12,15,15,15,15,True,False,True,0,unavailable
+experiment1_fixed_cminus,D,151,452,-535648230475805474,1,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,152,142,-3867298580313722493,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,153,144,-7441664959761486909,2,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,C,154,20,5537254681877187953,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,155,112,618673237462258667,,10,10,10,15,True,True,True,0,no_token_divergence
+experiment1_fixed_cminus,D,156,265,-7675299797121221951,11,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,A,157,107,-8311261765349453370,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,158,184,2326758035558088175,6,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,159,520,-7328194297061629683,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,C,160,78,-6638858301927955236,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,161,80,8761534532663338953,1,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,162,549,951384754073007623,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,A,163,44,-1739221498934438491,12,15,15,15,15,True,False,False,0,unavailable
+experiment1_fixed_cminus,A,164,41,5267267408295554461,,14,14,14,15,True,True,True,0,no_token_divergence
+experiment1_fixed_cminus,D,165,404,-5690645328022945594,0,15,15,13,15,False,False,True,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,166,119,-458371747527693678,6,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,167,558,8423836689725124811,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,C,168,552,-4149743943446114336,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,169,114,4684008146287743969,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,170,475,-443161487340218392,14,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,171,63,7598777188623034272,3,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,172,524,1911222628518773463,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,173,153,-7779074658565223924,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,174,458,1735766792677422630,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,175,117,5148818660629258377,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,B,176,465,3207838508662950219,1,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,177,585,-1177164544786365294,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,178,428,-1390827316169461656,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,179,578,1988662011276832086,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,180,352,-8491157534197669091,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,181,505,6552332643287103954,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,182,561,-8790915151019108320,14,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,183,218,-913341107960536245,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,184,370,-2668952310493902320,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,185,139,2546571079738727098,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,186,498,-8077847126829258787,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,187,497,8649967854839547074,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,B,188,55,2776741854318333179,2,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,189,295,-7876488844834691314,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,190,471,2457796922068283368,2,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,191,442,6260483864231012486,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,B,192,506,4385138898390124428,5,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,193,202,4545658360788980127,8,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,B,194,86,4145408349385326530,1,15,15,10,15,False,False,True,0,unavailable
+experiment1_fixed_cminus,D,195,341,3477191010172976862,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,196,432,1321443496772706078,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,197,23,5487540490957673313,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,198,245,-2632887614940393027,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,199,68,-2751908283042856030,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,200,488,-1829281737863230566,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,201,291,7493884540814755566,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,202,165,-3709961361146680521,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,203,579,-5832796170633325505,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,B,204,375,-5788046732019278353,0,15,15,15,15,False,False,True,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,205,468,3408871601033195379,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,206,462,-128397012486354206,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,207,350,-5784633834792163973,13,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,208,490,-3339535652354050061,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,209,316,141319858636547254,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,210,97,8978236066301751426,1,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,A,211,426,-7094533216301278566,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,212,60,-510907719981675661,0,14,15,14,15,True,False,True,1,canonical_alias_step_alignment
+experiment1_fixed_cminus,B,213,480,-5973003791441271262,3,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,B,214,258,6665721421610728798,7,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,A,215,195,-3422482453881148813,12,13,15,15,15,True,False,False,2,unavailable
+experiment1_fixed_cminus,D,216,43,-1003552412210538439,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,217,575,8336698568645525426,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,B,218,230,7354980942032766409,9,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,219,315,-4412352154360612987,1,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,220,511,4161460381563799831,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,221,122,-6017873780996025911,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,B,222,111,-252884797611335797,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,223,48,-6244540977142172176,13,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,B,224,233,-2496413566748035953,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,225,467,-7544268222254103200,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,226,319,678930299284183680,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,227,13,5668950355459073907,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,228,164,-1565914668544555823,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,229,523,-7193659225192419458,1,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,230,330,-8521826207096650014,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,231,252,-2033397394575299076,5,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,B,232,413,-1696720698220253139,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,233,270,-8846507630412060967,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,234,29,6872093854408039409,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,235,314,6560855619503946445,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,236,538,-4822862932182551070,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,237,108,3319628900030289527,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,C,238,379,7210975046317501288,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,C,239,203,3813463163833368875,1,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,240,407,4268853195499399258,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,241,531,-2456974754598364117,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,C,242,492,-8173185901893059652,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,243,356,5839890472552725349,1,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,244,151,5404116173326600628,9,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,A,245,134,7984467382413205263,8,13,15,13,15,True,False,True,2,unavailable
+experiment1_fixed_cminus,D,246,73,-7155063525359960751,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,247,445,-7656179486869538350,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,248,395,4926415052497472665,1,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,249,159,1501526022846925044,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,A,250,429,7079282152145474767,10,15,15,14,15,True,False,True,0,unavailable
+experiment1_fixed_cminus,D,251,385,-3534092359651954035,10,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,252,263,408372718723715585,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,C,253,526,6580456341251284418,0,15,15,13,15,False,False,True,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,254,225,-2718884232009998898,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,B,255,135,-6687867009117829006,6,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,A,256,454,-8336776482564898273,14,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,A,257,227,9136127341375337308,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,258,166,4580667860381630553,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,C,259,298,-497599261993763142,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,260,32,1065612251914840415,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,261,269,6780880032352695401,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,262,396,-953639503149257428,2,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,263,131,9100188456643224075,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,B,264,5,2074579308847994444,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,265,384,-2049551589682654986,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,C,266,147,-5633085462284184713,1,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,267,3,-5593761806871287545,10,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,C,268,287,6021153026631234929,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,269,380,7817340376558760325,1,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,270,272,-3310624671723052836,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,271,421,-5630827734073464379,11,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,272,377,-819495145099806596,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,273,36,2020682570490858816,1,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,274,118,426530127367719144,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,275,331,2974562145390999983,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,B,276,130,5547510168729772989,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,277,485,1364888876041667788,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,278,338,3599388964414234892,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,279,277,-4002287809711138581,2,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,280,412,2444419494447200668,0,15,14,15,15,False,True,False,-1,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,281,461,-4619585332904698754,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,282,88,-2622805360660993548,9,13,15,13,15,True,False,True,2,unavailable
+experiment1_fixed_cminus,A,283,281,-4887008795620826521,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,D,284,582,6323609752938888061,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,285,563,575501437401429947,,15,15,14,15,False,False,True,0,no_token_divergence
+experiment1_fixed_cminus,A,286,493,1910243639486732873,0,15,15,7,15,False,False,True,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,287,174,-4482086905540294932,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,288,416,8425330029365959259,4,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,289,47,-507393196484821237,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,290,200,5591012279983312305,11,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,291,9,-331751834641431619,0,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,292,264,-5291566985431792040,11,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,293,528,-4722625208527212534,,15,15,15,15,False,False,False,0,no_token_divergence
+experiment1_fixed_cminus,B,294,228,-2282501421613384225,1,15,15,15,15,False,False,False,0,unavailable
+experiment1_fixed_cminus,D,295,65,-5599477228666844910,0,15,14,15,15,False,True,False,-1,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,296,381,7584034394038581786,0,15,9,13,15,True,True,True,-6,canonical_alias_step_alignment
+experiment1_fixed_cminus,A,297,286,4547252852518822825,1,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,298,474,-8706831765850172339,9,15,15,15,15,False,False,False,0,canonical_alias_step_alignment
+experiment1_fixed_cminus,D,299,378,-467801736331608973,9,15,15,15,15,False,False,False,0,unavailable
+experiment2_random_cminus,A,2,,-4427112594024146143,,5,5,5,15,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,5,,6309445075358131629,,6,6,6,3,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,6,,360949604618135087,,2,2,2,3,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,7,,-4002287809711138581,,3,3,8,4,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,8,,1547246649479543906,,4,4,4,5,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,11,,-2812597164906272385,,3,3,3,7,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,12,,312616814646574456,,5,5,5,5,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,14,,6019244948248861067,,3,3,3,3,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,17,,-693847391395525804,,5,5,5,3,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,19,,6665721421610728798,,4,4,4,4,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,21,,-7193659225192419458,,6,6,6,4,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,24,,2186635546724071017,,7,7,7,6,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,26,,1735766792677422630,,3,3,3,4,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,29,,4510800290541730720,,3,3,3,5,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,30,,1911222628518773463,,6,6,6,3,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,31,,-4722625208527212534,,5,5,5,4,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,35,,-913341107960536245,,6,6,6,6,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,36,,3207838508662950219,,7,7,7,4,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,41,,4545658360788980127,,5,5,5,5,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,42,,2142753216627246962,0,7,5,7,3,True,True,True,-2,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,43,,-3162843475189712099,,5,5,5,5,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,44,,2546571079738727098,,5,5,5,9,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,49,,494935204764016754,5,15,15,13,4,True,False,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,50,,4684008146287743969,,7,7,7,3,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,51,,2491905025544292544,,5,5,5,4,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,52,,5487540490957673313,,3,3,5,3,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,53,,8594030243394572667,,4,4,4,4,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,54,,4019335299699332844,,4,4,4,3,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,55,,7354980942032766409,0,7,9,7,9,True,True,True,2,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,59,,-8732249003183475867,,4,4,4,5,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,60,,-2282501421613384225,,3,3,7,3,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,62,,951384754073007623,,10,10,10,5,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,64,,3624266518328727040,,10,10,10,10,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,66,,-6324374377150128718,,7,7,7,9,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,67,,5786357257547548864,,9,9,9,6,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,68,,3639746340952270790,,4,4,4,5,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,71,,1988662011276832086,,5,5,5,3,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,72,,2020682570490858816,,5,5,5,5,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,73,,-5690645328022945594,,3,3,3,3,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,74,,5478391725045473537,,7,7,7,6,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,75,,618673237462258667,2,3,5,3,3,True,True,True,2,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,77,,5884155447534797486,,3,3,3,3,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,78,,1469339374815942089,,3,3,3,3,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,82,,-1580637763990313083,,5,5,5,5,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,83,,4268853195499399258,,4,4,4,4,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,85,,-1739221498934438491,,3,3,3,3,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,86,,9100188456643224075,,2,2,2,2,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,87,,-819495145099806596,,3,3,3,3,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,88,,-7819569157752445011,,5,5,5,5,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,94,,4926415052497472665,,15,15,15,8,False,False,False,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,96,,-7848107192827858958,,3,3,3,4,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,97,,465961107727601737,,3,3,3,5,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,A,99,,-507393196484821237,,5,5,5,6,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,B,1,,-2796541333611735730,0,15,15,15,5,False,False,False,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,B,13,,1420146296895908944,0,6,10,6,11,True,True,True,4,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,B,38,,-6480140677271403639,0,9,8,9,4,True,True,True,-1,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,B,61,,-3127910932304500722,3,7,6,7,5,True,True,True,-1,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,C,20,,-2385757550383917711,0,10,3,10,5,True,True,True,-7,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,C,63,,-5973003791441271262,0,3,6,3,3,True,True,True,3,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,C,91,,1321443496772706078,0,6,5,5,6,True,True,True,-1,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,C,98,,3599388964414234892,0,15,13,15,5,False,True,False,-2,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,0,,4353796127200895834,,4,4,5,6,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,3,,-4846330438469216667,3,15,15,15,5,False,False,False,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,4,,-6147777366028203410,,12,12,13,11,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,9,,-1003552412210538439,3,15,15,15,3,False,False,False,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,10,,806479489230635414,,8,8,8,13,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,15,,4580667860381630553,2,3,7,3,15,True,True,True,4,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,16,,-6140048837740392599,,11,11,11,11,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,18,,-5291566985431792040,,14,14,15,8,True,True,False,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,22,,-8651582939813232616,6,10,7,10,5,True,True,True,-3,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,23,,6792131858667468165,,3,3,3,3,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,25,,5591012279983312305,,11,11,11,11,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,27,,1364888876041667788,,13,13,13,15,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,28,,-6164847228915369993,0,15,14,14,15,False,True,True,-1,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,32,,-4482086905540294932,,5,5,5,2,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,33,,4145408349385326530,,2,2,2,3,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,34,,-8411583589767613435,,6,6,4,6,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,37,,4258774345472766325,0,15,15,15,11,False,False,False,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,39,,6560855619503946445,0,4,5,4,6,True,True,True,1,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,40,,6447777231012695504,,15,15,15,4,False,False,False,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,45,,-2576507331893021303,,2,2,2,3,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,46,,-2049551589682654986,0,15,8,15,11,False,True,False,-7,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,47,,-8491157534197669091,,3,3,3,4,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,48,,-551363795407275714,0,15,15,15,4,False,False,False,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,56,,1533485886147206292,0,15,15,15,4,False,False,False,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,57,,-6017873780996025911,10,15,15,15,15,False,False,False,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,58,,6418018891715756894,,5,5,5,15,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,65,,3702181325439415449,,6,6,6,6,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,69,,7598777188623034272,,7,7,15,7,True,True,False,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,70,,1786409821247385816,0,5,5,7,4,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,76,,3319628900030289527,0,15,15,15,15,False,False,False,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,79,,-8077847126829258787,,10,10,15,15,True,True,False,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,80,,-1518558568399916314,,2,2,5,2,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,81,,6872093854408039409,,6,6,6,7,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,84,,-8408640804522114136,4,11,10,11,10,True,True,True,-1,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,89,,5148818660629258377,,5,5,5,5,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,90,,4615413465789069186,0,2,6,3,6,True,True,True,4,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,92,,-2632887614940393027,3,15,15,15,5,False,False,False,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,93,,-1870248091120409120,,3,3,3,5,True,True,True,0,stored gold alias alignment; raw logits unavailable
+experiment2_random_cminus,D,95,,-531947143811037748,,10,10,10,5,True,True,True,0,stored gold alias alignment; raw logits unavailable

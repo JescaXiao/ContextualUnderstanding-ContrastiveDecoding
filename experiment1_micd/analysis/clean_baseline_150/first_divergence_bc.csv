@@ -1,0 +1,9 @@
+example_id,index,judge_group,qwen14_open_label,qwen14_micd_label,question,first_divergence_step,first_divergence_kind,open_length,micd_length,open_token_id,micd_token_id,open_margin_zplus,z0_contribution,minus_zminus_contribution,final_micd_margin,dominant_contribution
+4353796127200895834,0,B,CORRECT,INCORRECT,how long is a whale shark in meters,1,token,42,29,5461,50019,-4.75,-0.5,5.5,0.25,-z-
+-4846330438469216667,3,C,INCORRECT,CORRECT,what stations in seattle are owned by sinclair,0,token,64,18,28715,42,-9.75,21.8125,0.9375,13.0,z0
+-6140048837740392599,16,C,INCORRECT,CORRECT,south america became a collection of independent states between,4,token,16,17,24,23,-2.25,-8.75,12.75,1.75,-z-
+-2049551589682654986,46,B,CORRECT,INCORRECT,when was the latest version of chrome released,0,token,61,49,785,2121,-5.0,0.25,22.125,17.375,-z-
+1533485886147206292,56,B,CORRECT,INCORRECT,who did the minnesota vikings lose to in the super bowl,0,token,57,29,785,3564,-18.375,4.375,23.25,9.25,-z-
+837987629649092236,103,B,CORRECT,INCORRECT,when did one child policy end in china,0,token,19,11,785,30194,-0.5,-12.375,31.875,19.0,-z-
+-8153368396899020971,104,C,INCORRECT,CORRECT,when was harry potter and the philosopher's stone made,0,token,14,28,29549,50140,-1.25,-9.625,11.375,0.5,-z-
+741276805202122163,122,C,INCORRECT,CORRECT,who won the academy award for best original musical score,4,token,20,49,11,2303,-1.5,6.5,6.375,11.375,z0
